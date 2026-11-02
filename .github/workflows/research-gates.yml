@@ -25,7 +25,7 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          for location in ("notebooks/Training", "notebooks/Evaluation", "notebooks/Generation", "notebooks/Preprocessing"):
+          for location in ("notebooks/Training", "notebooks/Evaluation", "notebooks/Generation", "notebooks/Preprocessing", "notebooks/Inference"):
               for path in Path(location).rglob("*.ipynb"):
                   data = json.loads(path.read_text(encoding="utf-8"))
                   assert data["nbformat"] == 4 and data["cells"]
@@ -35,6 +35,8 @@ jobs:
                           compile(source, f"{path}:cell{i}", "exec")
                   print(path)
           PY
+      - name: Verify the 36 reported cross-domain evaluation records
+        run: python scripts/validate_cross_domain_results.py
 
   latex-paper:
     runs-on: ubuntu-latest

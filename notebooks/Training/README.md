@@ -1,3 +1,5 @@
+> **Current status — November 2026:** Training runs have produced all 18 real-only/synthetic-only/mixed checkpoints across six architectures. For the later provided/corrected notebook copies, use [FinalRuns/README.md](FinalRuns/README.md). The older training notes below are retained as historical implementation context; see [the 36 evaluation results](../../reports/experiments/2026-11-cross-domain/README.md) for measured outcomes.
+
 # DermSynReal — real-image classifier training (Kaggle)
 
 **Current notebook set: six SMOKE / FULL progressive fine-tuning classifiers, six facial categories.**

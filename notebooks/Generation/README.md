@@ -1,3 +1,5 @@
+> **Current status — November 2026:** Subsequent corrected six-class generation and LoRA notebook variants are indexed in [CORRECTED_NOTEBOOKS_INDEX.md](CORRECTED_NOTEBOOKS_INDEX.md). The details below document the earlier design and eligibility gates; they are not a fresh assertion that every listed notebook is unexecuted. Clinical source labels and image rights still require independent review.
+
 # DermSynReal — six-class synthetic generation and LoRA training
 
 The **only real-image dataset** is Kaggle v2 `shanmukhadattaboda/facial-skin-conditions-real-image-collection`: `/kaggle/input/datasets/shanmukhadattaboda/facial-skin-conditions-real-image-collection/Face_Skin_dataset`. The raw class folder spellings are preserved as uploaded. **Never train on the raw collection**: first run `notebooks/Preprocessing/Real_Data/00_Facial_Real_V2_Kaggle_Start_Here.ipynb`, complete real-label review, and freeze the protected 70/15/15 split. Labels and original source licenses still need independent verification. No Kaggle GPU executions are claimed yet.

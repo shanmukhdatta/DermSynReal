@@ -1,3 +1,5 @@
+> **Current status — November 2026:** The original evaluation notebooks below are retained as analysis/prototype tools. The **six completed cross-domain inference notebook versions** are now indexed at [notebooks/Inference](../Inference/README.md), and their **36 reported metrics** at [reports/experiments/2026-11-cross-domain](../../reports/experiments/2026-11-cross-domain/README.md). Any older statements below about unavailable outcomes apply to the historical notebook stage, not the newly uploaded results.
+
 # DermSynReal — Kaggle Evaluation Notebooks
 
 **Seven independent Kaggle notebooks are implemented.** These are code-ready, not experimentally validated. The model checkpoints, six-class reviewed images, and prediction CSVs must still be supplied when running.
