@@ -1,14 +1,12 @@
-# DermSynReal notebooks
+# Notebook index — DermSynReal
 
-Research notebooks grouped by task:
+| Stage | Canonical or current handoff | Notes |
+|---|---|---|
+| Real preprocessing | [Real_Data](Preprocessing/Real_Data/) | Group-aware split, hash/embedding analysis; clinical/provenance audit outstanding |
+| Synthetic preparation | [Synthetic_Data](Preprocessing/Synthetic_Data/) | Merged generation outputs and split/QC |
+| Image generation and LoRA | [Corrected generation index](Generation/CORRECTED_NOTEBOOKS_INDEX.md) | Six classes, earlier versions retained |
+| Classifier training | [Full-run handoff](Training/FinalRuns/README.md) | Six architectures × real/synthetic/mixed; model weights remain on Kaggle |
+| Cross-domain inference | [Six canonical inference notebooks](Inference/README.md) | Three saved checkpoints × both test domains per architecture |
+| Other analysis/prototypes | [Evaluation](Evaluation/README.md) | Historical research, statistical/calibration templates |
 
-- [Generation](Generation/README.md): disease-specific image synthesis and LoRA experiments.
-- [Preprocessing](Preprocessing/README.md): real-image auditing/grouped splits and synthetic prompt-family splitting.
-- [Training](Training/README.md): **current** six-class real-image classifier pipeline with model-specific SMOKE/FULL Kaggle notebooks for ResNet-50, ConvNeXt V2 Tiny, DINOv2 ViT-B/14, VMamba Tiny, and PanDerm Base, and **EfficientNet-B0**. All six current classifier notebooks are present.
-- [Evaluation](Evaluation/README.md): evaluation and reporting notebooks. **Check checkpoint format compatibility first**: the evaluation scripts predate the new SMOKE/FULL model artifacts and are not automatically interchangeable.
-
-## Fixed real dataset
-
-Use the finalized [Facial Dermatology Image Dataset](https://www.kaggle.com/datasets/shanmukhadattaboda/facial-dermatology-image-dataset/data) containing **train / validation / test** splits. It is *not* the older raw [facial-skin-conditions-real-image-collection](https://www.kaggle.com/datasets/shanmukhadattaboda/facial-skin-conditions-real-image-collection).
-
-See the [Training README](Training/README.md) for class names, Kaggle mount paths, exact model variants, instructions, expected outputs, compatibility caveats, and reproducibility requirements. Notebook presence and SMOKE tests do not establish clinically meaningful or verified FULL-run results. Historical training notebooks remain available in Git history.
+See [top-level README](../README.md) for the **actual measured 36-record matrix**, validation limitations and next audits. Notebook "FULL" labels are experiment modes, not claims of clinical validation or guaranteed runtime portability.

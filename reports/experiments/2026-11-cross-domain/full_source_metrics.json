@@ -1,0 +1,2432 @@
+[
+  {
+    "model": "efficientnet_b0",
+    "experiment": "real_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.16219548798605765,
+    "accuracy": 0.9581331503088538,
+    "macro_f1": 0.9402623041011086,
+    "balanced_accuracy": 0.9476411168002872,
+    "weighted_f1": 0.9584341485087061,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.981651376146789,
+        "recall": 0.9907407407407407,
+        "f1-score": 0.9861751152073732,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.7941176470588235,
+        "recall": 0.9310344827586207,
+        "f1-score": 0.8571428571428571,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9,
+        "recall": 0.8513513513513513,
+        "f1-score": 0.875,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9834905660377359,
+        "recall": 0.972027972027972,
+        "f1-score": 0.977725674091442,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9828326180257511,
+        "recall": 0.9870689655172413,
+        "f1-score": 0.9849462365591398,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.9676470588235294,
+        "recall": 0.9536231884057971,
+        "f1-score": 0.9605839416058394,
+        "support": 345
+      },
+      "accuracy": 0.9581331503088538,
+      "macro avg": {
+        "precision": 0.9349565443487715,
+        "recall": 0.9476411168002872,
+        "f1-score": 0.9402623041011086,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9595729499300649,
+        "recall": 0.9581331503088538,
+        "f1-score": 0.9584341485087061,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "34a917b87ea693bf8d073bda2f8252fe7313fd7a6396ba6a2246a740b04e1908",
+    "macro_ovr_auroc": 0.996264314233935,
+    "multiclass_brier": 0.06622213136671441,
+    "ece_15_bins": 0.02440943373092328
+  },
+  {
+    "model": "efficientnet_b0",
+    "experiment": "real_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 2.4701430834885,
+    "accuracy": 0.5777777777777777,
+    "macro_f1": 0.5706744388040919,
+    "balanced_accuracy": 0.5777777777777778,
+    "weighted_f1": 0.570674438804092,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.8181818181818182,
+        "recall": 0.92,
+        "f1-score": 0.8661087866108786,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.44019138755980863,
+        "recall": 0.4088888888888889,
+        "f1-score": 0.423963133640553,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.7228915662650602,
+        "recall": 0.26666666666666666,
+        "f1-score": 0.38961038961038963,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.37640449438202245,
+        "recall": 0.8933333333333333,
+        "f1-score": 0.5296442687747036,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9929577464788732,
+        "recall": 0.6266666666666667,
+        "f1-score": 0.7683923705722071,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.6124031007751938,
+        "recall": 0.3511111111111111,
+        "f1-score": 0.4463276836158192,
+        "support": 225
+      },
+      "accuracy": 0.5777777777777777,
+      "macro avg": {
+        "precision": 0.6605050189404628,
+        "recall": 0.5777777777777778,
+        "f1-score": 0.5706744388040919,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.6605050189404628,
+        "recall": 0.5777777777777777,
+        "f1-score": 0.570674438804092,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "34a917b87ea693bf8d073bda2f8252fe7313fd7a6396ba6a2246a740b04e1908",
+    "macro_ovr_auroc": 0.8669942386831276,
+    "multiclass_brier": 0.704358330692562,
+    "ece_15_bins": 0.30711597537552865
+  },
+  {
+    "model": "efficientnet_b0",
+    "experiment": "synthetic_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 1.3241843130588455,
+    "accuracy": 0.6760466712422787,
+    "macro_f1": 0.6410336859897628,
+    "balanced_accuracy": 0.6621008626880691,
+    "weighted_f1": 0.6617814289793399,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9121951219512195,
+        "recall": 0.8657407407407407,
+        "f1-score": 0.8883610451306413,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.4,
+        "recall": 0.5287356321839081,
+        "f1-score": 0.45544554455445546,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.676056338028169,
+        "recall": 0.32432432432432434,
+        "f1-score": 0.4383561643835616,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.8846153846153846,
+        "recall": 0.4289044289044289,
+        "f1-score": 0.5777080062794349,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.7120253164556962,
+        "recall": 0.9698275862068966,
+        "f1-score": 0.8211678832116789,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.544280442804428,
+        "recall": 0.855072463768116,
+        "f1-score": 0.6651634723788049,
+        "support": 345
+      },
+      "accuracy": 0.6760466712422787,
+      "macro avg": {
+        "precision": 0.6881954339758162,
+        "recall": 0.6621008626880691,
+        "f1-score": 0.6410336859897628,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.7305127732017032,
+        "recall": 0.6760466712422787,
+        "f1-score": 0.6617814289793399,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "66142da50d2214948442e9143883db9deacbc3c415afd98637daa06fc0f6f5f0",
+    "macro_ovr_auroc": 0.9189512645407413,
+    "multiclass_brier": 0.5105543954740291,
+    "ece_15_bins": 0.19438258574364037
+  },
+  {
+    "model": "efficientnet_b0",
+    "experiment": "synthetic_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.2791134886041767,
+    "accuracy": 0.9074074074074074,
+    "macro_f1": 0.9069845253076422,
+    "balanced_accuracy": 0.9074074074074074,
+    "weighted_f1": 0.9069845253076421,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9865470852017937,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.9821428571428571,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.8108108108108109,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.8677685950413223,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9295774647887324,
+        "recall": 0.88,
+        "f1-score": 0.9041095890410958,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.8623481781376519,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.902542372881356,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.933920704845815,
+        "recall": 0.9422222222222222,
+        "f1-score": 0.9380530973451328,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9502762430939227,
+        "recall": 0.7644444444444445,
+        "f1-score": 0.8472906403940886,
+        "support": 225
+      },
+      "accuracy": 0.9074074074074074,
+      "macro avg": {
+        "precision": 0.912246747813121,
+        "recall": 0.9074074074074074,
+        "f1-score": 0.9069845253076422,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9122467478131212,
+        "recall": 0.9074074074074074,
+        "f1-score": 0.9069845253076421,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "66142da50d2214948442e9143883db9deacbc3c415afd98637daa06fc0f6f5f0",
+    "macro_ovr_auroc": 0.9930541563786007,
+    "multiclass_brier": 0.14007121303378245,
+    "ece_15_bins": 0.026984716962885007
+  },
+  {
+    "model": "efficientnet_b0",
+    "experiment": "mixed",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.18771421271035035,
+    "accuracy": 0.9540150995195608,
+    "macro_f1": 0.9344935438232663,
+    "balanced_accuracy": 0.9451263015793249,
+    "weighted_f1": 0.9545456090932287,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9768518518518519,
+        "recall": 0.9768518518518519,
+        "f1-score": 0.9768518518518519,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.7614678899082569,
+        "recall": 0.9540229885057471,
+        "f1-score": 0.8469387755102041,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9051094890510949,
+        "recall": 0.8378378378378378,
+        "f1-score": 0.8701754385964913,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9881796690307328,
+        "recall": 0.9743589743589743,
+        "f1-score": 0.9812206572769953,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9661016949152542,
+        "recall": 0.9827586206896551,
+        "f1-score": 0.9743589743589743,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.9702380952380952,
+        "recall": 0.9449275362318841,
+        "f1-score": 0.9574155653450808,
+        "support": 345
+      },
+      "accuracy": 0.9540150995195608,
+      "macro avg": {
+        "precision": 0.9279914483325475,
+        "recall": 0.9451263015793249,
+        "f1-score": 0.9344935438232663,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9567609642369571,
+        "recall": 0.9540150995195608,
+        "f1-score": 0.9545456090932287,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "d76639710aee567a2a6c65ebd720e10460f4436222c749d55a8169d65d9e1797",
+    "macro_ovr_auroc": 0.9957819003030877,
+    "multiclass_brier": 0.07563114100020163,
+    "ece_15_bins": 0.025406114209901007
+  },
+  {
+    "model": "efficientnet_b0",
+    "experiment": "mixed",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.31347006760302504,
+    "accuracy": 0.8970370370370371,
+    "macro_f1": 0.8985007449266557,
+    "balanced_accuracy": 0.897037037037037,
+    "weighted_f1": 0.8985007449266555,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.995475113122172,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.9865470852017937,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.7190635451505016,
+        "recall": 0.9555555555555556,
+        "f1-score": 0.8206106870229007,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9547738693467337,
+        "recall": 0.8444444444444444,
+        "f1-score": 0.8962264150943396,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.8744588744588745,
+        "recall": 0.8977777777777778,
+        "f1-score": 0.8859649122807017,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9594594594594594,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9530201342281879,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9606741573033708,
+        "recall": 0.76,
+        "f1-score": 0.8486352357320099,
+        "support": 225
+      },
+      "accuracy": 0.8970370370370371,
+      "macro avg": {
+        "precision": 0.9106508364735187,
+        "recall": 0.897037037037037,
+        "f1-score": 0.8985007449266557,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9106508364735186,
+        "recall": 0.8970370370370371,
+        "f1-score": 0.8985007449266555,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "d76639710aee567a2a6c65ebd720e10460f4436222c749d55a8169d65d9e1797",
+    "macro_ovr_auroc": 0.9935308641975308,
+    "multiclass_brier": 0.15397476063483623,
+    "ece_15_bins": 0.04260413942513645
+  },
+  {
+    "model": "convnextv2_tiny",
+    "experiment": "real_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.11496417202543367,
+    "accuracy": 0.9725463280713795,
+    "macro_f1": 0.9593202169511753,
+    "balanced_accuracy": 0.9648382730591626,
+    "weighted_f1": 0.9727525483319649,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9862385321100917,
+        "recall": 0.9953703703703703,
+        "f1-score": 0.9907834101382489,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.8541666666666666,
+        "recall": 0.9425287356321839,
+        "f1-score": 0.8961748633879781,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9178082191780822,
+        "recall": 0.9054054054054054,
+        "f1-score": 0.9115646258503401,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9882352941176471,
+        "recall": 0.9790209790209791,
+        "f1-score": 0.9836065573770492,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9956896551724138,
+        "recall": 0.9956896551724138,
+        "f1-score": 0.9956896551724138,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.9852941176470589,
+        "recall": 0.9710144927536232,
+        "f1-score": 0.9781021897810219,
+        "support": 345
+      },
+      "accuracy": 0.9725463280713795,
+      "macro avg": {
+        "precision": 0.9545720808153267,
+        "recall": 0.9648382730591626,
+        "f1-score": 0.9593202169511753,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9732704537672217,
+        "recall": 0.9725463280713795,
+        "f1-score": 0.9727525483319649,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "6c45b6b6f1cf5f9c5ef72e9a1b992b7dae2444c4a8a86c3e54a82e5fc1631701",
+    "macro_ovr_auroc": 0.9985240058586098,
+    "multiclass_brier": 0.04649657327543108,
+    "ece_15_bins": 0.018440854696680966
+  },
+  {
+    "model": "convnextv2_tiny",
+    "experiment": "real_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 2.673400702741411,
+    "accuracy": 0.5022222222222222,
+    "macro_f1": 0.5021524495776928,
+    "balanced_accuracy": 0.5022222222222222,
+    "weighted_f1": 0.5021524495776928,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.8287037037037037,
+        "recall": 0.7955555555555556,
+        "f1-score": 0.8117913832199547,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.2818181818181818,
+        "recall": 0.27555555555555555,
+        "f1-score": 0.2786516853932584,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.5252525252525253,
+        "recall": 0.2311111111111111,
+        "f1-score": 0.32098765432098764,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.3446969696969697,
+        "recall": 0.8088888888888889,
+        "f1-score": 0.48339973439575035,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9829059829059829,
+        "recall": 0.5111111111111111,
+        "f1-score": 0.672514619883041,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.5176470588235295,
+        "recall": 0.39111111111111113,
+        "f1-score": 0.44556962025316454,
+        "support": 225
+      },
+      "accuracy": 0.5022222222222222,
+      "macro avg": {
+        "precision": 0.5801707370334821,
+        "recall": 0.5022222222222222,
+        "f1-score": 0.5021524495776928,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.5801707370334821,
+        "recall": 0.5022222222222222,
+        "f1-score": 0.5021524495776928,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "6c45b6b6f1cf5f9c5ef72e9a1b992b7dae2444c4a8a86c3e54a82e5fc1631701",
+    "macro_ovr_auroc": 0.8097692181069958,
+    "multiclass_brier": 0.8167398009672319,
+    "ece_15_bins": 0.3512268906169468
+  },
+  {
+    "model": "convnextv2_tiny",
+    "experiment": "synthetic_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 1.7831758071702444,
+    "accuracy": 0.6856554564172959,
+    "macro_f1": 0.6782390788849151,
+    "balanced_accuracy": 0.6985454720087403,
+    "weighted_f1": 0.6620672462594118,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9746192893401016,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.9297820823244553,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.67,
+        "recall": 0.7701149425287356,
+        "f1-score": 0.7165775401069518,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.6551724137931034,
+        "recall": 0.25675675675675674,
+        "f1-score": 0.36893203883495146,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9862068965517241,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.49825783972125437,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.8603773584905661,
+        "recall": 0.9827586206896551,
+        "f1-score": 0.9175050301810865,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.47832369942196534,
+        "recall": 0.9594202898550724,
+        "f1-score": 0.6383799421407907,
+        "support": 345
+      },
+      "accuracy": 0.6856554564172959,
+      "macro avg": {
+        "precision": 0.7707832762662434,
+        "recall": 0.6985454720087403,
+        "f1-score": 0.6782390788849151,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.7916851515648046,
+        "recall": 0.6856554564172959,
+        "f1-score": 0.6620672462594118,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "faf6ecb98bb3fce46ed1c4014208b2bb74e832d246d99b8c5596df59e6b528e0",
+    "macro_ovr_auroc": 0.9315225203040552,
+    "multiclass_brier": 0.538336288490555,
+    "ece_15_bins": 0.24537489765215675
+  },
+  {
+    "model": "convnextv2_tiny",
+    "experiment": "synthetic_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.1919455099168462,
+    "accuracy": 0.9466666666666667,
+    "macro_f1": 0.9469693055191152,
+    "balanced_accuracy": 0.9466666666666668,
+    "weighted_f1": 0.9469693055191152,
+    "per_class_report": {
+      "Acne": {
+        "precision": 1,
+        "recall": 1,
+        "f1-score": 1,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.8488372093023255,
+        "recall": 0.9733333333333334,
+        "f1-score": 0.906832298136646,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9681818181818181,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9573033707865168,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.9344978165938864,
+        "recall": 0.9511111111111111,
+        "f1-score": 0.9427312775330396,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9768518518518519,
+        "recall": 0.9377777777777778,
+        "f1-score": 0.9569160997732427,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9702970297029703,
+        "recall": 0.8711111111111111,
+        "f1-score": 0.9180327868852459,
+        "support": 225
+      },
+      "accuracy": 0.9466666666666667,
+      "macro avg": {
+        "precision": 0.9497776209388088,
+        "recall": 0.9466666666666668,
+        "f1-score": 0.9469693055191152,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9497776209388089,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9469693055191152,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "faf6ecb98bb3fce46ed1c4014208b2bb74e832d246d99b8c5596df59e6b528e0",
+    "macro_ovr_auroc": 0.9971423868312757,
+    "multiclass_brier": 0.08406597147131822,
+    "ece_15_bins": 0.03067587192411777
+  },
+  {
+    "model": "convnextv2_tiny",
+    "experiment": "mixed",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.1459069916777239,
+    "accuracy": 0.9663692518874399,
+    "macro_f1": 0.9521552953298555,
+    "balanced_accuracy": 0.9587868389842402,
+    "weighted_f1": 0.9665153610288452,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9861751152073732,
+        "recall": 0.9907407407407407,
+        "f1-score": 0.9884526558891455,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.84,
+        "recall": 0.9655172413793104,
+        "f1-score": 0.8983957219251337,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9142857142857143,
+        "recall": 0.8648648648648649,
+        "f1-score": 0.8888888888888888,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9976076555023924,
+        "recall": 0.972027972027972,
+        "f1-score": 0.9846517119244392,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9827586206896551,
+        "recall": 0.9827586206896551,
+        "f1-score": 0.9827586206896551,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.9628571428571429,
+        "recall": 0.9768115942028985,
+        "f1-score": 0.9697841726618706,
+        "support": 345
+      },
+      "accuracy": 0.9663692518874399,
+      "macro avg": {
+        "precision": 0.9472807080903795,
+        "recall": 0.9587868389842402,
+        "f1-score": 0.9521552953298555,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9674450988986404,
+        "recall": 0.9663692518874399,
+        "f1-score": 0.9665153610288452,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "06bd39e7237d56f701fca3e8876c1d62f27e100024f4ddcfa10f1b04552bc989",
+    "macro_ovr_auroc": 0.9978551763978823,
+    "multiclass_brier": 0.057457651329152516,
+    "ece_15_bins": 0.020961032964304536
+  },
+  {
+    "model": "convnextv2_tiny",
+    "experiment": "mixed",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.23395814180417263,
+    "accuracy": 0.9318518518518518,
+    "macro_f1": 0.933419914160574,
+    "balanced_accuracy": 0.9318518518518517,
+    "weighted_f1": 0.9334199141605741,
+    "per_class_report": {
+      "Acne": {
+        "precision": 1,
+        "recall": 0.9911111111111112,
+        "f1-score": 0.9955357142857143,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.7681660899653979,
+        "recall": 0.9866666666666667,
+        "f1-score": 0.8638132295719845,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9715639810426541,
+        "recall": 0.9111111111111111,
+        "f1-score": 0.9403669724770642,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.9366515837104072,
+        "recall": 0.92,
+        "f1-score": 0.9282511210762332,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9813953488372092,
+        "recall": 0.9377777777777778,
+        "f1-score": 0.9590909090909091,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9947643979057592,
+        "recall": 0.8444444444444444,
+        "f1-score": 0.9134615384615384,
+        "support": 225
+      },
+      "accuracy": 0.9318518518518518,
+      "macro avg": {
+        "precision": 0.9420902335769045,
+        "recall": 0.9318518518518517,
+        "f1-score": 0.933419914160574,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9420902335769046,
+        "recall": 0.9318518518518518,
+        "f1-score": 0.9334199141605741,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "06bd39e7237d56f701fca3e8876c1d62f27e100024f4ddcfa10f1b04552bc989",
+    "macro_ovr_auroc": 0.9969274074074073,
+    "multiclass_brier": 0.10662457009106856,
+    "ece_15_bins": 0.03374376542038388
+  },
+  {
+    "model": "dinov2_vitb14",
+    "experiment": "real_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.13986827072014665,
+    "accuracy": 0.9849004804392587,
+    "macro_f1": 0.9790779771517863,
+    "balanced_accuracy": 0.981113111447944,
+    "weighted_f1": 0.9849567428970091,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9953703703703703,
+        "recall": 0.9953703703703703,
+        "f1-score": 0.9953703703703703,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.9540229885057471,
+        "recall": 0.9540229885057471,
+        "f1-score": 0.9540229885057471,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9411764705882353,
+        "recall": 0.972972972972973,
+        "f1-score": 0.9568106312292359,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9952941176470588,
+        "recall": 0.986013986013986,
+        "f1-score": 0.990632318501171,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9829787234042553,
+        "recall": 0.9956896551724138,
+        "f1-score": 0.9892933618843683,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.9941348973607038,
+        "recall": 0.9826086956521739,
+        "f1-score": 0.9883381924198251,
+        "support": 345
+      },
+      "accuracy": 0.9849004804392587,
+      "macro avg": {
+        "precision": 0.9771629279793951,
+        "recall": 0.981113111447944,
+        "f1-score": 0.9790779771517863,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.985108371679394,
+        "recall": 0.9849004804392587,
+        "f1-score": 0.9849567428970091,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "10ebc0e8680b910016e3cfb8e6dc41a5612613ab5580e7df8a96f881bea6ad41",
+    "macro_ovr_auroc": 0.9995279549966515,
+    "multiclass_brier": 0.028260593051232276,
+    "ece_15_bins": 0.014524178670216804
+  },
+  {
+    "model": "dinov2_vitb14",
+    "experiment": "real_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 5.785184502706484,
+    "accuracy": 0.6081481481481481,
+    "macro_f1": 0.5951927392219951,
+    "balanced_accuracy": 0.608148148148148,
+    "weighted_f1": 0.595192739221995,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9146919431279621,
+        "recall": 0.8577777777777778,
+        "f1-score": 0.8853211009174312,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.7872340425531915,
+        "recall": 0.16444444444444445,
+        "f1-score": 0.27205882352941174,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.47941176470588237,
+        "recall": 0.7244444444444444,
+        "f1-score": 0.5769911504424778,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.4740061162079511,
+        "recall": 0.6888888888888889,
+        "f1-score": 0.5615942028985508,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9621212121212122,
+        "recall": 0.5644444444444444,
+        "f1-score": 0.711484593837535,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.49829351535836175,
+        "recall": 0.6488888888888888,
+        "f1-score": 0.5637065637065637,
+        "support": 225
+      },
+      "accuracy": 0.6081481481481481,
+      "macro avg": {
+        "precision": 0.6859597656790934,
+        "recall": 0.608148148148148,
+        "f1-score": 0.5951927392219951,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.6859597656790934,
+        "recall": 0.6081481481481481,
+        "f1-score": 0.595192739221995,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "10ebc0e8680b910016e3cfb8e6dc41a5612613ab5580e7df8a96f881bea6ad41",
+    "macro_ovr_auroc": 0.8792230452674897,
+    "multiclass_brier": 0.726708468980039,
+    "ece_15_bins": 0.35205836658124573
+  },
+  {
+    "model": "dinov2_vitb14",
+    "experiment": "synthetic_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 3.0005176795783095,
+    "accuracy": 0.7810569663692519,
+    "macro_f1": 0.7083560272009346,
+    "balanced_accuracy": 0.7490297816259835,
+    "weighted_f1": 0.7573818529329996,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9439252336448598,
+        "recall": 0.9351851851851852,
+        "f1-score": 0.9395348837209302,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.5328467153284672,
+        "recall": 0.8390804597701149,
+        "f1-score": 0.6517857142857143,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 1,
+        "recall": 0.10810810810810811,
+        "f1-score": 0.1951219512195122,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9765100671140939,
+        "recall": 0.6783216783216783,
+        "f1-score": 0.8005502063273727,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.8382352941176471,
+        "recall": 0.9827586206896551,
+        "f1-score": 0.9047619047619048,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.6307692307692307,
+        "recall": 0.9507246376811594,
+        "f1-score": 0.7583815028901734,
+        "support": 345
+      },
+      "accuracy": 0.7810569663692519,
+      "macro avg": {
+        "precision": 0.820381090162383,
+        "recall": 0.7490297816259835,
+        "f1-score": 0.7083560272009346,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.843688611079953,
+        "recall": 0.7810569663692519,
+        "f1-score": 0.7573818529329996,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "9f549116e573f97704d3b0bd98a64170a6f5c5aa29d0e43af490da7bdc8c64a8",
+    "macro_ovr_auroc": 0.9665447171938463,
+    "multiclass_brier": 0.4108485135694099,
+    "ece_15_bins": 0.20055606016248728
+  },
+  {
+    "model": "dinov2_vitb14",
+    "experiment": "synthetic_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.3768427641540453,
+    "accuracy": 0.9607407407407408,
+    "macro_f1": 0.9605504320464339,
+    "balanced_accuracy": 0.9607407407407407,
+    "weighted_f1": 0.9605504320464339,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9911894273127754,
+        "recall": 1,
+        "f1-score": 0.995575221238938,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.8875502008032129,
+        "recall": 0.9822222222222222,
+        "f1-score": 0.9324894514767933,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 1,
+        "recall": 0.8622222222222222,
+        "f1-score": 0.9260143198090692,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.9487179487179487,
+        "recall": 0.9866666666666667,
+        "f1-score": 0.9673202614379085,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9777777777777777,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.9777777777777777,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9728506787330317,
+        "recall": 0.9555555555555556,
+        "f1-score": 0.9641255605381166,
+        "support": 225
+      },
+      "accuracy": 0.9607407407407408,
+      "macro avg": {
+        "precision": 0.9630143388907911,
+        "recall": 0.9607407407407407,
+        "f1-score": 0.9605504320464339,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9630143388907911,
+        "recall": 0.9607407407407408,
+        "f1-score": 0.9605504320464339,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "9f549116e573f97704d3b0bd98a64170a6f5c5aa29d0e43af490da7bdc8c64a8",
+    "macro_ovr_auroc": 0.9983904526748971,
+    "multiclass_brier": 0.07578828692399743,
+    "ece_15_bins": 0.036581848859786915
+  },
+  {
+    "model": "dinov2_vitb14",
+    "experiment": "mixed",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.1261466760866008,
+    "accuracy": 0.9876458476321208,
+    "macro_f1": 0.9784770946491453,
+    "balanced_accuracy": 0.979740454459345,
+    "weighted_f1": 0.9876514946629265,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9863013698630136,
+        "recall": 1,
+        "f1-score": 0.993103448275862,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.9325842696629213,
+        "recall": 0.9540229885057471,
+        "f1-score": 0.9431818181818182,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.952054794520548,
+        "recall": 0.9391891891891891,
+        "f1-score": 0.9455782312925171,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 1,
+        "recall": 0.9953379953379954,
+        "f1-score": 0.9976635514018691,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9956896551724138,
+        "recall": 0.9956896551724138,
+        "f1-score": 0.9956896551724138,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.997093023255814,
+        "recall": 0.9942028985507246,
+        "f1-score": 0.9956458635703919,
+        "support": 345
+      },
+      "accuracy": 0.9876458476321208,
+      "macro avg": {
+        "precision": 0.9772871854124517,
+        "recall": 0.979740454459345,
+        "f1-score": 0.9784770946491453,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9876987851498847,
+        "recall": 0.9876458476321208,
+        "f1-score": 0.9876514946629265,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "2927672de6d0da23a5a71d51920c5504aa7f1125464bc43f8835d1a2981c86dc",
+    "macro_ovr_auroc": 0.9994227351406365,
+    "multiclass_brier": 0.023450463723605073,
+    "ece_15_bins": 0.01164268260961053
+  },
+  {
+    "model": "dinov2_vitb14",
+    "experiment": "mixed",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.24608530668513362,
+    "accuracy": 0.9674074074074074,
+    "macro_f1": 0.9673390639745502,
+    "balanced_accuracy": 0.9674074074074074,
+    "weighted_f1": 0.9673390639745502,
+    "per_class_report": {
+      "Acne": {
+        "precision": 1,
+        "recall": 0.9955555555555555,
+        "f1-score": 0.9977728285077951,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.9424778761061947,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9445676274944568,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9723502304147466,
+        "recall": 0.9377777777777778,
+        "f1-score": 0.9547511312217195,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.961038961038961,
+        "recall": 0.9866666666666667,
+        "f1-score": 0.9736842105263158,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9570815450643777,
+        "recall": 0.9911111111111112,
+        "f1-score": 0.9737991266375546,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9726027397260274,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9594594594594594,
+        "support": 225
+      },
+      "accuracy": 0.9674074074074074,
+      "macro avg": {
+        "precision": 0.9675918920583846,
+        "recall": 0.9674074074074074,
+        "f1-score": 0.9673390639745502,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9675918920583846,
+        "recall": 0.9674074074074074,
+        "f1-score": 0.9673390639745502,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "2927672de6d0da23a5a71d51920c5504aa7f1125464bc43f8835d1a2981c86dc",
+    "macro_ovr_auroc": 0.9982156378600823,
+    "multiclass_brier": 0.0577286390897655,
+    "ece_15_bins": 0.028007815634762775
+  },
+  {
+    "model": "resnet50",
+    "experiment": "real_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.19399283357980468,
+    "accuracy": 0.970487302676733,
+    "macro_f1": 0.9551102408684433,
+    "balanced_accuracy": 0.9565412707154337,
+    "weighted_f1": 0.9705746760334755,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.985981308411215,
+        "recall": 0.9768518518518519,
+        "f1-score": 0.9813953488372092,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.8941176470588236,
+        "recall": 0.8735632183908046,
+        "f1-score": 0.8837209302325582,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.8961038961038961,
+        "recall": 0.9324324324324325,
+        "f1-score": 0.9139072847682119,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 1,
+        "recall": 0.9766899766899767,
+        "f1-score": 0.9882075471698113,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9707112970711297,
+        "recall": 1,
+        "f1-score": 0.9851380042462845,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.976878612716763,
+        "recall": 0.9797101449275363,
+        "f1-score": 0.9782923299565847,
+        "support": 345
+      },
+      "accuracy": 0.970487302676733,
+      "macro avg": {
+        "precision": 0.9539654602269713,
+        "recall": 0.9565412707154337,
+        "f1-score": 0.9551102408684433,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9709071495141401,
+        "recall": 0.970487302676733,
+        "f1-score": 0.9705746760334755,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "f022d18afc10ca10f80f3d23ea095e1804a73fabf52e218b9b7bfec689590855",
+    "macro_ovr_auroc": 0.9968095269128473,
+    "multiclass_brier": 0.053401435551925065,
+    "ece_15_bins": 0.021343195876112962
+  },
+  {
+    "model": "resnet50",
+    "experiment": "real_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 3.74246441549725,
+    "accuracy": 0.5511111111111111,
+    "macro_f1": 0.5575186745532599,
+    "balanced_accuracy": 0.5511111111111111,
+    "weighted_f1": 0.5575186745532599,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.719626168224299,
+        "recall": 0.6844444444444444,
+        "f1-score": 0.7015945330296127,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.34057971014492755,
+        "recall": 0.4177777777777778,
+        "f1-score": 0.37524950099800397,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.5217391304347826,
+        "recall": 0.4266666666666667,
+        "f1-score": 0.46943765281173594,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.44562334217506633,
+        "recall": 0.7466666666666667,
+        "f1-score": 0.5581395348837209,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9041095890410958,
+        "recall": 0.5866666666666667,
+        "f1-score": 0.7115902964959568,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.6535947712418301,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.5291005291005291,
+        "support": 225
+      },
+      "accuracy": 0.5511111111111111,
+      "macro avg": {
+        "precision": 0.5975454518770003,
+        "recall": 0.5511111111111111,
+        "f1-score": 0.5575186745532599,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.5975454518770001,
+        "recall": 0.5511111111111111,
+        "f1-score": 0.5575186745532599,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "f022d18afc10ca10f80f3d23ea095e1804a73fabf52e218b9b7bfec689590855",
+    "macro_ovr_auroc": 0.848554074074074,
+    "multiclass_brier": 0.7788431612180569,
+    "ece_15_bins": 0.3626827650158494
+  },
+  {
+    "model": "resnet50",
+    "experiment": "synthetic_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 2.8210514843783994,
+    "accuracy": 0.7103637611530542,
+    "macro_f1": 0.6764920275245383,
+    "balanced_accuracy": 0.6837820235059114,
+    "weighted_f1": 0.7033860805974749,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.943502824858757,
+        "recall": 0.7731481481481481,
+        "f1-score": 0.8498727735368957,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.5660377358490566,
+        "recall": 0.6896551724137931,
+        "f1-score": 0.6217616580310881,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.5333333333333333,
+        "recall": 0.21621621621621623,
+        "f1-score": 0.3076923076923077,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9631147540983607,
+        "recall": 0.5477855477855478,
+        "f1-score": 0.6983655274888558,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.8934426229508197,
+        "recall": 0.9396551724137931,
+        "f1-score": 0.9159663865546218,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.5159744408945687,
+        "recall": 0.936231884057971,
+        "f1-score": 0.6652935118434603,
+        "support": 345
+      },
+      "accuracy": 0.7103637611530542,
+      "macro avg": {
+        "precision": 0.7359009519974826,
+        "recall": 0.6837820235059114,
+        "f1-score": 0.6764920275245383,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.7758691329190843,
+        "recall": 0.7103637611530542,
+        "f1-score": 0.7033860805974749,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "0108fde828f770f8f0b296cf9592df8528f06331d2099c82d7cc11858449c3be",
+    "macro_ovr_auroc": 0.9142283834393691,
+    "multiclass_brier": 0.5143387807444463,
+    "ece_15_bins": 0.24152428615395952
+  },
+  {
+    "model": "resnet50",
+    "experiment": "synthetic_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.34624717149641854,
+    "accuracy": 0.9266666666666666,
+    "macro_f1": 0.9266379893461872,
+    "balanced_accuracy": 0.9266666666666666,
+    "weighted_f1": 0.9266379893461871,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9955156950672646,
+        "recall": 0.9866666666666667,
+        "f1-score": 0.9910714285714286,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.8617886178861789,
+        "recall": 0.9422222222222222,
+        "f1-score": 0.9002123142250531,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.8725099601593626,
+        "recall": 0.9733333333333334,
+        "f1-score": 0.9201680672268907,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.9026548672566371,
+        "recall": 0.9066666666666666,
+        "f1-score": 0.9046563192904656,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9720930232558139,
+        "recall": 0.9288888888888889,
+        "f1-score": 0.95,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9788359788359788,
+        "recall": 0.8222222222222222,
+        "f1-score": 0.893719806763285,
+        "support": 225
+      },
+      "accuracy": 0.9266666666666666,
+      "macro avg": {
+        "precision": 0.9305663570768726,
+        "recall": 0.9266666666666666,
+        "f1-score": 0.9266379893461872,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9305663570768727,
+        "recall": 0.9266666666666666,
+        "f1-score": 0.9266379893461871,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "0108fde828f770f8f0b296cf9592df8528f06331d2099c82d7cc11858449c3be",
+    "macro_ovr_auroc": 0.9953010699588477,
+    "multiclass_brier": 0.12492422034965496,
+    "ece_15_bins": 0.0522178742841438
+  },
+  {
+    "model": "resnet50",
+    "experiment": "mixed",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.26801062760986843,
+    "accuracy": 0.9663692518874399,
+    "macro_f1": 0.9521951017002229,
+    "balanced_accuracy": 0.9604860128910605,
+    "weighted_f1": 0.9666458716541985,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9813953488372092,
+        "recall": 0.9768518518518519,
+        "f1-score": 0.9791183294663574,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.819047619047619,
+        "recall": 0.9885057471264368,
+        "f1-score": 0.8958333333333334,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9280575539568345,
+        "recall": 0.8716216216216216,
+        "f1-score": 0.8989547038327527,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9906103286384976,
+        "recall": 0.9836829836829837,
+        "f1-score": 0.9871345029239766,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9912280701754386,
+        "recall": 0.9741379310344828,
+        "f1-score": 0.9826086956521739,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.9709302325581395,
+        "recall": 0.9681159420289855,
+        "f1-score": 0.969521044992743,
+        "support": 345
+      },
+      "accuracy": 0.9663692518874399,
+      "macro avg": {
+        "precision": 0.9468781922022899,
+        "recall": 0.9604860128910605,
+        "f1-score": 0.9521951017002229,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9680842345166555,
+        "recall": 0.9663692518874399,
+        "f1-score": 0.9666458716541985,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "02affa32bb20269bc696d98d6d5f04409d54e6ea9373e53f3a8a3cb6c9aca741",
+    "macro_ovr_auroc": 0.9974979749462062,
+    "multiclass_brier": 0.05747254750508758,
+    "ece_15_bins": 0.02809482487653651
+  },
+  {
+    "model": "resnet50",
+    "experiment": "mixed",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.3899062366384541,
+    "accuracy": 0.9377777777777778,
+    "macro_f1": 0.9378858739225363,
+    "balanced_accuracy": 0.9377777777777777,
+    "weighted_f1": 0.9378858739225365,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9954954954954955,
+        "recall": 0.9822222222222222,
+        "f1-score": 0.9888143176733781,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.8455598455598455,
+        "recall": 0.9733333333333334,
+        "f1-score": 0.9049586776859504,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9344978165938864,
+        "recall": 0.9511111111111111,
+        "f1-score": 0.9427312775330396,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.9251101321585903,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9292035398230089,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9726027397260274,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9594594594594594,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9742268041237113,
+        "recall": 0.84,
+        "f1-score": 0.9021479713603818,
+        "support": 225
+      },
+      "accuracy": 0.9377777777777778,
+      "macro avg": {
+        "precision": 0.9412488056095928,
+        "recall": 0.9377777777777777,
+        "f1-score": 0.9378858739225363,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9412488056095927,
+        "recall": 0.9377777777777778,
+        "f1-score": 0.9378858739225365,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "02affa32bb20269bc696d98d6d5f04409d54e6ea9373e53f3a8a3cb6c9aca741",
+    "macro_ovr_auroc": 0.9967683950617284,
+    "multiclass_brier": 0.1103239566265824,
+    "ece_15_bins": 0.0504748857021331
+  },
+  {
+    "model": "panderm_base",
+    "experiment": "real_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.04725963429687109,
+    "accuracy": 0.9903912148249828,
+    "macro_f1": 0.9851030447562467,
+    "balanced_accuracy": 0.9829530495572474,
+    "weighted_f1": 0.9903394316539522,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9863013698630136,
+        "recall": 1,
+        "f1-score": 0.993103448275862,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.9761904761904762,
+        "recall": 0.9425287356321839,
+        "f1-score": 0.9590643274853801,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9794520547945206,
+        "recall": 0.9662162162162162,
+        "f1-score": 0.9727891156462585,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9953488372093023,
+        "recall": 0.9976689976689976,
+        "f1-score": 0.9965075669383003,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9957081545064378,
+        "recall": 1,
+        "f1-score": 0.9978494623655914,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.991304347826087,
+        "recall": 0.991304347826087,
+        "f1-score": 0.991304347826087,
+        "support": 345
+      },
+      "accuracy": 0.9903912148249828,
+      "macro avg": {
+        "precision": 0.9873842067316397,
+        "recall": 0.9829530495572474,
+        "f1-score": 0.9851030447562467,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9903483283712119,
+        "recall": 0.9903912148249828,
+        "f1-score": 0.9903394316539522,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "6e38e6318fdb04bb963f7978adea6fbfa66db4accc5505815752e1d20f6c78b0",
+    "macro_ovr_auroc": 0.9998217420794249,
+    "multiclass_brier": 0.015218098570670902,
+    "ece_15_bins": 0.006457279541759221
+  },
+  {
+    "model": "panderm_base",
+    "experiment": "real_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 3.247264049381397,
+    "accuracy": 0.5925925925925926,
+    "macro_f1": 0.5791127711521722,
+    "balanced_accuracy": 0.5925925925925926,
+    "weighted_f1": 0.5791127711521723,
+    "per_class_report": {
+      "Acne": {
+        "precision": 1,
+        "recall": 0.7866666666666666,
+        "f1-score": 0.8805970149253731,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.44285714285714284,
+        "recall": 0.27555555555555555,
+        "f1-score": 0.33972602739726027,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.46633416458852867,
+        "recall": 0.8311111111111111,
+        "f1-score": 0.597444089456869,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.4847775175644028,
+        "recall": 0.92,
+        "f1-score": 0.6349693251533742,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9878048780487805,
+        "recall": 0.36,
+        "f1-score": 0.5276872964169381,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.6991869918699187,
+        "recall": 0.38222222222222224,
+        "f1-score": 0.4942528735632184,
+        "support": 225
+      },
+      "accuracy": 0.5925925925925926,
+      "macro avg": {
+        "precision": 0.6801601158214622,
+        "recall": 0.5925925925925926,
+        "f1-score": 0.5791127711521722,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.6801601158214622,
+        "recall": 0.5925925925925926,
+        "f1-score": 0.5791127711521723,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "6e38e6318fdb04bb963f7978adea6fbfa66db4accc5505815752e1d20f6c78b0",
+    "macro_ovr_auroc": 0.891755720164609,
+    "multiclass_brier": 0.7117068042855954,
+    "ece_15_bins": 0.32623453729682506
+  },
+  {
+    "model": "panderm_base",
+    "experiment": "synthetic_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 1.6225000896102626,
+    "accuracy": 0.7515442690459849,
+    "macro_f1": 0.7181326749795898,
+    "balanced_accuracy": 0.7293659713574757,
+    "weighted_f1": 0.7358524465501174,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.8313725490196079,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.9002123142250531,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.6373626373626373,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.651685393258427,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9285714285714286,
+        "recall": 0.2635135135135135,
+        "f1-score": 0.4105263157894737,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9662447257383966,
+        "recall": 0.5337995337995338,
+        "f1-score": 0.6876876876876877,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9294605809128631,
+        "recall": 0.9655172413793104,
+        "f1-score": 0.9471458773784355,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.5634517766497462,
+        "recall": 0.9652173913043478,
+        "f1-score": 0.7115384615384616,
+        "support": 345
+      },
+      "accuracy": 0.7515442690459849,
+      "macro avg": {
+        "precision": 0.8094106163757799,
+        "recall": 0.7293659713574757,
+        "f1-score": 0.7181326749795898,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.8215513359815203,
+        "recall": 0.7515442690459849,
+        "f1-score": 0.7358524465501174,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "9eed320f3ca8fdea71afd70d4d71633f97f63f945a3108e283a53edbb0fc5eb6",
+    "macro_ovr_auroc": 0.9624513559995673,
+    "multiclass_brier": 0.43596031541691427,
+    "ece_15_bins": 0.1914466268286447
+  },
+  {
+    "model": "panderm_base",
+    "experiment": "synthetic_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.09743255753994895,
+    "accuracy": 0.9740740740740741,
+    "macro_f1": 0.9741624819731279,
+    "balanced_accuracy": 0.974074074074074,
+    "weighted_f1": 0.9741624819731278,
+    "per_class_report": {
+      "Acne": {
+        "precision": 1,
+        "recall": 0.9911111111111112,
+        "f1-score": 0.9955357142857143,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.9356223175965666,
+        "recall": 0.9688888888888889,
+        "f1-score": 0.9519650655021834,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9644444444444444,
+        "recall": 0.9644444444444444,
+        "f1-score": 0.9644444444444444,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.9953917050691244,
+        "recall": 0.96,
+        "f1-score": 0.9773755656108597,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9778761061946902,
+        "recall": 0.9822222222222222,
+        "f1-score": 0.9800443458980045,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9734513274336283,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.975609756097561,
+        "support": 225
+      },
+      "accuracy": 0.9740740740740741,
+      "macro avg": {
+        "precision": 0.9744643167897423,
+        "recall": 0.974074074074074,
+        "f1-score": 0.9741624819731279,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9744643167897422,
+        "recall": 0.9740740740740741,
+        "f1-score": 0.9741624819731278,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "9eed320f3ca8fdea71afd70d4d71633f97f63f945a3108e283a53edbb0fc5eb6",
+    "macro_ovr_auroc": 0.9991809053497942,
+    "multiclass_brier": 0.041489028669728825,
+    "ece_15_bins": 0.01443377836986821
+  },
+  {
+    "model": "panderm_base",
+    "experiment": "mixed",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.0808436445617231,
+    "accuracy": 0.9800960878517502,
+    "macro_f1": 0.9728030026448499,
+    "balanced_accuracy": 0.9765638360653354,
+    "weighted_f1": 0.9801726106149554,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.96,
+        "recall": 1,
+        "f1-score": 0.9795918367346939,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.9325842696629213,
+        "recall": 0.9540229885057471,
+        "f1-score": 0.9431818181818182,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.94,
+        "recall": 0.9527027027027027,
+        "f1-score": 0.9463087248322147,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9976133651551312,
+        "recall": 0.9743589743589743,
+        "f1-score": 0.9858490566037735,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9914163090128756,
+        "recall": 0.9956896551724138,
+        "f1-score": 0.9935483870967742,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.9941348973607038,
+        "recall": 0.9826086956521739,
+        "f1-score": 0.9883381924198251,
+        "support": 345
+      },
+      "accuracy": 0.9800960878517502,
+      "macro avg": {
+        "precision": 0.9692914735319387,
+        "recall": 0.9765638360653354,
+        "f1-score": 0.9728030026448499,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9804914813950962,
+        "recall": 0.9800960878517502,
+        "f1-score": 0.9801726106149554,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "0fd7d42c58fa116221c0b335435de64fd298fc3c8da66aa75fdaeb8d594aaf00",
+    "macro_ovr_auroc": 0.9997236103577394,
+    "multiclass_brier": 0.033084532494863046,
+    "ece_15_bins": 0.016094000763326937
+  },
+  {
+    "model": "panderm_base",
+    "experiment": "mixed",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.13884205343441833,
+    "accuracy": 0.9711111111111111,
+    "macro_f1": 0.971239722781687,
+    "balanced_accuracy": 0.971111111111111,
+    "weighted_f1": 0.9712397227816869,
+    "per_class_report": {
+      "Acne": {
+        "precision": 1,
+        "recall": 0.9911111111111112,
+        "f1-score": 0.9955357142857143,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.9166666666666666,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.946236559139785,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9772727272727273,
+        "recall": 0.9555555555555556,
+        "f1-score": 0.9662921348314607,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.9734513274336283,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.975609756097561,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9777777777777777,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.9777777777777777,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9861111111111112,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9659863945578231,
+        "support": 225
+      },
+      "accuracy": 0.9711111111111111,
+      "macro avg": {
+        "precision": 0.9718799350436518,
+        "recall": 0.971111111111111,
+        "f1-score": 0.971239722781687,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9718799350436519,
+        "recall": 0.9711111111111111,
+        "f1-score": 0.9712397227816869,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "0fd7d42c58fa116221c0b335435de64fd298fc3c8da66aa75fdaeb8d594aaf00",
+    "macro_ovr_auroc": 0.99920329218107,
+    "multiclass_brier": 0.04976313064630302,
+    "ece_15_bins": 0.025033322396101718
+  },
+  {
+    "model": "vmamba_tiny_s2l5",
+    "experiment": "real_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.17247827273281136,
+    "accuracy": 0.970487302676733,
+    "macro_f1": 0.9594091692652268,
+    "balanced_accuracy": 0.96218805287396,
+    "weighted_f1": 0.97018126450687,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.972972972972973,
+        "recall": 1,
+        "f1-score": 0.9863013698630136,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.9042553191489362,
+        "recall": 0.9770114942528736,
+        "f1-score": 0.9392265193370166,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9191176470588235,
+        "recall": 0.8445945945945946,
+        "f1-score": 0.8802816901408451,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9929078014184397,
+        "recall": 0.9790209790209791,
+        "f1-score": 0.9859154929577465,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9914163090128756,
+        "recall": 0.9956896551724138,
+        "f1-score": 0.9935483870967742,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.9656160458452722,
+        "recall": 0.9768115942028985,
+        "f1-score": 0.9711815561959655,
+        "support": 345
+      },
+      "accuracy": 0.970487302676733,
+      "macro avg": {
+        "precision": 0.9577143492428868,
+        "recall": 0.96218805287396,
+        "f1-score": 0.9594091692652268,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9704635229985876,
+        "recall": 0.970487302676733,
+        "f1-score": 0.97018126450687,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "3833ef0ad4179b7e03a606272b4227c813cd54b66dbfa245183a4ea6fb87607d",
+    "selective_scan_backend": "official_cuda_oflex_forward_only",
+    "inference_torch_version": "2.11.0+cu130",
+    "inference_cuda_version": "13.0",
+    "macro_ovr_auroc": 0.9977893569347845,
+    "multiclass_brier": 0.051351413419126586,
+    "ece_15_bins": 0.022763764134153756
+  },
+  {
+    "model": "vmamba_tiny_s2l5",
+    "experiment": "real_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 2.8644699857710103,
+    "accuracy": 0.6118518518518519,
+    "macro_f1": 0.6156128518902436,
+    "balanced_accuracy": 0.6118518518518519,
+    "weighted_f1": 0.6156128518902437,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.8577981651376146,
+        "recall": 0.8311111111111111,
+        "f1-score": 0.8442437923250564,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.3951219512195122,
+        "recall": 0.36,
+        "f1-score": 0.3767441860465116,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.5547169811320755,
+        "recall": 0.6533333333333333,
+        "f1-score": 0.6,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.5347222222222222,
+        "recall": 0.6844444444444444,
+        "f1-score": 0.6003898635477583,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9662162162162162,
+        "recall": 0.6355555555555555,
+        "f1-score": 0.7667560321715817,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.504424778761062,
+        "recall": 0.5066666666666667,
+        "f1-score": 0.5055432372505543,
+        "support": 225
+      },
+      "accuracy": 0.6118518518518519,
+      "macro avg": {
+        "precision": 0.6355000524481171,
+        "recall": 0.6118518518518519,
+        "f1-score": 0.6156128518902436,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.6355000524481171,
+        "recall": 0.6118518518518519,
+        "f1-score": 0.6156128518902437,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "3833ef0ad4179b7e03a606272b4227c813cd54b66dbfa245183a4ea6fb87607d",
+    "selective_scan_backend": "official_cuda_oflex_forward_only",
+    "inference_torch_version": "2.11.0+cu130",
+    "inference_cuda_version": "13.0",
+    "macro_ovr_auroc": 0.878727242798354,
+    "multiclass_brier": 0.6669766660862907,
+    "ece_15_bins": 0.3010246176410604
+  },
+  {
+    "model": "vmamba_tiny_s2l5",
+    "experiment": "synthetic_only",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 3.2857313081842614,
+    "accuracy": 0.7117364447494853,
+    "macro_f1": 0.6729953243653283,
+    "balanced_accuracy": 0.6967500335316427,
+    "weighted_f1": 0.6927654670535689,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9685863874345549,
+        "recall": 0.8564814814814815,
+        "f1-score": 0.9090909090909091,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.5981308411214953,
+        "recall": 0.735632183908046,
+        "f1-score": 0.6597938144329897,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.6585365853658537,
+        "recall": 0.18243243243243243,
+        "f1-score": 0.2857142857142857,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9724770642201835,
+        "recall": 0.49417249417249415,
+        "f1-score": 0.6553323029366306,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.737012987012987,
+        "recall": 0.978448275862069,
+        "f1-score": 0.8407407407407408,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.543918918918919,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.687299893276414,
+        "support": 345
+      },
+      "accuracy": 0.7117364447494853,
+      "macro avg": {
+        "precision": 0.7464437973456656,
+        "recall": 0.6967500335316427,
+        "f1-score": 0.6729953243653283,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.7786871366246254,
+        "recall": 0.7117364447494853,
+        "f1-score": 0.6927654670535689,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "0cd6beb6d3cbe29ea8dd09fb97ddf9f12694e4e86f4bf29dfdd59d7f49510a05",
+    "selective_scan_backend": "official_cuda_oflex_forward_only",
+    "inference_torch_version": "2.11.0+cu130",
+    "inference_cuda_version": "13.0",
+    "macro_ovr_auroc": 0.9260215083430493,
+    "multiclass_brier": 0.5211758473960061,
+    "ece_15_bins": 0.2510043635667802
+  },
+  {
+    "model": "vmamba_tiny_s2l5",
+    "experiment": "synthetic_only",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.3094025385236658,
+    "accuracy": 0.9518518518518518,
+    "macro_f1": 0.9518526999440713,
+    "balanced_accuracy": 0.9518518518518518,
+    "weighted_f1": 0.9518526999440713,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9955555555555555,
+        "recall": 0.9955555555555555,
+        "f1-score": 0.9955555555555555,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.8622047244094488,
+        "recall": 0.9733333333333334,
+        "f1-score": 0.9144050104384134,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9774774774774775,
+        "recall": 0.9644444444444444,
+        "f1-score": 0.970917225950783,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.954954954954955,
+        "recall": 0.9422222222222222,
+        "f1-score": 0.9485458612975392,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9606986899563319,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.9691629955947136,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9747474747474747,
+        "recall": 0.8577777777777778,
+        "f1-score": 0.9125295508274232,
+        "support": 225
+      },
+      "accuracy": 0.9518518518518518,
+      "macro avg": {
+        "precision": 0.9542731461835406,
+        "recall": 0.9518518518518518,
+        "f1-score": 0.9518526999440713,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9542731461835405,
+        "recall": 0.9518518518518518,
+        "f1-score": 0.9518526999440713,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "0cd6beb6d3cbe29ea8dd09fb97ddf9f12694e4e86f4bf29dfdd59d7f49510a05",
+    "selective_scan_backend": "official_cuda_oflex_forward_only",
+    "inference_torch_version": "2.11.0+cu130",
+    "inference_cuda_version": "13.0",
+    "macro_ovr_auroc": 0.997687242798354,
+    "multiclass_brier": 0.08258379949912334,
+    "ece_15_bins": 0.0396448347303602
+  },
+  {
+    "model": "vmamba_tiny_s2l5",
+    "experiment": "mixed",
+    "test_domain": "real_test",
+    "n": 1457,
+    "loss": 0.26259802268281685,
+    "accuracy": 0.9732326698695951,
+    "macro_f1": 0.9603668436679901,
+    "balanced_accuracy": 0.965309201897158,
+    "weighted_f1": 0.9732803876848783,
+    "per_class_report": {
+      "Acne": {
+        "precision": 0.9771689497716894,
+        "recall": 0.9907407407407407,
+        "f1-score": 0.9839080459770115,
+        "support": 216
+      },
+      "Fungal_infection": {
+        "precision": 0.865979381443299,
+        "recall": 0.9655172413793104,
+        "f1-score": 0.9130434782608695,
+        "support": 87
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9357142857142857,
+        "recall": 0.8851351351351351,
+        "f1-score": 0.9097222222222222,
+        "support": 148
+      },
+      "Normal_Skin": {
+        "precision": 0.9952830188679245,
+        "recall": 0.9836829836829837,
+        "f1-score": 0.9894490035169988,
+        "support": 429
+      },
+      "Skin_cancer": {
+        "precision": 0.9828326180257511,
+        "recall": 0.9870689655172413,
+        "f1-score": 0.9849462365591398,
+        "support": 232
+      },
+      "Vitiligo": {
+        "precision": 0.9825581395348837,
+        "recall": 0.9797101449275363,
+        "f1-score": 0.9811320754716981,
+        "support": 345
+      },
+      "accuracy": 0.9732326698695951,
+      "macro avg": {
+        "precision": 0.9565893988929721,
+        "recall": 0.965309201897158,
+        "f1-score": 0.9603668436679901,
+        "support": 1457
+      },
+      "weighted avg": {
+        "precision": 0.9738301676306211,
+        "recall": 0.9732326698695951,
+        "f1-score": 0.9732803876848783,
+        "support": 1457
+      }
+    },
+    "test_manifest_sha256": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+    "checkpoint_sha256": "86231bdc317f7f1e79ea5b391a686e1b35d4a1df71d89c483ba73137d7085871",
+    "selective_scan_backend": "official_cuda_oflex_forward_only",
+    "inference_torch_version": "2.11.0+cu130",
+    "inference_cuda_version": "13.0",
+    "macro_ovr_auroc": 0.9977886927646203,
+    "multiclass_brier": 0.0487028488170726,
+    "ece_15_bins": 0.02220964268126057
+  },
+  {
+    "model": "vmamba_tiny_s2l5",
+    "experiment": "mixed",
+    "test_domain": "synthetic_test",
+    "n": 1350,
+    "loss": 0.31142522379262255,
+    "accuracy": 0.9562962962962963,
+    "macro_f1": 0.9563043048973398,
+    "balanced_accuracy": 0.9562962962962963,
+    "weighted_f1": 0.9563043048973399,
+    "per_class_report": {
+      "Acne": {
+        "precision": 1,
+        "recall": 0.9955555555555555,
+        "f1-score": 0.9977728285077951,
+        "support": 225
+      },
+      "Fungal_infection": {
+        "precision": 0.8875502008032129,
+        "recall": 0.9822222222222222,
+        "f1-score": 0.9324894514767933,
+        "support": 225
+      },
+      "Hyper_Pigmentation": {
+        "precision": 0.9728506787330317,
+        "recall": 0.9555555555555556,
+        "f1-score": 0.9641255605381166,
+        "support": 225
+      },
+      "Normal_Skin": {
+        "precision": 0.9464285714285714,
+        "recall": 0.9422222222222222,
+        "f1-score": 0.9443207126948775,
+        "support": 225
+      },
+      "Skin_cancer": {
+        "precision": 0.9565217391304348,
+        "recall": 0.9777777777777777,
+        "f1-score": 0.967032967032967,
+        "support": 225
+      },
+      "Vitiligo": {
+        "precision": 0.9851485148514851,
+        "recall": 0.8844444444444445,
+        "f1-score": 0.9320843091334895,
+        "support": 225
+      },
+      "accuracy": 0.9562962962962963,
+      "macro avg": {
+        "precision": 0.9580832841577894,
+        "recall": 0.9562962962962963,
+        "f1-score": 0.9563043048973398,
+        "support": 1350
+      },
+      "weighted avg": {
+        "precision": 0.9580832841577893,
+        "recall": 0.9562962962962963,
+        "f1-score": 0.9563043048973399,
+        "support": 1350
+      }
+    },
+    "test_manifest_sha256": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7",
+    "checkpoint_sha256": "86231bdc317f7f1e79ea5b391a686e1b35d4a1df71d89c483ba73137d7085871",
+    "selective_scan_backend": "official_cuda_oflex_forward_only",
+    "inference_torch_version": "2.11.0+cu130",
+    "inference_cuda_version": "13.0",
+    "macro_ovr_auroc": 0.9980605761316871,
+    "multiclass_brier": 0.074484258567794,
+    "ece_15_bins": 0.035526420187067025
+  }
+]
