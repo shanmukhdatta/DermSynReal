@@ -25,3 +25,7 @@
 Real: `/kaggle/input/datasets/shanmukhadattaboda/facial-dermatology-image-dataset`. Synthetic: `/kaggle/input/datasets/shanmukhadattaboda/facial-dermatology-synthetic-image-dataset`. Use exact mounted structures and frozen test manifests. Original raw collection directory may be `Face_Skin_datset`. The six-class prompt banks live in [prompts](../prompts/) and actual run manifests/weights remain private Kaggle outputs.
 
 For each completed execution, preserve: notebook code version SHA, output ZIP SHA, dataset version, class order, seed, checkpoint SHA, adapter/generator SHA, train configuration, validation-selection method, preprocessing transforms, environment, error logs, run date, and owner-approved aggregate results. **Never fabricate a Kaggle version URL.**
+
+## Archive update (2026-11-04)
+
+The five chat-provided source notebooks have been sanitized (outputs and runtime metadata stripped) and added to [audits/](audits/). This is a **code archival action only**, not five newly completed Kaggle executions. Only the overnight four-work suite has a user-supplied executed notebook and corresponding full results ZIP; all other audit notebooks are CODE ONLY pending actual user execution evidence.

@@ -17,3 +17,7 @@ To prevent divergent duplicates, **we do not copy the 63 notebooks into DensemVL
 See [../NOTEBOOK_REGISTRY.csv](../NOTEBOOK_REGISTRY.csv) for all 63 verified notebook paths and exact role/evidence classification.
 
 **Important:** the separate executed overnight four-work notebook, later source CNN and Phase 6–8 Kaggle notebooks were supplied in chat, not part of the 63 canonical notebook files at audit time; see [../KAGGLE_EXECUTION.md](../KAGGLE_EXECUTION.md). Only re-upload sanitized source copies if you intentionally want to version new experimental code. Do not commit executed outputs that expose images or private paths.
+
+## Archived additional audit code
+
+The five sanitized chat-provided audit notebooks are now retained under [../audits/](../audits/), including the source of the **actually executed** overnight audit. These are **additional** to the original 63 canonical research notebooks; see their per-notebook execution status in [../audits/README.md](../audits/README.md).
