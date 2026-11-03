@@ -108,3 +108,9 @@ No private patient images, source identifiers, patient-level metadata, trained m
 ## Working paper
 
 The draft resides under [`paper/manuscript/`](paper/manuscript/README.md). Results and limitations should be integrated only with properly qualified claims, uncertainty analysis, label audit and provenance checks. **No CVPR acceptance, publication readiness or clinical claims are asserted by this repository.**
+
+## COMPASS — Synthetic Utility and Subset Selection Research
+
+The [COMPASS research track](COMPASS/README.md) (**Class-Orthogonal Matrix Pruning for Asymmetric Synthetic Selection**) documents a proposed method for scoring generated Acne images with a real-only classifier and choosing a class-aware, exact-budget subset **before** new mixed-model training. Its [mathematical specification](COMPASS/02_MATHEMATICAL_SPECIFICATION.md), [end-to-end work packages](COMPASS/03_IMPLEMENTATION_PLAN.md), [Kaggle notebook blueprint](COMPASS/04_KAGGLE_NOTEBOOK_BLUEPRINT.md), [evaluation protocol](COMPASS/05_EXPERIMENTS_AND_VALIDATION.md), and [execution checklist](COMPASS/07_IMPLEMENTATION_CHECKLIST.md) are provided as implementation instructions.
+
+**COMPASS status:** documentation complete; candidate eligibility, checkpoints, implementation, Kaggle runs and empirical gains remain unverified. Acne prompt bank splits are 210 train / 45 validation / 45 test prompts; generated images must be filtered using the actual image-level manifest before selection. These new documents do not modify the prior 36 cross-domain evaluation results.
