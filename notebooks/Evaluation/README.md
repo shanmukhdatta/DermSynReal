@@ -62,3 +62,8 @@ Read `docs/EXECUTION_GUIDE.md` for the full upstream acquisition, generation, sp
 
 
 The paper's statistics are computationally prepared but unpopulated: paired group-bootstrap 95% intervals in Evaluation 04, train-seed mean/sample SD and matched arm differences in Evaluation 07, source-specific class metrics, confusion matrices and calibration. Check genuine patient/visual group independence and multiple comparisons before inferential claims; do not invent p-values or present train seeds as independent real test cohorts.
+
+
+## Reported-result plotting handoff (November 2026)
+
+[09_CrossDomain_Reported_Results_Paper_Figures.ipynb](09_CrossDomain_Reported_Results_Paper_Figures.ipynb) is a **CPU-only** postprocessing notebook. It validates the 36-row reported checkpoint/domain grid and emits descriptive means, the full macro-F1 matrix, and mixed-minus-real-only real-test plots. It does not train a source classifier, reconstruct loss curves or compute per-image paired statistical uncertainty; those experiments remain pending.
