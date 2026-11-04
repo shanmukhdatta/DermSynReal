@@ -30,3 +30,5 @@ The short and extended forms are **two renderings of the same DermSynReal study*
 **No invented empirical illustration:** the PDF includes an *original method diagram* and an *actual-data descriptive macro-F1 plot*. Real training/validation curves, a synthetic face montage, confusion matrices and external source results have not been supplied with verified provenance, so these are explicitly pending. Do not use AI-generated example faces and label them as outputs from the Kaggle experiment.
 
 The unresolved data provenance, group identity, clinical labels, source-vs-domain shortcut models, paired uncertainty and independent evaluation are enumerated in [final paper gates](../../docs/FINAL_MANUSCRIPT_COMPLETION_GATES.md). Authorship, affiliations, publication-ready venue template and professional proofreading remain to be completed.
+
+The companion [CPU-only paper-figures notebook](../../notebooks/Evaluation/09_CrossDomain_Reported_Results_Paper_Figures.ipynb) rebuilds descriptive figures directly from the exact existing CSV and validates the complete 36-record matrix.
