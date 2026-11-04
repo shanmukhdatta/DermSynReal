@@ -46,3 +46,6 @@
 ## Paper figure regeneration
 
 [Evaluation notebook 09](../notebooks/Evaluation/09_CrossDomain_Reported_Results_Paper_Figures.ipynb) reads the committed 36-row result CSV and writes plots/summary CSVs without a GPU. It intentionally does **not** fabricate training histories, prediction-level uncertainty or disease provenance.
+
+## New manuscript completion notebook (not executed)
+[Paired grouped bootstrap scaffold](../experiments/paper_completion/03_paired_statistics/12_Paired_Cluster_Bootstrap_NOT_RUN.ipynb) is designed for the original private 18-checkpoint by 1,457-image real-test prediction rows. It validates input alignment and computes paired clustered intervals once actual files are attached; it contains **no saved empirical outputs**. Other future audit protocols and intentionally blank result tables live in [paper completion](../experiments/paper_completion/README.md).
