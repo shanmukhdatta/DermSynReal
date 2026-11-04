@@ -26,3 +26,7 @@
 5. Write the final paper using qualified measured results and negative findings, with an appropriately scoped contribution and explicit limitations.
 
 See [the full audit](../reports/experiments/2026-11-cross-domain/FINAL_CROSS_DOMAIN_AUDIT.md) and [next audit protocol](NEXT_AUDITS.md).
+
+
+## Manuscript completion track (4 November 2026)
+The final empirical DermSynReal paper is drafted in [short](../paper/2026_cross_domain/SHORT_MANUSCRIPT.md) and [extended](../paper/2026_cross_domain/EXTENDED_METHODOLOGY.md) textual forms using the **already reported** 36-evaluation results. They are evidence-aware drafts, not verified medical diagnosis claims. The four remaining audits and their exact status are in [FINAL_MANUSCRIPT_COMPLETION_GATES.md](FINAL_MANUSCRIPT_COMPLETION_GATES.md). Existing model and generation notebooks are preserved unchanged; a source notebook without saved outputs does not equal an independently rerun experiment.
