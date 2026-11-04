@@ -105,6 +105,10 @@ See [audit plan](docs/NEXT_AUDITS.md).
 
 No private patient images, source identifiers, patient-level metadata, trained model weights, Kaggle runtime secrets, or unreviewed raw image predictions are committed. An uploader-selected Kaggle license does **not** establish that third-party photographs are appropriately licensed or consented. Do not assume model accuracy implies clinical reliability. Research is exploratory, not a medical device or diagnostic recommendation.
 
+## Final research handoff (4 November 2026)
+
+**[START HERE — final execution checklist](experiments/paper_completion/START_HERE_FINAL_CHECK.md)**: first verify actual Kaggle outputs and hashes, then use the validated inference-to-frozen-manifest bridge to prepare grouped per-image predictions. The four manuscript-completion experiments remain pending. This is not a declaration of publication readiness.
+
 ## Paper source and evidence status
 
 Current compiled LaTeX sources are in [paper/compiled_sources](paper/compiled_sources/README.md) (revised 6-page short form and 19-page extended form); the [older pre-results manuscript](paper/manuscript/README.md) is kept for historical traceability only. The current papers reflect the reported 36-evaluation grid while identifying unfinished clinical/provenance and statistical audits. **Neither publication readiness nor medical diagnostic validity is claimed.**
