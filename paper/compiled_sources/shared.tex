@@ -16,6 +16,13 @@
 \usepackage{fancyhdr}
 \usepackage{enumitem}
 \newcommand{\pending}[1]{\textcolor{red!70!black}{\textbf{[PENDING: #1]}}}
+\newcommand{\blankresult}{\rule{0pt}{2.1ex}\makebox[1.1cm][c]{\phantom{0.0000}}}
+\newcommand{\blankwide}{\rule{0pt}{2.1ex}\makebox[1.7cm][c]{\phantom{0.0000}}}
+\newcommand{\emptyfigure}[2]{%
+\begin{figure}[htbp]\centering
+\fbox{\parbox[c][3cm][c]{0.88\linewidth}{\centering\textcolor{red!70!black}{\textbf{PENDING -- NO EMPIRICAL IMAGE INSERTED}}\\[6pt]\footnotesize #2}}
+\caption{#1. This panel will be filled only from preserved experiment outputs.}\end{figure}}
+
 \newcommand{\R}{\mathcal{R}}
 \newcommand{\Sset}{\mathcal{S}}
 \setlength{\parindent}{1em}
@@ -32,22 +39,31 @@ Synthetic visual examples are commonly used to augment scarce labeled images, bu
 \noindent\textbf{Keywords:} synthetic medical images; facial dermatology; latent diffusion; LoRA; domain shift; cross-domain evaluation; reproducibility.
 
 \section{Introduction}
-Visual recognition systems trained on clinical-looking photographs may perform differently when exposed to synthetic images created with text-conditioned generators. A generated image can satisfy a class prompt yet depart from photographs in texture, background, acquisition pipeline, lesion geometry or class prevalence. Consequently, high classification accuracy on a synthetic test set is not evidence of useful transfer to the real-image domain. Prior studies have found benefits from synthetic augmentation under some distribution shifts \citep{ktena2024,synthmed2024}; diffusion-based dermatology work has also emphasized semantic consistency and expert validation \citep{dermaflux2026,clinical2026}.
+Visual recognition systems trained on clinical-looking photographs may perform differently when exposed to synthetic images created with text-conditioned generators. A generated image can satisfy a class prompt yet depart from photographs in texture, background, acquisition pipeline, lesion geometry or class prevalence. Consequently, high classification accuracy on a synthetic test set is not evidence of useful transfer to the real-image domain. Prior work reports improvements from synthetic augmentation in selected settings, including distribution shift and fairness evaluations \citep{ktena2024,synthmed2024}. Conversely, specialized dermatology synthesis work emphasizes that text-conditioned appearance and clinical consistency need separate assessment \citep{dermaflux2026,clinical2026,dermt2im2024}. Our study does not presuppose that augmentation is universally helpful.
 
 This paper asks three questions: (RQ1) How do the three training regimes compare on the same real test images? (RQ2) How asymmetric is transfer when the identical trained checkpoint is evaluated in the other domain? (RQ3) Which image-source and statistical checks must be passed before the observed differences can be attributed to meaningful morphology or synthetic shortcuts? Unlike a synthetic-image selection method, this study does not introduce a new utility estimator, coreset solver or clinical diagnostic model. Its subject is the empirical behavior of an existing generation-and-classification system.
 
 Our concrete contributions are a traceable real-image grouping and fixed-split pipeline, class-specific diffusion/LoRA and prompt-family processing artifacts, and a unified 36-evaluation checkpoint matrix with explicit verification limits. The main limitation is equally central: a high internal score on a collection assembled from heterogeneous web sources can reflect data provenance and photographic shortcuts. We therefore treat pending audits as required experiments rather than post-hoc explanations.
 
+
+\subsection{Contribution scope and evaluation logic}
+We separate three objects that are often conflated: an image generator, a training set assembled using its outputs, and a classifier's response to an evaluation domain. The study's central contribution is not a novel network block but a reproducible account of how those objects interact across six architectural families. The observed 36-checkpoint matrix constitutes a fixed historical analysis; the planned causal and source-confounding studies are independent evidence gates. Accordingly, a loss of F1 after mixing synthetic samples is a \emph{descriptive association} for these checkpoints rather than proof that individual generated images are harmful. We do not report confidence intervals from nonexistent per-image predictions.
+
 \section{Related Work}
-\textbf{Dermatology image collections.} Public dermatology collections differ in acquisition setting, label granularity and annotation provenance. Fitzpatrick17k and SCIN illustrate distinct collection and evaluation contexts \citep{fitzpatrick2021,scin2024}. Our six labels are practical folder-level research categories, not clinician-adjudicated diagnosis codes.
+\textbf{Dermatology evaluation is dataset-dependent.} Fitzpatrick17k and the Skin Condition Image Network (SCIN) show how acquisition conditions, class definitions, photographic appearance and label provenance shape downstream evaluation \citep{fitzpatrick2021,scin2024}. Neither dataset supplies a simple, directly exchangeable six-class facial diagnostic ground truth for this study. We therefore refrain from treating a folder-derived label as a clinically adjudicated diagnosis.
 
-\textbf{Generated medical images.} Latent diffusion models enable text-conditioned image generation \citep{rombach2022}; LoRA adapts large pretrained weights through trainable low-rank updates \citep{hu2022}. Prior medical imaging research has evaluated synthetic training for generalization and fairness \citep{ktena2024,synthmed2024}; recent dermatology generators such as DermaFlux use attribute-guided image-text pairs \citep{dermaflux2026}. A recent systematic review highlights the importance of task-based evaluation and reproducibility \citep{review2026}. These works motivate separating image realism from downstream held-out domain performance.
+\textbf{Diffusion, adaptation and dermatology-specific synthesis.} Latent diffusion creates image samples in a learned representation conditioned on text \citep{rombach2022}; low-rank adaptation makes fine-tuning a large generator tractable \citep{hu2022}. Derm-T2IM explored dermatological synthetic lesion augmentation \citep{dermt2im2024}. DermaFlux investigated attribute-conditioned skin-lesion generation with rectified flows and downstream binary classification \citep{dermaflux2026}. Marini et al. considered synthetic clinical-note alignment and post-generation filtering \citep{clinical2026}. These are related but distinct settings: our photographs are grouped into six broad \emph{facial} categories, and our primary question concerns the transfer of already trained discriminative checkpoints between two evaluation domains.
 
-\textbf{Our position.} Rather than claiming a novel image generator or a new classifier architecture, we systematically compare six saved model families under a paired domain-evaluation protocol. The use of both real and synthetic test domains exposes a question hidden by single-domain reporting: can an apparently strong synthetic-trained model recognize collected real photographs?
+\textbf{Synthetic utility and evaluation validity.} Medical-imaging studies have found improvements from augmentation in some domains \citep{ktena2024,synthmed2024}; a recent resource-oriented review documents heterogeneity in synthetic-image quality measurement and release practice \citep{review2026}. Such findings do not eliminate the possibility of generator artifacts, label mismatch or class--source confounding. We therefore compare within-domain and cross-domain scores, preserve a non-augmented baseline, and document the evidence required to determine whether generated data are genuinely useful.
+
+\textbf{Research gap and limits of novelty.} A six-model evaluation is not itself a new synthesis method. What remains underexplored in \emph{this collected, reproducibly versioned benchmark} is how consistently real/synthetic generalization asymmetry appears across backbones with different pretraining, and whether source-only shortcuts can explain part of that asymmetry. The historical matrix answers the descriptive question; the reserved audits are needed to test mechanisms. Claims of general novelty will be revised after comparison with the complete closest-work literature.
 
 \section{Data Provenance and Leakage-Aware Partitioning}
 \subsection{Research taxonomy and collection}
 The class order is Acne, Fungal infection, Hyperpigmentation, Normal skin, Skin cancer and Vitiligo. The raw collection \citep{datasetraw} contains 9,791 files. Six images involved conflicting labels and were quarantined, leaving 9,785 eligible files. This is an image-count statement, not a count of unique patients. The ``Skin cancer'' and ``Fungal infection'' buckets are broad, and original labels, disease morphology and rights of reuse still need expert/source review.
+
+\subsection{Collection provenance and diagnostic uncertainty}
+The source corpus was assembled from web-origin image collections and made available through the project dataset page. The present metadata do not yet establish a single standardized photographic acquisition protocol or expert diagnosis review. Source website, image-origin collection, licensing terms, label mapping and possible multiple occurrences of the same patient are distinct unknowns. We preserve original source provenance separately from target label to make source--class confounding testable; missing provenance is recorded as missing, not guessed. In particular, ``Skin cancer'' may aggregate heterogeneous malignant and potentially premalignant presentations, and ``Normal skin'' may conceal non-target conditions. The study is about classification within a collected taxonomy, not clinical triage.
 
 \subsection{Real-image preprocessing}
 The executed real preprocessing notebook decodes and checks source files, retains SHA-256 and pixel signatures, proposes exact and mirrored/perceptual near-duplicate pairs, and compares original/mirrored ImageNet-pretrained ResNet-50 embeddings. Candidate similarity links are consolidated using Union--Find; conflicting-label clusters are quarantined. The reported visual cosine threshold is 0.90 and the split seed is 42. Matching group IDs are assigned to a single partition. This reduces detectable image-level cross-split reuse but \emph{does not establish patient independence}.
@@ -70,6 +86,23 @@ Group-stratified image partitions address a narrower question than patient- or h
 The repo contains separate generation/LoRA notebook sequences for all six classes. The authored prompt banks specify attributes such as facial location, color, texture, lesion configuration, viewpoint and illumination; each class has a planned 300-prompt bank organized in families and partitioned 210 training, 45 validation and 45 test prompts. These are \emph{prompt} partitions, not unique patient groups. Under a five-image-per-prompt setting the nominal output is 1,050 train-family candidates and 225 per diagnostic family partition per class; actual accepted output counts must come from the generation manifests. Earlier generator notebooks include base and class-specific conditioning variants; the corrected notebook index lists SD 2.1 generation and six class-specific LoRA adaptations. A legacy normal-skin SDXL notebook is also retained. We do not assume every saved image used an identical generator revision.
 
 Conditioned generation can be written as $x_{p,k}=G_{\theta,\phi}(p,z_k;\gamma)$, with prompt $p$, seed/noise $z_k$, base model $\theta$, optional LoRA $\phi$ and sampler configuration $\gamma$. Low-rank adaptation uses $W'=W+BA$, where $A,B$ are the learned low-rank factors. Only the frozen real \emph{training} partition is eligible for disease-adapter fitting; generation prompts and adapters must not be tuned to held-out test performance. Prompts serve as intended labels, not confirmed medical diagnoses.
+
+\subsection{Source-preserving generator protocol}
+For reproducibility, a generated image should be identified by the tuple (class, prompt identifier, prompt family, partition, base checkpoint revision, adapter revision, text-conditioning mode, random seed, inference scheduler, guidance scale, sampling steps, resolution). The corrected six-class generator notebooks and their LoRA counterparts are indexed in \texttt{notebooks/Generation/}; older SDXL and concept-conditioning variants are retained as separate historical sources, not silently treated as identical SD 2.1 images. Prompt templates vary visible lesion or pigment attributes, facial region, scale/severity, viewpoint and illumination. Generic disease-name prompts, morphology-detailed prompts, and generated outputs should not be described as a successfully matched prompt ablation without generator-controlled runs. Negative prompts and long-prompt truncation/conditioning must be recovered from run records; no fixed values are invented here.
+\ifextended
+\begin{table}[htbp]\centering\small
+\caption{Generator lineage and accepted-image evidence to extract from the original six class-specific Kaggle manifests. Blank cells are deliberate.}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}\toprule
+Class & Exact generator/LoRA revision & Reviewed train-family count\\\midrule
+Acne & \blankresult & \blankresult\\
+Fungal & \blankresult & \blankresult\\
+Hyperpigmentation & \blankresult & \blankresult\\
+Normal & \blankresult & \blankresult\\
+Skin cancer & \blankresult & \blankresult\\
+Vitiligo & \blankresult & \blankresult\\\bottomrule
+\end{tabularx}\label{tab:generator-lineage}\end{table}
+\pending{Populate only from generation manifests, run logs, and a documented image review; no generic 1,500-image plan may be presented as an actual accepted count.}
+\fi
 
 \subsection{Synthetic eligibility and cross-domain test}
 Synthetic preprocessing combines reviewed manifests, requires preserved generator and prompt-family provenance, checks content hashes and invalid samples, and maintains prompt-family isolation across train/validation/test. A synthetic image should not be admitted merely because its prompt names a disease. The archived synthetic test contains 1,350 files, 225 per class. Its source manifests and image rights should be rechecked before a publication claims independently generated or clinically plausible examples.
@@ -97,6 +130,30 @@ The prompt authoring workflow also provides generic disease-name and morphology-
 
 \section{Models, Training Regimes and Evaluation}
 The six architectures are ResNet-50, EfficientNet-B0, ConvNeXt V2 Tiny, DINOv2 ViT-B/14, VMamba Tiny S2L5 and PanDerm Base. They span conventional convolutional representations, modern convolutional variants, self-supervised visual transformer features, selective state-space visual modeling and a dermatology-oriented pretrained representation. Each has a six-class output mapping and a dedicated final-run notebook; their differences should not be construed as a controlled architecture-only intervention because pretraining and adaptation regimes are not identical.
+
+\ifextended
+\begin{table}[htbp]\centering\small
+\caption{Rationale for the six \emph{actually evaluated} classifiers. Architectural comparisons also reflect different pretraining.}
+\begin{tabularx}{\linewidth}{@{}p{.27\linewidth}X@{}}\toprule
+Architecture & Role in cross-domain analysis\\\midrule
+ResNet-50 & Residual CNN reference with widely used supervised visual features\\
+EfficientNet-B0 & Compact scaled convolutional baseline\\
+ConvNeXt V2 Tiny & Modern convolutional backbone\\
+DINOv2 ViT-B/14 & Self-supervised visual transformer representation\\
+VMamba Tiny S2L5 & Visual state-space / selective-scan backbone\\
+PanDerm Base & Dermatology-specialized pretrained representation\\\bottomrule
+\end{tabularx}\label{tab:backbone-roles}\end{table}
+\subsection{Training configuration provenance}
+Training source code is archived for real-only and synthetic/mixed use across all six model families, but not all saved logs and checkpoint-level configuration JSONs are committed. A final reproducible paper must record for each checkpoint the actual pretrained revision, input size, image normalization, augmentation, optimizer and schedule, learning rates for head/backbone, frozen/unfrozen stages, epochs/steps, random seed, validation selection rule, synthetic-to-real batch composition, and checkpoint digest. A notebook's parameter default is \emph{not} automatically the value used in the saved Kaggle run. Table~\ref{tab:train-config} deliberately leaves values blank until the run artifact establishes them.
+\begin{table}[htbp]\centering\footnotesize
+\caption{Run-specific details not presently verified from the retained result CSV. Enter actual values for all 18 checkpoints in the supplementary run registry.}
+\begin{tabularx}{\linewidth}{@{}lXXX@{}}\toprule
+Training regime & Optimizer / schedule & Effective mix ratio & Repeated seeds\\\midrule
+Real-only & \blankresult & N/A & \blankresult\\
+Synthetic-only & \blankresult & N/A & \blankresult\\
+Mixed & \blankresult & \blankresult & \blankresult\\\bottomrule
+\end{tabularx}\label{tab:train-config}\end{table}
+\fi
 
 For input $x$ and true class $y$, a classifier minimizes multiclass cross-entropy $\ell(x,y)=-\log\frac{\exp f(x)_y}{\sum_{c=1}^{6}\exp f(x)_c}$ over its designated training condition. Real-only learns from $\R_{\rm tr}$; synthetic-only from the eligible synthetic training partition; mixed from their union or its configured sampling schedule. Validation data select checkpoints and tune training; both test domains are held out. The existing final-run notebooks and matched inference notebooks provide the executable record of architecture-specific transforms and checkpoint loading. VMamba inference required an official selective-scan CUDA forward-only repair in the recorded environment.
 
@@ -137,6 +194,20 @@ On real test, the descriptive architecture-mean macro-F1 is $0.9630$ for real-on
 \begin{tabular}{@{}lr@{}}\toprule Model & $\Delta F_1$\\\midrule PanDerm & $-0.0123$\\ DINOv2 & $-0.0006$\\ VMamba & $+0.0010$\\ ConvNeXt V2 & $-0.0071$\\ ResNet-50 & $-0.0029$\\ EfficientNet-B0 & $-0.0058$\\\bottomrule\end{tabular}\label{tab:delta}\end{table}
 
 Real-only versus mixed training declines in five architecture-specific point estimates, with a small increase for VMamba (Table~\ref{tab:delta}). These are \emph{not} proof that synthetic data is harmful overall: the experiments lack matched repeated seeds, independently documented mix ratios and causal source controls. The original audit also identified only $12/18$ exact replications of older real-test point estimates; six differed by at most roughly $0.0021$ in absolute macro-F1, so pipeline and checkpoint comparisons remain necessary.
+\subsection{Class-wise real-test performance}
+The recorded class-wise CSV permits a descriptive average over the same six model families for each training regime. Table~\ref{tab:classwise} is calculated from the original per-class F1 fields, not inferred from the overall macro-F1. Hyperpigmentation and fungal infection show substantially weaker synthetic-only transfer in this collected benchmark. These differences must still be checked for label/source confounding and are not diagnosis-level effects.
+\begin{table}[htbp]\centering\small
+\caption{Mean real-test F1 \emph{across six models}, grouped by disease label and training regime; descriptive point estimates. Supports are the real-test counts, not six independent cohorts.}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Class & Support & Real & Synth & Mixed\\\midrule
+Acne & 216 & .9889 & .9028 & .9835\\
+Fungal infection & 87 & .9149 & .6262 & .9068\\
+Hyperpigmentation & 148 & .9184 & .3344 & .9099\\
+Normal skin & 429 & .9871 & .6530 & .9877\\
+Skin cancer & 232 & .9911 & .8912 & .9857\\
+Vitiligo & 345 & .9780 & .6877 & .9770\\\bottomrule
+\end{tabular}\label{tab:classwise}\end{table}
+
 \ifextended
 \subsection{Reported validation status}
 For all 36 records, internal cross-checks established unique model--training--domain combinations, consistent test-set support and stated manifest hash identity within a domain, agreement of per-class precision/recall/F1 with macro-F1 and accuracy, and distinct per-training checkpoint hashes. The reported AUROC, Brier, ECE and log-loss fields remain \emph{not independently recomputed} because the per-image probabilities were not available in the public aggregate archive. Manifest hashes are not a cryptographic validation of image provenance. The original 18 real-test checkpoints were cross-compared with earlier summaries; 12 reproduced exactly and six had small differences, requiring a preprocessing and per-image prediction diff.
@@ -145,30 +216,23 @@ For all 36 records, internal cross-checks established unique model--training--do
 The per-class metrics CSV contains support, precision, recall and F1 for every checkpoint/domain/class. Reviewers should report class-wise paired changes, particularly for Fungal infection (87 real-test examples), Hyperpigmentation (148) and Skin cancer (232). High average scores can hide class-specific instability. A subgroup score is also not a medical diagnosis evaluation when the original labels have not undergone clinician review. Prior appearance-based source audits and border-only controls should be viewed as proposed controls unless their reproducible, held-out experimental files are linked to this study.
 \fi
 
-\section{Threats to Validity and Remaining Experiments}
-The observed domain gap motivates four decisive, independently versioned audits. They are not required to reproduce Table~\ref{tab:allresults}, but they \emph{are} necessary for strong claims about why the gap exists or whether the classifier uses disease rather than source cues.
+\section{Threats to Validity and Preregistered Completion Studies}
+The present evidence is limited to internally verified aggregate records and a prior Kaggle preprocessing report. A useful negative finding must survive three checks: (i) original class labels and source lineages are defensible, (ii) the domain gap persists after controlling for shortcuts and class prior differences, and (iii) comparisons are stable under paired uncertainty and model retraining. The following four modules will be run with fixed input contracts and published whether their findings support or contradict the descriptive interpretation.
 
-\noindent\pending{Audit A --- source and clinical-label provenance: review origins, images in broad labels and rights; confirm independence and resolve six small score discrepancies.}
+\noindent\pending{A --- Real collection/source graph, clinical label and exact reproduction audit: not executed.}
 
-\noindent\pending{Audit B --- shortcut/source detection: disease-balanced real-versus-synthetic source classifier, metadata-only disease prediction, border/background-only disease classifier and grouped/prompt-disjoint testing.}
+\noindent\pending{B --- Balanced source discriminator and metadata/background-only six-class controls: not executed.}
 
-\noindent\pending{Audit C --- inferential statistics: export per-image paired predictions and scores; group-aware paired bootstrap intervals and appropriately corrected multiplicity; independent train seeds.}
+\noindent\pending{C --- Paired grouped bootstrap, calibration recheck and repeated-seed analysis: not executed.}
 
-\noindent\pending{Audit D --- independent-source verification: evaluate on a genuinely separately sourced, reviewed real cohort; assess class-definition compatibility and acquisition confounds.}
+\noindent\pending{D --- Independent-source real-photo evaluation with reviewed label mapping: not executed.}
 
 \ifextended
-\subsection{Audit A: protocol and decision criteria}
-Reconstruct source provenance, original diagnosis evidence, license and allowed redistribution, and patient identifiers when lawfully available. Recompute files and the frozen manifest digests. Inspect same-label high-similarity groups and all cross-label conflicts; inspect the potentially artifact-prone Skin cancer and Normal skin categories. For the six real-test reproduction discrepancies, align file order, preprocessing, checkpoint hashes, image decoding, resizing and interpolation, then compare image-level predictions. Record a discrepancy resolution table, not just the maximum aggregate difference.
-
-\subsection{Audit B: controlled source detection and background baselines}
-Split by source identifier and by generator prompt family before fitting a binary real-versus-synthetic classifier. Balance class and acquisition strata where possible. Train a full-pixel source model, a metadata-only model and a border/background-only model. For a disease-label shortcut audit, train a metadata-only six-class model using only source and acquisition fields, and compare to border-only and facial-skin-region controls. Any class information in capture background or metadata is evidence of confounding risk, not a measurement of image morphology. Report balanced accuracy and ROC-AUC with group-based intervals; inspect whether a model merely detects image dimensions, compression, watermarks or synthetic borders. If source identifiers are missing, label the limitation and do not simulate source-independence.
-
-\subsection{Audit C: paired uncertainty and repeated seeds}
-For each architecture, align the exact $n=1457$ real test IDs and use the \emph{same} resampled groups for real-only, synthetic-only and mixed predictions. Compute the contrast $\widehat\Delta=F_1(\hat y_{\rm mixed},y)-F_1(\hat y_{\rm real},y)$ on resampled test groups. Repeat the cluster/bootstrap computation for every architecture, but present these as conditional checkpoint-level inference unless independent training runs are added. Then rerun selected training conditions using matched seeds and record mean, SD, and confidence intervals across runs. Prespecify primary contrasts and account for six-model/multi-class multiple testing (e.g. Holm correction where appropriate). Do not bootstrap the six architecture means as if models were independent patients.
-
-\subsection{Audit D: externally acquired and adjudicated images}
-A new evaluation set should be collected from an acquisition source demonstrably different from both the old real collection and generator source material, with documented legal usage and expert label adjudication. Fix matching eligibility criteria and six-class label mapping before examining the results. Where a broad label lacks comparable clinical meaning, exclude or report it explicitly, not as an unqualified external diagnosis test.
+\subsection{Outcome priorities and separation of test use}
+The primary reported endpoint remains six-class macro-F1 on the frozen real test. The synthetic test serves a diagnostic transfer comparison. New shortcut detectors and audit controls should first be designed and fixed using only their designated training/validation data; the original real test must not become an informal hyperparameter tuning set. Per-class observations motivate prespecified subgroup analyses, while the conclusion should explicitly separate retrospective exploratory testing from any subsequently registered confirmation. An external dataset provides a stronger independent check of a model already assessed on the internal real test than another reshuffle of the same collected photographs.
 \fi
+
+\input{../pending_results.tex}
 
 \ifextended\else
 \input{../short_extra.tex}
@@ -182,7 +246,7 @@ We conclude that benchmark scores within a synthetic image domain cannot stand i
 \ifextended
 \section{Artifact and Reproduction Inventory}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item Real grouping and split: canonical Kaggle 069 notebook under \texttt{notebooks/Preprocessing/Real\_Data/}; seed 42 and freeze summary.
+\item Real grouping and split: Kaggle 069 preprocessing notebook (see notebook index); seed 42 and frozen manifest.
 \item Generation and adaptation: \texttt{notebooks/Generation/} (six classes, corrected index); \texttt{prompts/} prompt banks.
 \item Synthetic merge and family isolation: \path{notebooks/Preprocessing/Synthetic_Data/}.
 \item Six training pipelines: \path{notebooks/Training/FinalRuns/}, real and synthetic/mixed source per architecture.
@@ -194,6 +258,7 @@ All original photo bytes, per-image identifiers, checkpoints and raw prediction 
 
 \ifextended
 \emergencystretch=2em
+\input{../detailed_protocols.tex}
 \input{../extended_appendix.tex}
 \fi
 
@@ -206,10 +271,11 @@ No new clinical images, training curves, independent validation or source-classi
 \bibitem{rombach2022} R. Rombach et al. High-Resolution Image Synthesis with Latent Diffusion Models. CVPR, 2022.
 \bibitem{hu2022} E. Hu et al. LoRA: Low-Rank Adaptation of Large Language Models. ICLR, 2022.
 \bibitem{ktena2024} I. Ktena et al. Generative models improve fairness of medical classifiers under distribution shifts. Nature Medicine, 2024. DOI: 10.1038/s41591-024-02838-6.
-\bibitem{synthmed2024} Synthetically enhanced: unveiling synthetic data's potential in medical imaging research. eClinicalMedicine, 2024.
+\bibitem{synthmed2024} Synthetically enhanced: unveiling synthetic data's potential in medical imaging research. eBioMedicine 104, 105174 (2024). DOI: 10.1016/j.ebiom.2024.105174.
+\bibitem{dermt2im2024} M. A. Farooq et al. Derm-T2IM: Harnessing Synthetic Skin Lesion Data via Stable Diffusion Models for Enhanced Skin Disease Classification using ViT and CNN. IEEE EMBC, 2024. DOI: 10.1109/EMBC53108.2024.10781852.
 \bibitem{dermaflux2026} S. Galanakis, A. Koliousis and S. Zafeiriou. DermaFlux: Synthetic Skin Lesion Generation with Rectified Flows for Enhanced Image Classification. MICCAI, 2026.
 \bibitem{clinical2026} Improving Clinical Reliability of Diffusion-Based Dermatology Image Synthesis Through Synthetic Note Alignment and Post-Generation Filtering. 2026, DOI: 10.1109/COINS69995.2026.11715620.
-\bibitem{review2026} A systematic review of generative artificial intelligence techniques for synthetic medical image datasets: Quality, models, public availability and applications. Computer Methods and Programs in Biomedicine 280 (2026) 109331.
+\bibitem{review2026} X. Fu et al. A systematic review of generative artificial intelligence techniques for synthetic medical image datasets: Quality, models, public availability and applications. Computer Methods and Programs in Biomedicine 280 (2026) 109331. DOI: 10.1016/j.cmpb.2026.109331.
 \bibitem{datasetraw} DermSynReal authors. Facial Skin Conditions Real Image Collection and Facial Dermatology Image Dataset. Kaggle project dataset versions, 2026; see repository dataset links.
 \end{thebibliography}
 \end{document}

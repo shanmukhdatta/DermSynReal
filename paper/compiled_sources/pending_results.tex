@@ -1,0 +1,82 @@
+% Intentionally empty evidence slots. Do not replace blank cells with hypothetical values.
+\section{Reserved Findings: Not-Yet-Executed Validation}
+\noindent\textcolor{red!75!black}{\textbf{All cells in this section are intentionally blank.}} The tables define the output contract of future experiments; no number should be inserted without a versioned input manifest, script, run identifier, and saved aggregate output. The source of any newly inserted figure must be identified in its caption.
+
+\ifextended
+\subsection{A. Provenance graph, label validity and discrepancy audit}
+\begin{table}[htbp]\centering\small
+\caption{Results to be supplied by the source-provenance and label review. ``Reviewed'' means supported by documented source evidence, not merely by folder name.}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Audit item & Reviewed count & Excluded/flagged\\\midrule
+Images with verifiable original source & \blankresult & \blankresult\\
+Images with diagnosis evidence & \blankresult & \blankresult\\
+Images with verified reuse permission & \blankresult & \blankresult\\
+Similarity groups requiring human review & \blankresult & \blankresult\\
+Cross-class and cross-split link conflicts & \blankresult & \blankresult\\
+Previously discrepant evaluations resolved & \blankresult & \blankresult\\\bottomrule
+\end{tabularx}\label{tab:pending-provenance}\end{table}
+\pending{Insert per-source class-frequency heatmap and source--class graph only after the actual provenance review.}
+
+\subsection{B. Source discrimination and shortcut controls}
+\begin{table}[htbp]\centering\small
+\caption{Held-out source-classifier and disease-shortcut results. Binary source AUC must not be compared directly with six-class macro-F1. No experiments have been executed.}
+\begin{tabularx}{\linewidth}{@{}Xp{.16\linewidth}rr@{}}\toprule
+Control / task & Endpoint & Estimate & 95\% CI\\\midrule
+Real vs synthetic, full image & AUC & \blankresult & \blankresult\\
+Real vs synthetic, border-only & AUC & \blankresult & \blankresult\\
+Real vs synthetic, standardized encoding & AUC & \blankresult & \blankresult\\
+Six-class disease, metadata-only & Macro-F1 & \blankresult & \blankresult\\
+Six-class disease, background-only & Macro-F1 & \blankresult & \blankresult\\
+Six-class disease, skin-region-only & Macro-F1 & \blankresult & \blankresult\\\bottomrule
+\end{tabularx}\label{tab:pending-shortcut}\end{table}
+\emptyfigure{Reserved source-confounding experiment plot}{Source AUC, metadata-only disease scores, border/background controls, and class-controlled visualizations are not yet available.}
+
+\subsection{C. Statistical uncertainty and calibration}
+\begin{table}[htbp]\centering\small
+\caption{To be populated using group-aligned per-image predictions on the frozen real test. Report mixed minus real-only macro-F1 with clustered paired intervals; rows deliberately contain no inferential results.}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Backbone & CI low & CI high & Adj. $p$ (if used)\\\midrule
+PanDerm Base & \blankresult & \blankresult & \blankresult\\
+DINOv2 ViT-B/14 & \blankresult & \blankresult & \blankresult\\
+VMamba Tiny S2L5 & \blankresult & \blankresult & \blankresult\\
+ConvNeXt V2 Tiny & \blankresult & \blankresult & \blankresult\\
+ResNet-50 & \blankresult & \blankresult & \blankresult\\
+EfficientNet-B0 & \blankresult & \blankresult & \blankresult\\\bottomrule
+\end{tabular}\label{tab:pending-stats}\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Additional genuine evaluation outputs required for model reliability. Each row is tied to the 18 original checkpoints; do not infer from macro-F1.}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Analysis & Original run digest & Result / file\\\midrule
+Probability-level ECE/Brier recalculation & \blankresult & \blankresult\\
+Macro-F1 across matched training seeds & \blankresult & \blankresult\\
+Per-class paired error changes & \blankresult & \blankresult\\
+Calibration/reliability curve & \blankresult & \blankresult\\\bottomrule
+\end{tabularx}\label{tab:pending-reliability}\end{table}
+\emptyfigure{Reserved real-model training and validation history}{Plot only genuine per-epoch real-only, synthetic-only and mixed histories recovered from the saved run logs.}
+\emptyfigure{Reserved real-test confusion matrix and calibration panel}{Build from original aligned labels, predictions and class probabilities, never from the 36 macro-F1 aggregates.}
+
+\subsection{D. Independently sourced real-world evaluation}
+\begin{table}[htbp]\centering\small
+\caption{External-real evaluation, reserved until a source-independent, permission-reviewed cohort with a defensible class map is frozen. Blank support does not imply that samples have been obtained.}
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule
+Target class & Confirmed support & Real-only F1 & Mixed F1\\\midrule
+Acne & \blankresult & \blankresult & \blankresult\\
+Fungal infection & \blankresult & \blankresult & \blankresult\\
+Hyperpigmentation & \blankresult & \blankresult & \blankresult\\
+Normal skin & \blankresult & \blankresult & \blankresult\\
+Skin cancer & \blankresult & \blankresult & \blankresult\\
+Vitiligo & \blankresult & \blankresult & \blankresult\\\bottomrule
+\end{tabularx}\label{tab:pending-external}\end{table}
+\emptyfigure{Reserved genuine synthetic-photo quality-assessment panel}{Use only existing generator outputs with approved rights, saved prompt IDs, review decisions and model revision identifiers. No AI-generated surrogate sample belongs here.}
+
+\else
+\begin{table*}[t]\centering\small
+\caption{Prespecified experiments needed for stronger inference. All ``Result'' entries are intentionally \emph{empty}: no source, uncertainty or external-validation result has been claimed.}
+\begin{tabularx}{.93\textwidth}{@{}p{.09\textwidth}Xp{.22\textwidth}@{}}\toprule
+Study & Target output & Result\\\midrule
+A & Source/label-review counts, provenance graph and resolved checkpoint discrepancies & \blankwide\\
+B & Disease-balanced source ROC-AUC; metadata- and border-only disease macro-F1 & \blankwide\\
+C & Group-paired confidence intervals, seed variance and calibration replay & \blankwide\\
+D & Independent-source real-test F1 with reviewed class mapping & \blankwide\\\bottomrule
+\end{tabularx}\label{tab:pending-short}\end{table*}
+\fi
