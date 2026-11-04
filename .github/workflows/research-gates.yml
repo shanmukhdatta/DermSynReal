@@ -38,36 +38,36 @@ jobs:
       - name: Verify the 36 reported cross-domain evaluation records
         run: python scripts/validate_cross_domain_results.py
 
-  latex-paper:
+  latex-short-cross-domain:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: Compile manuscript with latexmk
-        uses: xu-cheng/latex-action@v3
-        with:
-          root_file: dermsynreal_manuscript.tex
-          working_directory: paper
-      - name: Archive generated research draft PDF
-        uses: actions/upload-artifact@v4
-        with:
-          name: DermSynReal-manuscript-draft
-          path: paper/dermsynreal_manuscript.pdf
-          if-no-files-found: error
-
-  latex-full-manuscript:
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v4
-      - name: Compile complete paper with bibliography
+      - name: Compile current six-page evidence-grounded paper
         uses: xu-cheng/latex-action@v3
         with:
           root_file: main.tex
-          working_directory: paper/manuscript
-      - name: Archive complete scientific draft PDF
+          working_directory: paper/compiled_sources/short
+      - name: Archive short manuscript PDF
         uses: actions/upload-artifact@v4
         with:
-          name: DermSynReal-full-manuscript-draft
-          path: paper/manuscript/main.pdf
+          name: DermSynReal-current-short-paper
+          path: paper/compiled_sources/short/main.pdf
+          if-no-files-found: error
+
+  latex-extended-cross-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile current extended methodology paper
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          working_directory: paper/compiled_sources/extended
+      - name: Archive extended manuscript PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: DermSynReal-current-extended-paper
+          path: paper/compiled_sources/extended/main.pdf
           if-no-files-found: error
