@@ -105,15 +105,16 @@ See [audit plan](docs/NEXT_AUDITS.md).
 
 No private patient images, source identifiers, patient-level metadata, trained model weights, Kaggle runtime secrets, or unreviewed raw image predictions are committed. An uploader-selected Kaggle license does **not** establish that third-party photographs are appropriately licensed or consented. Do not assume model accuracy implies clinical reliability. Research is exploratory, not a medical device or diagnostic recommendation.
 
-## Working paper
+## Paper source and evidence status
 
-The draft resides under [`paper/manuscript/`](paper/manuscript/README.md). Results and limitations should be integrated only with properly qualified claims, uncertainty analysis, label audit and provenance checks. **No CVPR acceptance, publication readiness or clinical claims are asserted by this repository.**
+Current compiled LaTeX sources are in [paper/compiled_sources](paper/compiled_sources/README.md) (6-page short form and 13-page extended form); the [older pre-results manuscript](paper/manuscript/README.md) is kept for historical traceability only. The current papers reflect the reported 36-evaluation grid while identifying unfinished clinical/provenance and statistical audits. **Neither publication readiness nor medical diagnostic validity is claimed.**
 
 
 ## Paper and final research evidence (November 2026)
 
 **This repository is the DermSynReal cross-domain empirical project.** Its core study is six dermatology classes × six classifier architectures × real-only/synthetic-only/mixed training × real/synthetic held-out test = **36 reported evaluations**. The older pre-results LaTeX protocol under `paper/manuscript/` is historical and must not be submitted as the measured results manuscript.
 
+- [Compile-ready LaTeX and paper figures](paper/compiled_sources/README.md) — exact sources for short and extended PDFs.
 - [Short empirical manuscript](paper/2026_cross_domain/SHORT_MANUSCRIPT.md) — concise result-grounded research narrative.
 - [Extended methodology and evidence](paper/2026_cross_domain/EXTENDED_METHODOLOGY.md) — complete workflow, limitations and reproducibility details.
 - [Notebook and evidence index](docs/NOTEBOOK_AND_EVIDENCE_INDEX.md) — links to six generation branches, real/synthetic preprocessing, all 12 final training notebooks, six final cross-domain inference notebooks and aggregate evidence.
