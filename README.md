@@ -107,7 +107,7 @@ No private patient images, source identifiers, patient-level metadata, trained m
 
 ## Paper source and evidence status
 
-Current compiled LaTeX sources are in [paper/compiled_sources](paper/compiled_sources/README.md) (revised 7-page short form and 20-page extended form); the [older pre-results manuscript](paper/manuscript/README.md) is kept for historical traceability only. The current papers reflect the reported 36-evaluation grid while identifying unfinished clinical/provenance and statistical audits. **Neither publication readiness nor medical diagnostic validity is claimed.**
+Current compiled LaTeX sources are in [paper/compiled_sources](paper/compiled_sources/README.md) (revised 6-page short form and 19-page extended form); the [older pre-results manuscript](paper/manuscript/README.md) is kept for historical traceability only. The current papers reflect the reported 36-evaluation grid while identifying unfinished clinical/provenance and statistical audits. **Neither publication readiness nor medical diagnostic validity is claimed.**
 
 
 ## Paper and final research evidence (November 2026)

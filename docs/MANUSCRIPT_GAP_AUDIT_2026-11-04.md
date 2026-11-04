@@ -35,7 +35,7 @@ The prior papers captured the historical 36-record experiment, but did not yet o
 
 ## Paper-editing rules
 
-- The revised **short** paper is intended as a 7-page compact version of the same study. The **extended** paper contains 20 pages of method, appendix and empty future-evidence tables. They are two forms of one research project, not separately publishable independent findings.
+- The revised **short** paper is intended as a 6-page compact version of the same study. The **extended** paper contains 19 pages of method, appendix and empty future-evidence tables. They are two forms of one research project, not separately publishable independent findings.
 - The red-marked result tables and figure panels are blank by design. When a module passes review, replace only the linked cells, cite its archived aggregate CSV and update the Discussion to distinguish correlation from cause.
 - The historical metrics and fixed split cannot be silently changed to make future results look stronger. If a discrepancy is resolved, preserve both the original and corrected report with a versioned explanation.
 - Do not paste generated dermatology faces from an unrelated image model into this paper and call them LoRA results; do not fabricate training curves.

@@ -2,8 +2,8 @@
 
 **Version:** 4 November 2026, section-audited evidence-aware manuscript. These two papers describe **one** historical six-class cross-domain research study; they are not independent duplicate research contributions.
 
-- **Short version:** `short/main.tex` (7 pages locally, two-column 10pt).
-- **Detailed version:** `extended/main.tex` (20 pages locally, single-column 11pt).
+- **Short version:** `short/main.tex` (6 pages locally, two-column 10pt).
+- **Detailed version:** `extended/main.tex` (19 pages locally, single-column 11pt).
 - **Shared main content:** `shared.tex`.
 - **Real results:** existing six-model × three-regime × two-domain macro-F1 table, newly derived class-wise real-test mean F1 table (six architectures) and actual-data mean bar chart.
 - **Pending research:** `pending_results.tex` contains red status markers, empty tables and empty reserved figure panels; **no numerical results or loss curves were invented**.
