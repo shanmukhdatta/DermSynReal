@@ -42,3 +42,7 @@
 - [Audit report](../reports/experiments/2026-11-cross-domain/FINAL_CROSS_DOMAIN_AUDIT.md)
 
 **Missing paper evidence:** source-classifier experiment outputs, controlled metadata/border disease classifier outputs, genuine training histories for plotted learning curves, per-image probability files for paired CIs/calibration replay, independent-source label audit, independent seed replications, actual permission-reviewed generated image panels. Do not publish fabricated versions of those artifacts.
+
+## Paper figure regeneration
+
+[Evaluation notebook 09](../notebooks/Evaluation/09_CrossDomain_Reported_Results_Paper_Figures.ipynb) reads the committed 36-row result CSV and writes plots/summary CSVs without a GPU. It intentionally does **not** fabricate training histories, prediction-level uncertainty or disease provenance.
