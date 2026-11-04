@@ -109,8 +109,15 @@ No private patient images, source identifiers, patient-level metadata, trained m
 
 The draft resides under [`paper/manuscript/`](paper/manuscript/README.md). Results and limitations should be integrated only with properly qualified claims, uncertainty analysis, label audit and provenance checks. **No CVPR acceptance, publication readiness or clinical claims are asserted by this repository.**
 
-## COMPASS — Synthetic Utility and Subset Selection Research
 
-The [COMPASS research track](COMPASS/README.md) (**Class-Orthogonal Matrix Pruning for Asymmetric Synthetic Selection**) documents a proposed method for scoring generated Acne images with a real-only classifier and choosing a class-aware, exact-budget subset **before** new mixed-model training. Its [mathematical specification](COMPASS/02_MATHEMATICAL_SPECIFICATION.md), [end-to-end work packages](COMPASS/03_IMPLEMENTATION_PLAN.md), [Kaggle notebook blueprint](COMPASS/04_KAGGLE_NOTEBOOK_BLUEPRINT.md), [evaluation protocol](COMPASS/05_EXPERIMENTS_AND_VALIDATION.md), and [execution checklist](COMPASS/07_IMPLEMENTATION_CHECKLIST.md) are provided as implementation instructions.
+## Paper and final research evidence (November 2026)
 
-**COMPASS status:** documentation complete; candidate eligibility, checkpoints, implementation, Kaggle runs and empirical gains remain unverified. Acne prompt bank splits are 210 train / 45 validation / 45 test prompts; generated images must be filtered using the actual image-level manifest before selection. These new documents do not modify the prior 36 cross-domain evaluation results.
+**This repository is the DermSynReal cross-domain empirical project.** Its core study is six dermatology classes × six classifier architectures × real-only/synthetic-only/mixed training × real/synthetic held-out test = **36 reported evaluations**. The older pre-results LaTeX protocol under `paper/manuscript/` is historical and must not be submitted as the measured results manuscript.
+
+- [Short empirical manuscript](paper/2026_cross_domain/SHORT_MANUSCRIPT.md) — concise result-grounded research narrative.
+- [Extended methodology and evidence](paper/2026_cross_domain/EXTENDED_METHODOLOGY.md) — complete workflow, limitations and reproducibility details.
+- [Notebook and evidence index](docs/NOTEBOOK_AND_EVIDENCE_INDEX.md) — links to six generation branches, real/synthetic preprocessing, all 12 final training notebooks, six final cross-domain inference notebooks and aggregate evidence.
+- [Paper-facing results README](reports/experiments/2026-11-cross-domain/PAPER_RESULTS_README.md) — full six-by-six macro-F1 grid and exact CSV sources.
+- [Four remaining manuscript evidence gates](docs/FINAL_MANUSCRIPT_COMPLETION_GATES.md) — PENDING status for source/class confounding, grouped statistics and independent external evaluation.
+
+**Status distinction:** 36 aggregated records passed internal arithmetic/structural audits; this does not prove clinical label validity, source-independent generalization or exact checkpoint-level reproduction. Do not invent loss curves, generated-photo examples, confusion matrices or statistical significance from aggregate reports. Both manuscript lengths describe **one DermSynReal scientific study**, not two separate original submissions.
