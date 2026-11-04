@@ -36,3 +36,7 @@
 - [ ] Authors, affiliations, acknowledgments, ethics/license checks, bibliography details and venue formatting verified.
 
 **Decisions:** The current paper may already be circulated as an *evidence-aware draft*; it must not assert source shortcuts were proven, label validity established, or synthetic augmentation causally harmful.
+
+
+## Ready-to-fill manuscript and experiment templates
+The [revised LaTeX manuscripts](../paper/compiled_sources/README.md) reserve visibly blank tables and figure panels for audits A-D. The [paper completion workspace](../experiments/paper_completion/README.md) provides exact execution order, input contracts, empty CSV schemas and a [paired-statistics notebook scaffold](../experiments/paper_completion/03_paired_statistics/12_Paired_Cluster_Bootstrap_NOT_RUN.ipynb). All are explicitly **NOT RUN**. Read the [section gap audit](MANUSCRIPT_GAP_AUDIT_2026-11-04.md) before inserting results.
