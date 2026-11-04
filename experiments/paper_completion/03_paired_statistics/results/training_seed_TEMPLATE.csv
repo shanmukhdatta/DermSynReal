@@ -1,0 +1,2 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: workspace__03_paired_statistics__results__training_seed_TEMPLATE.csv>index,model,regime,train_seed,macro_f1_real,macro_f1_synthetic,checkpoint_sha256,training_steps,run_id

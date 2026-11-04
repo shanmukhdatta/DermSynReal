@@ -1,0 +1,2 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: workspace__04_external_validation__results__external_class_f1_TEMPLATE.csv>index,model,regime,external_source_pseudonym,target_class,n_test,precision,recall,f1,ci_low,ci_high,manifest_sha256,run_id
