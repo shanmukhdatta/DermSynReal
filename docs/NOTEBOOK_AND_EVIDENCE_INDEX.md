@@ -49,3 +49,7 @@
 
 ## New manuscript completion notebook (not executed)
 [Paired grouped bootstrap scaffold](../experiments/paper_completion/03_paired_statistics/12_Paired_Cluster_Bootstrap_NOT_RUN.ipynb) is designed for the original private 18-checkpoint by 1,457-image real-test prediction rows. It validates input alignment and computes paired clustered intervals once actual files are attached; it contains **no saved empirical outputs**. Other future audit protocols and intentionally blank result tables live in [paper completion](../experiments/paper_completion/README.md).
+
+## Exact first action and historical prediction alignment
+
+The authoritative [final handoff](../experiments/paper_completion/START_HERE_FINAL_CHECK.md) documents which original Kaggle artifacts must be recovered. The original cross-domain notebooks save `relative_path,true_label,pred_label` per image; the private [adapter](../experiments/paper_completion/00_prepare_real_prediction_rows.py) verifies the Kaggle 069 six-digit image-ID filename prefix against the original `10_frozen_real_split_manifest.csv` (`image_id,group_id,class,split`) before generating a long-form aligned prediction file for the notebook. Real Kaggle execution is **not** yet verified; no artifact may be reconstructed from aggregate F1 alone.
