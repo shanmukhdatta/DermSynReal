@@ -107,7 +107,7 @@ No private patient images, source identifiers, patient-level metadata, trained m
 
 ## Paper source and evidence status
 
-Current compiled LaTeX sources are in [paper/compiled_sources](paper/compiled_sources/README.md) (6-page short form and 13-page extended form); the [older pre-results manuscript](paper/manuscript/README.md) is kept for historical traceability only. The current papers reflect the reported 36-evaluation grid while identifying unfinished clinical/provenance and statistical audits. **Neither publication readiness nor medical diagnostic validity is claimed.**
+Current compiled LaTeX sources are in [paper/compiled_sources](paper/compiled_sources/README.md) (revised 7-page short form and 20-page extended form); the [older pre-results manuscript](paper/manuscript/README.md) is kept for historical traceability only. The current papers reflect the reported 36-evaluation grid while identifying unfinished clinical/provenance and statistical audits. **Neither publication readiness nor medical diagnostic validity is claimed.**
 
 
 ## Paper and final research evidence (November 2026)
@@ -119,6 +119,8 @@ Current compiled LaTeX sources are in [paper/compiled_sources](paper/compiled_so
 - [Extended methodology and evidence](paper/2026_cross_domain/EXTENDED_METHODOLOGY.md) — complete workflow, limitations and reproducibility details.
 - [Notebook and evidence index](docs/NOTEBOOK_AND_EVIDENCE_INDEX.md) — links to six generation branches, real/synthetic preprocessing, all 12 final training notebooks, six final cross-domain inference notebooks and aggregate evidence.
 - [Paper-facing results README](reports/experiments/2026-11-cross-domain/PAPER_RESULTS_README.md) — full six-by-six macro-F1 grid and exact CSV sources.
+- [Section-by-section paper gap audit](docs/MANUSCRIPT_GAP_AUDIT_2026-11-04.md) — what was missing and what was revised.
+- [Blank experiment workspaces](experiments/paper_completion/README.md) — four planned studies, empty CSV results, evidence ledger and unexecuted statistics notebook.
 - [Four remaining manuscript evidence gates](docs/FINAL_MANUSCRIPT_COMPLETION_GATES.md) — PENDING status for source/class confounding, grouped statistics and independent external evaluation.
 
 **Status distinction:** 36 aggregated records passed internal arithmetic/structural audits; this does not prove clinical label validity, source-independent generalization or exact checkpoint-level reproduction. Do not invent loss curves, generated-photo examples, confusion matrices or statistical significance from aggregate reports. Both manuscript lengths describe **one DermSynReal scientific study**, not two separate original submissions.
