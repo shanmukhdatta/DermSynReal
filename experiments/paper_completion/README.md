@@ -1,3 +1,7 @@
+# First action: verify evidence access
+
+Read **[START_HERE_FINAL_CHECK.md](START_HERE_FINAL_CHECK.md)** before running any experiment. Fill the [input availability checklist](00_INPUT_AVAILABILITY_TEMPLATE.csv) using genuine paths and hashes. The original six inference exports use `relative_path,true_label,pred_label`; the [CPU-only adapter](00_prepare_real_prediction_rows.py) verifies the Kaggle 069 numeric image-ID prefix against the frozen original manifest and produces the private long-form input required for the paired bootstrap. This adapter has passed artificial **structural fixture** tests only; its genuine Kaggle outputs are unverified.
+
 # DermSynReal — publication-completion workspaces
 
 **Evidence state (2026-11-04): NOT_RUN.** The 36 reported checkpoint/domain evaluations and historical real preprocessing are already documented elsewhere. Nothing below is a completed new experiment or a source of real results.
