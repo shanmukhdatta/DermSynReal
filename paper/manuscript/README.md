@@ -1,3 +1,5 @@
+> **ARCHIVED PRE-RESULTS MANUSCRIPT.** This folder preserves the older LaTeX protocol and methodological draft. It refers to an earlier five-model plan and blank tables, and it is **not** the manuscript to submit or cite for the newer 36 real/synthetic checkpoint/domain evaluations. The current evidence-aware short paper and extended methodology are in [paper/2026_cross_domain/](../2026_cross_domain/). The 36 reported results are in [reports](../../reports/experiments/2026-11-cross-domain/PAPER_RESULTS_README.md).
+
 # DermSynReal — complete research manuscript source
 
 This is the **new, stand-alone LaTeX research paper**, separate from the earlier protocol draft at `paper/dermsynreal_manuscript.tex`. The main source is `main.tex`. The prose sections are original academic writing based on the repository's actual six-class research design, its current training/evaluation modules, and verified research references. **It is a full theoretical and methodological draft, not a claim of completed experiments.**
