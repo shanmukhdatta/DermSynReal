@@ -2,6 +2,8 @@
 
 The paper's completed historical evidence has already been frozen. The current task is to populate **four empty result packages**. Perform these in order where dependencies matter; independent work may run in parallel after proper splits are fixed.
 
+**Do first:** [START_HERE_FINAL_CHECK.md](START_HERE_FINAL_CHECK.md), which lists the genuine evidence required, exact inference-CSV column mismatch, and a tested CPU-only input conversion script. Do not try to run paired bootstrap on the original ZIP prediction CSVs without matching the frozen numeric IDs/groups.
+
 ## Step 0 — Freeze the real and synthetic evidence already used
 
 Use the canonical notebook inventory and `reports/experiments/2026-11-cross-domain/`. Record the exact commit SHA, real and synthetic test manifest digests, 18 checkpoint digests, Kaggle input paths, six class-order spellings, software versions and per-image prediction output availability. **Do not run a new split.** Do not change a benchmark after viewing its test metrics.
