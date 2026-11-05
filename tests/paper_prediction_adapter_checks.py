@@ -28,6 +28,7 @@ class PredictionAdapterTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
         supports = [216, 87, 148, 429, 232, 345]
         self.labels = [name for name, count in zip(adapter.LABELS, supports)
                        for _ in range(count)]
