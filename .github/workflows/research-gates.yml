@@ -71,3 +71,16 @@ jobs:
           name: DermSynReal-current-extended-paper
           path: paper/compiled_sources/extended/main.pdf
           if-no-files-found: error
+
+  prediction-adapter-offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install isolated evidence-adapter test dependencies
+        run: python -m pip install "pandas==2.2.3" "scikit-learn==1.6.1"
+      - name: Validate original-export alignment with synthetic fixtures only
+        run: python -m unittest discover -s tests -p 'paper_prediction_adapter_checks.py' -v
