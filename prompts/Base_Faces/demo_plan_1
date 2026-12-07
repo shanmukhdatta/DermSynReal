@@ -1,0 +1,99 @@
+# Plan: Generate 100 Unique, Clean, Realistic Indian Faces with RealVisXL_V5.0 on Kaggle T4 x2
+
+Note: If your CSV did not come through, paste 3-5 sample rows and the exact positive/negative split can be tailored to your columns.
+
+This plan covers 100 unique, clean, realistic Indian faces (no disease, no inpainting yet) with `SG161222/RealVisXL_V5.0` on Kaggle's free T4 x2 GPUs, including how to structure prompts, bypass SDXL's 77-token limit, and tune parameters for skin-tone variety.
+
+---
+
+## 1. What to Keep vs. Remove From Your CSV Prompts
+
+Even when bypassing the 77-token limit, CLIP pays the strongest attention to early words, and certain phrases ruin skin realism or break clean-face generation.
+
+### Keep in the Positive Prompt (in this priority order)
+
+1. **Close-up framing and view:** `head-and-shoulders close-up portrait, straight-on front view` (or three-quarter view). SDXL loses facial pore detail in full-body shots, so keep framing close to the head and shoulders.
+2. **Age, sex and explicit Indian / South Asian cue:** e.g. `27-year-old Indian woman` or `58-year-old South Asian man`. Never leave ethnicity unspecified, or SDXL defaults away from Indian faces.
+3. **Visual skin tone (mapped from fitzpatrick_reference):** use descriptive colors like `light warm olive skin`, `tan golden-brown skin`, `medium brown skin`, or `deep dark brown skin`. Never write "Fitzpatrick IV" in the prompt.
+4. **Age-specific skin texture:** pair the age with real skin cues (smooth youthful skin with fine pores for 20s; visible skin pores on nose and cheeks and subtle smile lines for 40s; natural wrinkles, fine lines and matte skin texture for 60s+).
+5. **Uniqueness details (essential):** to stop SDXL from making all 100 faces look like clones (racial homogenization), make sure every CSV row varies concrete traits: hairstyle, parting, facial hair (stubble, trimmed beard, clean-shaven), eyebrows, glasses or no glasses, shirt/kurta collar, and plain neutral background color.
+6. **Lighting and camera:** `soft diffused natural window daylight, neutral white balance, shot on 85mm lens at f/3.5, unedited RAW photograph`.
+
+### Remove From Over-Long Positive Prompts
+
+- **Disease / inpainting terms:** make sure words like acne, pimples, vitiligo, eczema, melanoma, lesion, scar, hyperpigmentation are stripped completely during Step 1.
+- **AI buzzword bloat:** delete "masterpiece, best quality, 8k, ultra-detailed, hyperrealistic, gorgeous, stunning, award-winning". Those push RealVisXL toward glossy "AI model / beauty filter" skin.
+- **"no ..." phrases:** never write "no acne, no makeup, no airbrushing" in the positive prompt. CLIP often ignores "no" and generates the exact thing you tried to avoid. Move all unwanted traits into the negative prompt.
+
+### Standardized Negative Prompt for RealVisXL_V5.0
+
+Combine the model card's official negative prompt with anti-plastic-skin and clean-face blockers:
+
+```
+bad hands, bad anatomy, ugly, deformed, face asymmetry, eyes asymmetry, deformed eyes, deformed mouth, open mouth, plastic skin, airbrushed, smooth skin, waxy, beauty filter, heavy makeup, studio retouching, glossy skin, CGI, 3D render, cartoonish, unreal, acne, pimples, rash
+```
+
+---
+
+## 2. How to Bypass SDXL's 77-Token Limit (No Training Needed)
+
+By default, Diffusers truncates SDXL CLIP prompts at 77 tokens (75 content tokens + start/end tokens). You can remove this limit in Python using either of two Hugging Face-supported libraries.
+
+### Option 1: Compel (CompelForSDXL) - Recommended
+
+- Compel automatically splits prompts longer than 77 tokens into 75-token chunks, encodes them through both of SDXL's CLIP text encoders (`PENULTIMATE_HIDDEN_STATES_NON_NORMALIZED`, `requires_pooled=[False, True]`), and concatenates the tensors into `prompt_embeds` and `pooled_prompt_embeds`.
+- In compel v2.3.1+, `CompelForSDXL(pipe)` disables truncation by default and fixes the 77/78-token SDXL bug.
+- It also lets you boost a specific skin tone or age if a row drifts, using syntax like `(deep dark brown skin)++`.
+- **Kaggle T4 memory tip:** wrap Compel encoding in `with torch.no_grad():`, and after generating each batch set `prompt_embeds = None` and call `gc.collect()` so system RAM doesn't fill up.
+
+### Option 2: sd_embed (get_weighted_text_embeddings_sdxl)
+
+- Endorsed directly in Hugging Face Diffusers' weighted-prompts documentation. sd_embed supports long prompts (>77 tokens) and `(keyword:1.2)` weighting syntax for SDXL out of the box.
+
+**Important rule:** chunking runs 75-token segments separately and stitches them together rather than using true long-context attention, so still trim your CSV prompts to a clean 60-130 tokens rather than writing long paragraphs.
+
+---
+
+## 3. Model Parameters for Skin Realism and Variety (RealVisXL_V5.0)
+
+| Parameter | Recommended Setting on Kaggle T4 | Why It Matters |
+|---|---|---|
+| Precision (dtype) | `torch.float16` | The RealVisXL_V5.0 card shows bfloat16, but Kaggle T4s (Turing) lack native bfloat16 Tensor Cores. float16 is faster and standard for SDXL + Compel on T4. |
+| Scheduler (diffusers) | `DPMSolverMultistepScheduler` with `use_karras_sigmas=True` and `algorithm_type="sde-dpmsolver++"` (DPM++ 2M SDE Karras) | Official/community RealVisXL settings recommend DPM++ 2M SDE Karras (or SGM Uniform via `timestep_spacing="trailing"`). The SDE noise injection adds subtle organic micro-variation across skin pores compared to deterministic 2M. Requires diffusers >= 0.26.0 to avoid old Karras SDE artifacts. |
+| Steps (`num_inference_steps`) | 30-38 steps | Matches RealVisXL's recommended 30+ steps for SDE Karras. Avoid Lightning 4-6 step settings, which trade away subtle skin pore realism. |
+| Guidance scale (CFG) | 3.5 to 4.5 (max 5.0) | Critical for natural skin. Community RealVisXL tuning shows lower CFG (3.5-5.0) yields stronger photorealism, whereas higher CFG creates oversaturated, plastic-looking skin. |
+| Resolution | 1024x1024 or 896x1152 (portrait) | Standard 1MP SDXL resolution. 896x1152 frames head-and-shoulders portraits tightly with crisp cheek/forehead detail. |
+| Seed (generator) | Unique seed per row (e.g. `seed = 1000 + row_index`) | Guarantees 100 distinct identities instead of repeating facial geometry. |
+
+---
+
+## 4. Step-by-Step Plan to Generate Your 100 Unique Faces on Kaggle
+
+1. **Step 1 - Clean your 100-row CSV.**
+   Create two clean text columns (`positive_prompt` and `negative_prompt`) plus a unique `seed` column for rows 0 to 99. Verify no disease terms appear in any row, and double-check that regional traits, hairstyles, ages, lighting and skin tones vary across the 100 rows.
+
+2. **Step 2 - Run a 10-face pilot test first.**
+   Test 10 diverse rows (young, middle-aged, elderly, male, female, and Fitzpatrick I-VI visual tones) using `SG161222/RealVisXL_V5.0` + `CompelForSDXL` + DPM++ 2M SDE Karras at CFG = 4.0, 35 steps. Check skin texture (pores visible, no plastic gloss) and verify that the fitzpatrick_reference skin colors match your labels.
+
+3. **Step 3 - Batch-generate all 100 faces across both Kaggle T4 GPUs.**
+   On Kaggle T4 x2, split your CSV (rows 0-49 on `cuda:0` and rows 50-99 on `cuda:1`) and run via Save & Run All so both 16 GB T4 GPUs generate simultaneously. Save every image as `face_000.png` through `face_099.png` in `/kaggle/working`, paired with its metadata CSV.
+
+4. **Step 4 - Audit and re-roll mismatches (TrueSkin rule).**
+   In the TrueSkin benchmark, base SDXL hit 61.08% exact accuracy on target skin-tone prompts. Visually inspect (or run a quick cheek-color / ITA-degree check on) all 100 images. For any image that looks too light/dark, overly similar to another face, or accidentally shows blemishes/blur, change its seed and optionally boost the skin-tone phrase slightly in Compel (e.g. `(deep dark brown skin)++`) until all 100 clean faces are verified.
+
+5. **Step 5 - Save as your clean Class-1 (Healthy) Kaggle dataset.**
+   Save the 100 verified portraits as a private Kaggle Dataset. This becomes your Healthy class and the clean input pool for your Step-2 inpainting pipeline (FLUX.1-Fill-dev-nf4 or `diffusers/stable-diffusion-xl-1.0-inpainting-0.1`).
+
+---
+
+## Sources used
+
+- How to expand Stable Diffusion's 77 token prompt limit (Reddit)
+- compel (PyPI)
+- stabilityai/stable-diffusion-xl-base-1.0 - how to modify the maximum token length
+- Prompting (Hugging Face Diffusers docs)
+- SDXL Introduction With the Diffusers Library (NeuraLuma)
+- Fabled Illusion (SeaArt AI model)
+- Artifacts with DPM++ 2M SDE Karras (GitHub)
+- Schedulers (Hugging Face Diffusers docs)
+- Diffusers and DPM++ 2M SDE Karras (Japanese article)
