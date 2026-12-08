@@ -9,6 +9,7 @@ import argparse
 import hashlib
 import io
 import json
+from math import isfinite
 from pathlib import Path
 import re
 import zipfile
@@ -96,7 +97,11 @@ def prepare_one(f: pd.DataFrame, manifest: pd.DataFrame, model: str, regime: str
     # Optional real probability data are preserved for later ECE/Brier work, but
     # their existence and sum-to-one must be checked before calibration claims.
     cols=[f"prob_{label}" for label in LABELS]
-    if all(col in f.columns for col in cols):
+    present=[col for col in cols if col in f.columns]
+    if present and len(present)!=len(cols):
+        raise ValueError(f"{model}/{regime}: Incomplete class probability columns: "
+                         f"found {present}, missing {sorted(set(cols)-set(present))}")
+    if len(present)==len(cols):
         probabilities=f[cols].apply(pd.to_numeric,errors="raise")
         if probabilities.isna().any().any() or (probabilities<0).any().any() or (probabilities>1).any().any():
             raise ValueError("Invalid class probability values")
@@ -127,7 +132,17 @@ def main():
     m=strict_manifest(args.frozen_real_manifest)
     if not args.metrics_csv.is_file(): raise FileNotFoundError(args.metrics_csv)
     ref=pd.read_csv(args.metrics_csv)
-    assert len(ref)==36 and not ref.duplicated(["model","experiment","test_domain"]).any()
+    required_ref={"model","experiment","test_domain","macro_f1","n"}
+    if not required_ref.issubset(ref.columns):
+        raise ValueError(f"Reference metrics missing {sorted(required_ref-set(ref.columns))}")
+    expected_keys={(model,regime,domain) for model in MODELS
+                   for regime in REGIMES for domain in ("real_test","synthetic_test")}
+    seen_keys=set(ref[["model","experiment","test_domain"]].itertuples(index=False,name=None))
+    if (len(ref)!=36 or len(seen_keys)!=36 or seen_keys!=expected_keys):
+        raise ValueError("Reference metrics must contain exactly the complete 36-row evaluation grid")
+    if (not ref.loc[ref.test_domain=="real_test","n"].eq(1457).all()
+        or not ref.loc[ref.test_domain=="synthetic_test","n"].eq(1350).all()):
+        raise ValueError("Reference metrics have unexpected fixed test-domain supports")
     all_frames=[]; checks=[]
     for model in MODELS:
         for regime in REGIMES:
@@ -136,7 +151,10 @@ def main():
             actual=f1_score(out.y_true,out.y_pred,labels=LABELS,average="macro",zero_division=0)
             matches=ref.loc[(ref.model==model)&(ref.experiment==regime)&(ref.test_domain=="real_test")]
             if len(matches)!=1: raise ValueError(f"Missing reference metric {model}/{regime}")
-            expected=float(matches.macro_f1.iloc[0]);delta=actual-expected
+            expected=float(matches.macro_f1.iloc[0])
+            if not isfinite(expected) or not 0<=expected<=1:
+                raise ValueError(f"{model}/{regime}: reference macro-F1 is not a finite score in [0,1]")
+            delta=actual-expected
             checks.append({"model":model,"regime":regime,"observed_f1":actual,"reference_f1":expected,"difference":delta})
             if abs(delta)>1e-6:
                 raise ValueError(f"{model}/{regime}: per-image macro-F1 ({actual:.9f}) does NOT reproduce published aggregate ({expected:.9f}); reconcile original ZIP/checkpoint first")
@@ -148,12 +166,14 @@ def main():
         raise AssertionError("Inconsistent group or true label across experiments")
     args.output_private.mkdir(parents=True,exist_ok=True)
     target=args.output_private/"real_predictions_long.csv"
-    if target.exists():
-        raise FileExistsError(f"Refusing to overwrite existing private evidence: {target}")
-    data.to_csv(target,index=False)
     review=args.output_private/"INTEGRITY_CHECKS.json"
+    if target.exists() or review.exists():
+        raise FileExistsError(f"Refusing to overwrite existing private evidence in: {args.output_private}")
+    data.to_csv(target,index=False)
     review.write_text(json.dumps({"status":"PASS","rows":len(data),"manifest_sha256":sha256_file(args.frozen_real_manifest),
       "metrics_sha256":sha256_file(args.metrics_csv),"original_eval_zip_or_dir":{k:str(v) for k,v in sources.items()},
+      "original_eval_zip_sha256":{k:sha256_file(v) if v.is_file() and v.suffix.lower()==".zip" else None
+                                   for k,v in sources.items()},
       "prediction_sha256":sha256_file(target),"checks":checks},indent=2))
     print(f"PASS: {len(data)} real-test prediction rows from six original inference exports. PRIVATE output: {target}")
     print("Next: run 12_Paired_Cluster_Bootstrap_NOT_RUN.ipynb with PREDICTIONS set to this verified file.")
