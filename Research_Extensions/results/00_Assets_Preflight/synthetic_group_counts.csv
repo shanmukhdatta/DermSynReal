@@ -1,0 +1,4 @@
+split,n_groups
+test,54
+train,252
+val,54
