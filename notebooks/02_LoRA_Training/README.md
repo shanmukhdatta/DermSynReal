@@ -1,5 +1,3 @@
 # Class-specific LoRA training
 
-Six corrected SD2.1 adapter training sources. Actual adapter manifests, logs and hashes await recovery. Train-only input.
-
-[Corresponding results](../../results/02_LoRA_Training/). Original sources and historical variants remain in [the backup branch](https://github.com/shanmukhdatta/DermSynReal/tree/archive/pre-cleanup). See [reproduction notes](../../REPRODUCIBILITY.md).
+Six corrected SD2.1 adapter training sources retained. All six original FULL inference bundles and run records have been recovered, cross-checked against the frozen real split and archived as aggregate evidence in [Stage 02 results](../../results/02_LoRA_Training/). Reuse the original verified weights from private storage; do not rerun merely to recover results. The saved command records document train-split counts. [Reproduction notes](../../REPRODUCIBILITY.md).
