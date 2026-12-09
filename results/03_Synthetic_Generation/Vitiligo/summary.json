@@ -1,0 +1,73 @@
+{
+  "run_id": "vitiligo_20261101T082500Z_full_all_splits",
+  "mode": "full",
+  "disease": "Vitiligo",
+  "partitions": [
+    "train",
+    "val",
+    "test"
+  ],
+  "selected_prompts": 300,
+  "new_images_this_execution": 1500,
+  "resumed_images": 0,
+  "skipped_overlength_prompts": 0,
+  "failed_attempts": 0,
+  "split_generation": {
+    "train": {
+      "prompts": 210,
+      "expected_images": 1050,
+      "new_images": 1050,
+      "resumed_images": 0,
+      "skipped_overlength_prompts": 0,
+      "errors": 0
+    },
+    "val": {
+      "prompts": 45,
+      "expected_images": 225,
+      "new_images": 225,
+      "resumed_images": 0,
+      "skipped_overlength_prompts": 0,
+      "errors": 0
+    },
+    "test": {
+      "prompts": 45,
+      "expected_images": 225,
+      "new_images": 225,
+      "resumed_images": 0,
+      "skipped_overlength_prompts": 0,
+      "errors": 0
+    }
+  },
+  "split_verification": {
+    "train": {
+      "expected": 1050,
+      "png_files": 1050,
+      "verified_pairs": 1050,
+      "missing_or_invalid": 0,
+      "complete": true
+    },
+    "val": {
+      "expected": 225,
+      "png_files": 225,
+      "verified_pairs": 225,
+      "missing_or_invalid": 0,
+      "complete": true
+    },
+    "test": {
+      "expected": 225,
+      "png_files": 225,
+      "verified_pairs": 225,
+      "missing_or_invalid": 0,
+      "complete": true
+    }
+  },
+  "all_splits_complete": true,
+  "model": "sd2-community/stable-diffusion-2-1-base",
+  "base_sha": "4e63672c03103b6c636b8fb4119ba982469b2955",
+  "lora_sha256": "cc0b7695e6dcb2c187f7510b1d2ec846992f057ec3ae8eaed8de46ae834ad2c8",
+  "textual_inversion": "",
+  "ti_sha": null,
+  "ti_token": "",
+  "prompt_url": "https://raw.githubusercontent.com/shanmukhdatta/DermSynReal/main/prompts/Vitiligo/03_Vitiligo/json/vitiligo_all_300.json",
+  "output_root": "/kaggle/working/vitiligo_20261101T082500Z_full_all_splits"
+}

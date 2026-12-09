@@ -1,0 +1,17 @@
+{
+  "total": 300,
+  "pass": 300,
+  "over_limit": 0,
+  "limit": 150,
+  "by_split": {
+    "train": {
+      "PASS": 210
+    },
+    "val": {
+      "PASS": 45
+    },
+    "test": {
+      "PASS": 45
+    }
+  }
+}

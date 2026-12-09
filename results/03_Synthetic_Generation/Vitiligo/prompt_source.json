@@ -1,0 +1,15 @@
+{
+  "url": "https://raw.githubusercontent.com/shanmukhdatta/DermSynReal/main/prompts/Vitiligo/03_Vitiligo/json/vitiligo_all_300.json",
+  "sha256": "1861de4f8096325dfe93c668802aa38ec078d0bcc080ad9e6eff0122067420e2",
+  "selected": 300,
+  "selected_splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "split_counts": {
+    "train": 210,
+    "val": 45,
+    "test": 45
+  }
+}

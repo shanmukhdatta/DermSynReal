@@ -1,0 +1,111 @@
+{
+  "run_id": "vitiligo_20261101T082500Z_full_all_splits",
+  "source_reports": "Three complete JSON objects supplied as pasted text; original JSON file bytes not verified.",
+  "reported_generation": {
+    "prompts": 300,
+    "generated_images": 1500,
+    "verified_image_metadata_pairs": 1500,
+    "train": 1050,
+    "val": 225,
+    "test": 225,
+    "failed_attempts": 0,
+    "overlength_skips": 0
+  },
+  "prompt_bank": {
+    "repo_ref": "c526531ab3a974f423ca925e563ad42d8b8789fd",
+    "path": "prompts/Vitiligo/03_Vitiligo/json/vitiligo_all_300.json",
+    "git_blob": "e553145bf4fba918580c4e07ab7d9ad7ed2ba151",
+    "reported_sha256": "1861de4f8096325dfe93c668802aa38ec078d0bcc080ad9e6eff0122067420e2",
+    "computed_sha256": "1861de4f8096325dfe93c668802aa38ec078d0bcc080ad9e6eff0122067420e2",
+    "sha256_match": true,
+    "rows": 300,
+    "splits": {
+      "train": 210,
+      "val": 45,
+      "test": 45
+    },
+    "groups": 60,
+    "groups_by_split": {
+      "train": 42,
+      "val": 9,
+      "test": 9
+    },
+    "cross_split_groups": 0,
+    "phenotype_counts": {
+      "non_segmental_appearance": 120,
+      "segmental_appearance": 90,
+      "focal_undetermined_appearance": 90
+    },
+    "inference_use_status": {
+      "PILOT_REVIEW_REQUIRED": 300
+    }
+  },
+  "adapter_linkage": {
+    "base_model_revision": "4e63672c03103b6c636b8fb4119ba982469b2955",
+    "weight_sha256": "cc0b7695e6dcb2c187f7510b1d2ec846992f057ec3ae8eaed8de46ae834ad2c8",
+    "matches_stage02_manifest": true
+  },
+  "supplied_manifest": {
+    "source_attachment": "Pasted markdown(20261209-083847).md",
+    "sha256": "6b3944110b60af345316fed5e0a3395996945c2e14b94a1f37411681dfe44b87",
+    "bytes": 722339,
+    "complete_json_records": 325,
+    "expected_records": 1500,
+    "malformed_truncated_line": 327,
+    "full_manifest_verified": false,
+    "split_counts": {
+      "train": 325,
+      "val": 0,
+      "test": 0
+    },
+    "distinct_image_paths": 325,
+    "distinct_seeds": 325,
+    "distinct_prompts": 65,
+    "distinct_groups": 13,
+    "records_matching_prompt_bank": 325,
+    "phenotype_counts": {
+      "non_segmental_appearance": 125,
+      "segmental_appearance": 125,
+      "focal_undetermined_appearance": 75
+    },
+    "positive_content_tokens_range": [
+      104,
+      125
+    ],
+    "negative_content_tokens_range": [
+      71,
+      71
+    ],
+    "all_conditioned_positive_prompts_equal_original": true,
+    "observed_generation_settings": {
+      "base_model": "sd2-community/stable-diffusion-2-1-base",
+      "base_sha": "4e63672c03103b6c636b8fb4119ba982469b2955",
+      "lora_sha256": "cc0b7695e6dcb2c187f7510b1d2ec846992f057ec3ae8eaed8de46ae834ad2c8",
+      "lora_scale": 0.9,
+      "textual_inversion": "",
+      "ti_sha": null,
+      "ti_token": "",
+      "steps": 30,
+      "guidance": 7.5,
+      "scheduler": "DPMSolverMultistepScheduler",
+      "status": "GENERATED"
+    },
+    "settings_scope": "All 325 complete supplied train records only; remaining 1175 reported images lack complete manifest verification.",
+    "image_level_records_published": false
+  },
+  "final_qc_reference": {
+    "source": "results/08_Research_Extensions/P00_Preflight/synthetic_split_counts.csv",
+    "train": 1049,
+    "val": 225,
+    "test": 225,
+    "total": 1499,
+    "comparison": "One fewer training image than reported generation count; cause and per-image lineage require Stage 04 evidence."
+  },
+  "limitations": [
+    "Producer-reported PNG/metadata-pair verification; original generated images not independently inspected.",
+    "Exact executed notebook revision not established.",
+    "Manifest attachment truncated; full generation settings and coverage pending.",
+    "All 300 prompt-bank entries marked PILOT_REVIEW_REQUIRED; clinical correctness and disease-subtype confirmation are not established.",
+    "No GPU replay performed."
+  ]
+}
