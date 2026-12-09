@@ -1,0 +1,14 @@
+{
+  "group_verification": "VERIFIED: real visual groups and synthetic class-specific recorded prompt_group_id groups do not cross splits",
+  "manifest_hashes": {
+    "real": "7c5d7fd447052405d3219664c85eec94976ef95564646cd85608a7714a4d6f4e",
+    "synthetic": "6842d11e970c560180c9fa9b126e3bf744a97bcc1377f6d98c81220359e60a63"
+  },
+  "synthetic_group_definition": "class + prompt_group_id from image_manifest.csv; family semantics not independently verified",
+  "class_matching": "Equal domains per disease class within each frozen train/test split; maximum 300 per domain/class/split",
+  "classifier": "StandardScaler fitted only on train + LogisticRegression C=1 max_iter=1000",
+  "positive_label": "synthetic",
+  "threshold": 0.5,
+  "seed": 42,
+  "note": "Descriptive independent-encoder domain separability, not clinical realism or disease classification. No validation/test fitting."
+}
