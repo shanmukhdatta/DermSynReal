@@ -1,4 +1,18 @@
-# P03-F — Class-matched nearest neighbors
+# P03-F — Nearest neighbors
+
+[P03 index](../README.md) · [Source notebook](../../../../notebooks/08_Research_Extensions/P03_F_Nearest_Neighbors.ipynb)
+
+## Available files
+
+| File | Contents |
+| --- | --- |
+| [artifact_hashes.json](artifact_hashes.json) | Checksum manifest for the scope of the committed or original producer files; see provenance note. |
+| [execution.json](execution.json) | Recorded execution method, status, runtime and package metadata. |
+| [independent_dino_nearest_neighbor_summary.csv](independent_dino_nearest_neighbor_summary.csv) | Class-matched real-train versus real-test similarities and exploratory NNDR. |
+| [input_provenance.json](input_provenance.json) | Recovered bank hash, cohort and encoder provenance. |
+| [nearest_neighbor_metadata.json](nearest_neighbor_metadata.json) | P03-F nearest-neighbor protocol and scope. |
+
+## Recorded method, evidence and limitations
 
 **Status:** executed according to the supplied Kaggle aggregate archive; original aggregate file bytes verified. The source notebook is the supplied runnable implementation, not an authenticated executed notebook with cell outputs.
 

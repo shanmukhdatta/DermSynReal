@@ -1,4 +1,15 @@
-# P03-E — independent DINOv2 distribution metrics
+# P03-E — Distribution metrics
+
+[P03 index](../README.md) · [Source notebook](../../../../notebooks/08_Research_Extensions/03_Representation_Quality.ipynb)
+
+## Available files
+
+| File | Contents |
+| --- | --- |
+| [independent_dino_quality_class_summary.csv](independent_dino_quality_class_summary.csv) | Six class-level mean feature-space distribution metrics. |
+| [independent_dino_quality_matched_repeats.csv](independent_dino_quality_matched_repeats.csv) | 18 matched-repeat rows across six classes. |
+
+## Recorded method, evidence and limitations
 
 Recovered from the original interrupted P03 run; no new feature extraction or training. The two CSV files are transcriptions of the supplied Kaggle aggregate tables, not authenticated original file bytes. The recovery audit passed artifact structure/count/mean checks, and the transcription was independently checked for 18 repeated rows, six class summaries, three repeats per class, matching sample counts and all 30 summary means. The original producer artifact checksum manifest is unavailable. See [recovery provenance](../A_Recovery/).
 

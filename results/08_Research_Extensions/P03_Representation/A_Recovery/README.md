@@ -1,4 +1,16 @@
-# P03-A — recovered independent DINOv2 bank
+# P03-A — Recovery
+
+[P03 index](../README.md) · [Source notebook](../../../../notebooks/08_Research_Extensions/P03_00_Previous_Run_Audit.ipynb)
+
+## Available files
+
+| File | Contents |
+| --- | --- |
+| [P03_previous_run_audit.csv](P03_previous_run_audit.csv) | Recovered audit status table for interrupted original run. |
+| [P03_previous_run_audit.json](P03_previous_run_audit.json) | Recovered structured previous-run audit. |
+| [independent_dino_encoder_metadata.json](independent_dino_encoder_metadata.json) | Recovered pretrained encoder identity, cohort and fingerprint metadata. |
+
+## Recorded method, evidence and limitations
 
 The interrupted original P03 run produced 18,765 x 768 frozen features, with 9,785 real and 8,980 synthetic images. The subsequent recovery audit reported STRUCTURE PASS and a matching frozen cohort; historical producer bank checksum was unavailable. The recovery SHA-256 is `f306233925a5df273266f5eaf623b9a6c939d67eddfc38ff75acd4dfded0d26f`; B, C and D subsequently independently rechecked this exact bank against the audit hash. The pretrained tensor digest and test fingerprints are preserved in the encoder metadata.
 

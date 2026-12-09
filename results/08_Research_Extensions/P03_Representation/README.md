@@ -1,5 +1,22 @@
 # P03 — Representation quality
 
+[Extension index](../README.md) · [Original source notebook](../../../notebooks/08_Research_Extensions/03_Representation_Quality.ipynb) · [Recovery audit notebook](../../../notebooks/08_Research_Extensions/P03_00_Previous_Run_Audit.ipynb)
+
+## Subpages
+
+| Part | Source | Evidence page |
+| --- | --- | --- |
+| P03-A — Recovery | [Notebook](../../../notebooks/08_Research_Extensions/P03_00_Previous_Run_Audit.ipynb) | [Results](A_Recovery/README.md) |
+| P03-B — Independent source classifier | [Notebook](../../../notebooks/08_Research_Extensions/P03_B_Source_Classifier_Fixed.ipynb) | [Results](B_Source_Classifier/README.md) |
+| P03-C — UMAP | [Notebook](../../../notebooks/08_Research_Extensions/P03_C_UMAP.ipynb) | [Results](C_UMAP/README.md) |
+| P03-D — t-SNE | [Notebook](../../../notebooks/08_Research_Extensions/P03_D_tSNE.ipynb) | [Results](D_tSNE/README.md) |
+| P03-E — Distribution metrics | [Notebook](../../../notebooks/08_Research_Extensions/03_Representation_Quality.ipynb) | [Results](E_Distribution_Metrics/README.md) |
+| P03-F — Nearest neighbors | [Notebook](../../../notebooks/08_Research_Extensions/P03_F_Nearest_Neighbors.ipynb) | [Results](F_Nearest_Neighbors/README.md) |
+| G — Independent near-duplicate screen | Original P03 source | Optional, not executed in the reviewed evidence |
+| H — Checkpoint representation analyses | Original P03 source | Deferred |
+
+## Recorded scope and evidence boundaries
+
 Recovered the interrupted original experiment without rerunning feature extraction. The same recovery-audited DINOv2 ViT-B/14 bank (18,765 x 768) was reused by all subsequent B/C/D/F notebooks.
 
 | Stage | Evidence | Status |
