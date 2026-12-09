@@ -1,0 +1,90 @@
+{
+  "run_id": "full_20261031T085636Z_23",
+  "source": "User-supplied command.json and run_status.json contents; matching complete supplied console log; duplicate Acne log excluded.",
+  "command_and_status_original_bytes_verified": false,
+  "source_attachment_sha256": "aa55aa740fdb6edceeb6a73a7b91a09a3b649ee9d6e00937028f63ee762f9976",
+  "training_images": 403,
+  "training_count_matches_frozen_split": true,
+  "optimizer_steps_completed": 500,
+  "configured_epochs": 5,
+  "gradient_accumulation": 4,
+  "short_epoch_end_updates": [
+    101,
+    202,
+    303,
+    404
+  ],
+  "microbatch_loss_observations": 1996,
+  "raw_progress_loss_lines": 2497,
+  "duplicate_progress_boundary_lines_removed": 500,
+  "final_repeated_line_removed": 1,
+  "loss_kind": "Rounded console step_loss values, arithmetic means grouped by inferred accumulation boundaries; not TensorBoard train_loss or validation loss.",
+  "mean_microbatch_loss": 0.16883891783567126,
+  "mean_optimizer_group_loss": 0.16876658999999988,
+  "first_100_group_mean": 0.175370575,
+  "last_100_group_mean": 0.1607813166666667,
+  "last_displayed_loss": 0.112,
+  "last_group_mean": 0.17783,
+  "wall_seconds": 971.597363,
+  "reported_progress_elapsed_seconds": 911,
+  "returncode": 0,
+  "checkpoint_steps": [
+    100,
+    200,
+    300,
+    400,
+    500
+  ],
+  "blocks": [
+    {
+      "step_start": 1,
+      "step_end": 50,
+      "mean_console_loss": 0.18991639999999996
+    },
+    {
+      "step_start": 51,
+      "step_end": 100,
+      "mean_console_loss": 0.16082475
+    },
+    {
+      "step_start": 101,
+      "step_end": 150,
+      "mean_console_loss": 0.14742495
+    },
+    {
+      "step_start": 151,
+      "step_end": 200,
+      "mean_console_loss": 0.17976920000000005
+    },
+    {
+      "step_start": 201,
+      "step_end": 250,
+      "mean_console_loss": 0.1456076666666667
+    },
+    {
+      "step_start": 251,
+      "step_end": 300,
+      "mean_console_loss": 0.17717879999999997
+    },
+    {
+      "step_start": 301,
+      "step_end": 350,
+      "mean_console_loss": 0.18567375000000003
+    },
+    {
+      "step_start": 351,
+      "step_end": 400,
+      "mean_console_loss": 0.17970775
+    },
+    {
+      "step_start": 401,
+      "step_end": 450,
+      "mean_console_loss": 0.16162733333333343
+    },
+    {
+      "step_start": 451,
+      "step_end": 500,
+      "mean_console_loss": 0.1599353
+    }
+  ]
+}
