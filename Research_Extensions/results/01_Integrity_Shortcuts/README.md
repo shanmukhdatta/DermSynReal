@@ -1,3 +1,0 @@
-# P01 — integrity and shortcut experiments
-
-Completed scoped two-architecture run (DINOv2 ViT-B/14 and ConvNeXt V2 Tiny). See status.csv for actual coverage. All 12 baseline reproductions, 12 validation exports, 12 perturbation evaluations, four mixed training feature exports and one DINOv2 curation export are recorded as executed. The original source/class association is blocked because source provenance is unavailable. The historical metadata audit is a prior reported result, not a newly reproduced experiment. Perceptual hash candidates require review; no patient independence claim. Private exports are intentionally excluded.

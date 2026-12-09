@@ -70,5 +70,5 @@ def run(directory: Path) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--results", type=Path,
-                        default=Path(__file__).resolve().parents[1] / "reports/experiments/2026-11-cross-domain")
+                        default=Path(__file__).resolve().parents[1] / "results/06_Cross_Domain_Evaluation/benchmark")
     run(parser.parse_args().results)

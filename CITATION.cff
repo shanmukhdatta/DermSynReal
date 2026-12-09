@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Please cite the final manuscript when available. This repository is a research snapshot."
+title: "DermSynReal: Real and synthetic facial dermatology research"
+authors:
+  - name: "DermSynReal research team"
+repository-code: "https://github.com/shanmukhdatta/DermSynReal"

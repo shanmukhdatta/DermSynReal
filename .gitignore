@@ -40,3 +40,8 @@ kaggle_outputs/
 *.webp
 *.tiff
 *.bmp
+
+# Keep only access documentation in the otherwise private real-data directory.
+!data/real/
+data/real/*
+!data/real/README.md

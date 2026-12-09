@@ -1,0 +1,43 @@
+{
+  "status": "verified_benchmark_design_not_full_run_config",
+  "class_order": [
+    "Acne",
+    "Fungal_infection",
+    "Hyper_Pigmentation",
+    "Normal_Skin",
+    "Skin_cancer",
+    "Vitiligo"
+  ],
+  "models": [
+    "resnet50",
+    "efficientnet_b0",
+    "convnextv2_tiny",
+    "dinov2_vitb14",
+    "vmamba_tiny_s2l5",
+    "panderm_base"
+  ],
+  "regimes": [
+    "real_only",
+    "synthetic_only",
+    "mixed"
+  ],
+  "test_domains": [
+    "real",
+    "synthetic"
+  ],
+  "counts": {
+    "real": {
+      "train": 6908,
+      "val": 1420,
+      "test": 1457
+    },
+    "synthetic": {
+      "train": 6282,
+      "val": 1348,
+      "test": 1350
+    }
+  },
+  "expected_checkpoints": 18,
+  "expected_evaluations": 36,
+  "actual_run_configs": "pending_original_artifacts"
+}

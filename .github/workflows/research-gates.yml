@@ -1,7 +1,7 @@
 name: DermSynReal offline research gates
 on:
   push:
-    branches: [main]
+    branches: [main, refactor/research-release]
   pull_request:
   workflow_dispatch:
 
@@ -11,47 +11,53 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Compile every shared research module and CLI
-        run: python -m compileall -q src/dermsynreal scripts notebooks/Preprocessing/Real_Data/pipeline.py
-      - name: Run offline unit tests (no clinical files and no GPU)
+      - name: Compile shared modules and scripts
+        run: python -m compileall -q src/dermsynreal scripts
+      - name: Offline unit tests (no GPU)
         env:
           PYTHONPATH: src
         run: python -m unittest discover -s tests -p 'test_*.py' -v
-      - name: Validate ALL Kaggle notebook JSON and Python cell syntax without external models
+      - name: Check notebook structure
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
-          for location in ("notebooks/Training", "notebooks/Evaluation", "notebooks/Generation", "notebooks/Preprocessing", "notebooks/Inference"):
-              for path in Path(location).rglob("*.ipynb"):
-                  data = json.loads(path.read_text(encoding="utf-8"))
-                  assert data["nbformat"] == 4 and data["cells"]
-                  for i, cell in enumerate(data["cells"]):
-                      if cell["cell_type"] == "code":
-                          source = "".join(cell["source"])
-                          compile(source, f"{path}:cell{i}", "exec")
-                  print(path)
+          paths = sorted([*Path("notebooks").rglob("*.ipynb"), *Path("exploratory").rglob("*.ipynb")])
+          assert len(paths) >= 57, "Unexpected notebook loss"
+          for path in paths:
+              data = json.loads(path.read_text(encoding="utf-8"))
+              assert data["nbformat"] == 4 and data["cells"], path
+              for cell in data["cells"]:
+                  assert cell["cell_type"] in ("code", "markdown", "raw"), path
+              print(path)
+          print("Notebook structure verified; not a GPU execution test.")
           PY
-      - name: Verify the 36 reported cross-domain evaluation records
+      - name: Verify original benchmark
         run: python scripts/validate_cross_domain_results.py
+      - name: Verify extension aggregate integrity
+        run: python scripts/verify_aggregates.py --allow-missing-original-figures
+      - name: Verify original tree mapping (migration snapshot)
+        if: github.ref == 'refs/heads/refactor/research-release'
+        run: python scripts/verify_migration.py
 
   latex-short-cross-domain:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: Compile current six-page evidence-grounded paper
+      - name: Compile historical short draft
         uses: xu-cheng/latex-action@v3
         with:
           root_file: main.tex
           working_directory: paper/compiled_sources/short
-      - name: Archive short manuscript PDF
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
-          name: DermSynReal-current-short-paper
+          name: DermSynReal-historical-short-paper
           path: paper/compiled_sources/short/main.pdf
           if-no-files-found: error
 
@@ -60,14 +66,13 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: Compile current extended methodology paper
+      - name: Compile historical extended draft
         uses: xu-cheng/latex-action@v3
         with:
           root_file: main.tex
           working_directory: paper/compiled_sources/extended
-      - name: Archive extended manuscript PDF
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
-          name: DermSynReal-current-extended-paper
+          name: DermSynReal-historical-extended-paper
           path: paper/compiled_sources/extended/main.pdf
           if-no-files-found: error

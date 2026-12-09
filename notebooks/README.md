@@ -1,12 +1,13 @@
-# Notebook index — DermSynReal
+# Experimental notebooks
 
-| Stage | Canonical or current handoff | Notes |
-|---|---|---|
-| Real preprocessing | [Real_Data](Preprocessing/Real_Data/) | Group-aware split, hash/embedding analysis; clinical/provenance audit outstanding |
-| Synthetic preparation | [Synthetic_Data](Preprocessing/Synthetic_Data/) | Merged generation outputs and split/QC |
-| Image generation and LoRA | [Corrected generation index](Generation/CORRECTED_NOTEBOOKS_INDEX.md) | Six classes, earlier versions retained |
-| Classifier training | [Full-run handoff](Training/FinalRuns/README.md) | Six architectures × real/synthetic/mixed; model weights remain on Kaggle |
-| Cross-domain inference | [Six canonical inference notebooks](Inference/README.md) | Three saved checkpoints × both test domains per architecture |
-| Other analysis/prototypes | [Evaluation](Evaluation/README.md) | Historical research, statistical/calibration templates |
+Reuse saved outputs for reporting; do not retrain merely to verify aggregates.
 
-See [top-level README](../README.md) for the **actual measured 36-record matrix**, validation limitations and next audits. Notebook "FULL" labels are experiment modes, not claims of clinical validation or guaranteed runtime portability.
+- [Real-image preprocessing](01_Real_Preprocessing/)
+- [Class-specific LoRA training](02_LoRA_Training/)
+- [Six-class synthetic generation](03_Synthetic_Generation/)
+- [Synthetic preprocessing](04_Synthetic_Preprocessing/)
+- [Classifier training](05_Classifier_Training/)
+- [Cross-domain evaluation](06_Cross_Domain_Evaluation/)
+- [Historical diagnostic audits](07_Diagnostic_Audits/)
+- [Research extensions P00–P05](08_Research_Extensions/)
+- [Analysis utilities](09_Analysis_Utilities/) (some historical templates; not execution evidence).

@@ -1,15 +1,8 @@
-# Data directory (metadata only)
+# Data access and provenance
 
-Never commit raw patient photographs, unrestricted scraped images, large synthetic corpora, model weights, personal details, or Kaggle credentials.
+- [Raw real collection](https://www.kaggle.com/datasets/shanmukhadattaboda/facial-skin-conditions-real-image-collection)
+- [Frozen real dataset](https://www.kaggle.com/datasets/shanmukhadattaboda/facial-dermatology-image-dataset) — 9,785 images.
+- [Frozen synthetic dataset](https://www.kaggle.com/datasets/shanmukhadattaboda/facial-dermatology-synthetic-image-dataset) — 8,980 images.
+- [Declared upstream source registry](source_registry.csv); per-image origin and licensing not independently established.
 
-Store the actual image bytes in properly permissioned Kaggle Datasets or other authorized private storage. Keep lightweight **non-identifying** manifests and split hashes in version control as policy permits.
-
-Suggested external mounts:
-- `/kaggle/input/dermsynreal-real-images/`
-- `/kaggle/input/dermsynreal-frozen-splits/`
-- `/kaggle/input/dermsynreal-synthetic-v1/`
-
-Subdirectories:
-- `manifests/`: versioned metadata schemas/templates
-- `splits/`: approved immutable partition manifests (if privacy-safe)
-- `synthetic/`: only metadata/examples permitted by license
+[Real data](real/) · [Synthetic data](synthetic/) · [Manifest templates](manifests/). No private images or per-image manifests belong in public Git.

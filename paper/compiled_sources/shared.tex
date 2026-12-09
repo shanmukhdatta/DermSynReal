@@ -89,7 +89,7 @@ The repo contains separate generation/LoRA notebook sequences for all six classe
 Conditioned generation can be written as $x_{p,k}=G_{\theta,\phi}(p,z_k;\gamma)$, with prompt $p$, seed/noise $z_k$, base model $\theta$, optional LoRA $\phi$ and sampler configuration $\gamma$. Low-rank adaptation uses $W'=W+BA$, where $A,B$ are the learned low-rank factors. Only the frozen real \emph{training} partition is eligible for disease-adapter fitting; generation prompts and adapters must not be tuned to held-out test performance. Prompts serve as intended labels, not confirmed medical diagnoses.
 
 \subsection{Source-preserving generator protocol}
-For reproducibility, a generated image should be identified by the tuple (class, prompt identifier, prompt family, partition, base checkpoint revision, adapter revision, text-conditioning mode, random seed, inference scheduler, guidance scale, sampling steps, resolution). The corrected six-class generator notebooks and their LoRA counterparts are indexed in \texttt{notebooks/Generation/}; older SDXL and concept-conditioning variants are retained as separate historical sources, not silently treated as identical SD 2.1 images. Prompt templates vary visible lesion or pigment attributes, facial region, scale/severity, viewpoint and illumination. Generic disease-name prompts, morphology-detailed prompts, and generated outputs should not be described as a successfully matched prompt ablation without generator-controlled runs. Negative prompts and long-prompt truncation/conditioning must be recovered from run records; no fixed values are invented here.
+For reproducibility, a generated image should be identified by the tuple (class, prompt identifier, prompt family, partition, base checkpoint revision, adapter revision, text-conditioning mode, random seed, inference scheduler, guidance scale, sampling steps, resolution). The corrected six-class generator notebooks and their LoRA counterparts are indexed in \texttt{notebooks/03\_Synthetic\_Generation/}; older SDXL and concept-conditioning variants are retained as separate historical sources, not silently treated as identical SD 2.1 images. Prompt templates vary visible lesion or pigment attributes, facial region, scale/severity, viewpoint and illumination. Generic disease-name prompts, morphology-detailed prompts, and generated outputs should not be described as a successfully matched prompt ablation without generator-controlled runs. Negative prompts and long-prompt truncation/conditioning must be recovered from run records; no fixed values are invented here.
 \ifextended
 \begin{table}[htbp]\centering\small
 \caption{Generator lineage and accepted-image evidence to extract from the original six class-specific Kaggle manifests. Blank cells are deliberate.}
@@ -248,11 +248,11 @@ We conclude that benchmark scores within a synthetic image domain cannot stand i
 \section{Artifact and Reproduction Inventory}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
 \item Real grouping and split: Kaggle 069 preprocessing notebook (see notebook index); seed 42 and frozen manifest.
-\item Generation and adaptation: \texttt{notebooks/Generation/} (six classes, corrected index); \texttt{prompts/} prompt banks.
-\item Synthetic merge and family isolation: \path{notebooks/Preprocessing/Synthetic_Data/}.
-\item Six training pipelines: \path{notebooks/Training/FinalRuns/}, real and synthetic/mixed source per architecture.
-\item Six inference notebooks: \path{notebooks/Inference/CrossDomain/}, three checkpoints and both domains per architecture.
-\item Audited metrics: \path{reports/experiments/2026-11-cross-domain/} including the 36-row CSV, 18-row comparison, per-class metrics, reproduction check and audit narrative.
+\item Generation and adaptation: \texttt{notebooks/03\_Synthetic\_Generation/} (six classes, corrected index); \texttt{prompts/} prompt banks.
+\item Synthetic merge and family isolation: \path{notebooks/04_Synthetic_Preprocessing/}.
+\item Six training pipelines: \path{notebooks/05_Classifier_Training/}, real and synthetic/mixed source per architecture.
+\item Six inference notebooks: \path{notebooks/06_Cross_Domain_Evaluation/}, three checkpoints and both domains per architecture.
+\item Audited metrics: \path{results/06_Cross_Domain_Evaluation/benchmark/} including the 36-row CSV, 18-row comparison, per-class metrics, reproduction check and audit narrative.
 \end{enumerate}
 All original photo bytes, per-image identifiers, checkpoints and raw prediction files should remain in controlled private storage. The repo's source notebooks are not evidence that the GPU environment runs without changes. Provide the exact environment, model revisions, adapter and checkpoint hashes with the final camera-ready supplement.
 \fi
