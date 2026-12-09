@@ -1,0 +1,8 @@
+experiment,status
+E2_class_and_group_matched_cohort,EXECUTED
+E2_pixel_full,EXECUTED
+E2_pixel_center,EXECUTED
+E2_pixel_border,EXECUTED
+E2_feature_probe_independent_dino,BLOCKED
+E2_feature_probe_independent_panderm,BLOCKED
+E2.5_classwise_transfer_correlations,EXECUTED

@@ -4,7 +4,9 @@
 
 This is a **research repository**, not a clinical diagnostic system. The six labels describe the collected dataset taxonomy; they are **not equivalent to dermatology-confirmed diagnoses**. Particular caution is required for the broad `Skin_cancer`, `Fungal_infection`, and `Normal_Skin` labels.
 
-**Research status (3 November 2026):** all six architectures have training-run artifacts and **36 cross-domain evaluation records** (six models × three checkpoint regimes × two test domains). The published tables have passed **internal arithmetic and structural verification**, not independent image-/checkpoint-level replication. **Clinical-label audit, real-data shortcut/confounding audit, real-versus-synthetic source-classifier audit, and independent-source validation remain outstanding.**
+**Research extensions snapshot (9 December 2026):** [results, notebooks and evidence ledger](Research_Extensions/README.md). P00 verified all 18 checkpoint artifacts and 36 original evaluation exports; P01 completed the scoped DINOv2/ConvNeXt V2 shortcut study; P02 completed pixel-domain probes; P04 completed grouped statistical, calibration and error analyses; P05 completed fixed ensembles and test-image recognizability. P03 representation-quality results are pending. Validation-based analyses cover two architectures only. These are research findings on frozen benchmark splits, not clinical validation or proof of patient independence.
+
+**Historical benchmark status (3 November 2026):** all six architectures have training-run artifacts and **36 cross-domain evaluation records** (six models × three checkpoint regimes × two test domains). The published tables have passed **internal arithmetic and structural verification**, not independent image-/checkpoint-level replication. **Clinical-label audit, real-data shortcut/confounding audit, real-versus-synthetic source-classifier audit, and independent-source validation remain outstanding.**
 
 ## Research question
 

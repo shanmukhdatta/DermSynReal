@@ -1,0 +1,18 @@
+{
+  "validation_fitted_temperature_scaling.csv": "6a7a1e5dfb260a7a35f9a444b49a21d78fef674498973374616ee04295bd43a6",
+  "risk_coverage_synthetic.png": "f404edd0ab7dbebaae212400f8e18146bf2377c8e550b5c779c76bdda6466ba0",
+  "group_bootstrap_CI.csv": "5d0494f224246ba8ef0bf090352a89437e7094353b55abdbd9a9c75a6ea790f4",
+  "risk_coverage.csv": "b471945cf65e7d7c660034743f615a5a967cd1e4bd5f764f590c516f27bd3613",
+  "bootstrap_contrasts.csv": "b82fc5ae0370668748cef420c857e083983adf1c8349643f0dc6573d20cecdf1",
+  "reported_macro_f1_heatmap.png": "0211f270f1cd2985a0d096f9e3c1ec0a51255f680cd36a9a9e9511c373a1ee7c",
+  "reported_rank_summary.csv": "c2baf7bd61d6ec6cf3404a2e53a5968b1682355956be28bde0d53a15f172abb2",
+  "prediction_checks.csv": "b9c44b11c6c0e0d203ef7d671ff1654865b49205b67c8b9812b8f65585be85b8",
+  "status.csv": "d53df3bd508e54aac8a2d89a5ec04a5e7f61fa60d636f809b0b55c0b25cabd3b",
+  "confusion_matrices_long.csv": "97c75c7944af9a4557ce7564b7842b0e499dfe9e67a1d941692b6bb2095480cf",
+  "frozen_classifier_recognizability.png": "0982a331ccf28185227c3f60610ac548398429a9f3fd92914cbded20c040b4a4",
+  "verified_per_class.csv": "c1354788600f0333a53c2f5384fac5286b76e7d503221e030acfdcc798c27334",
+  "risk_coverage_real.png": "9e06a15115f3e7d0bb1d8f02b341f4c1055d4a91ca57d47075be2eddff7fd7e4",
+  "reported_domain_summary.csv": "3c972ed9b5246481c253dd4dfa6c0f172918dfde98d5bf1fcab2764410c1a91d",
+  "reported_spearman.csv": "ed0062bd74e1df18f6b820f798aa14cbf72c9e1af73a8b9bb2f3de35bc7fc93d",
+  "verified_calibration.csv": "7a176c6ede302e9dae6dd3acaf625ee0be2ac2cecf9dbf127e6c6aabd1ee6d59"
+}

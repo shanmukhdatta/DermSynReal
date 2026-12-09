@@ -1,0 +1,8 @@
+{
+  "status.csv": "5f49e62d4e2609de9b29c48683fd02a1ee0a210f9d454775622bcd3a7511e44f",
+  "prediction_checks.csv": "b9c44b11c6c0e0d203ef7d671ff1654865b49205b67c8b9812b8f65585be85b8",
+  "validation_weighted_ensemble_results.csv": "f8fa94dd73c29375e05ad476a4ca09da1559c475a6217c1c994d684c68267f8f",
+  "curation_diagnostic_summary.csv": "c5c4672b93d6fdf25319d18122662efd6327e02741ebb1711b32338d687e9347",
+  "validation_ensemble_weights.csv": "a0c2a66caa1f87d9f547ebf3a1ab9aa6bf55b778c5d909d5be72476f2bcc2f96",
+  "fixed_ensemble_results.csv": "7f25e2054ed379dbb924e0e7f8e2e1694f0e159d4cd938abc37510c8efe6cc2e"
+}

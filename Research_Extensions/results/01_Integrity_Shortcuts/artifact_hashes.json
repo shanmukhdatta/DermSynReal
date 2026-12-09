@@ -1,0 +1,9 @@
+{
+  "dinov2_vitb14__real_only_shortcut_results.csv": "f3859def5f80554ec46c36479c04b06fc29a13823a86a2fe84bbd0ca785470d4",
+  "duplicate_screen_summary.csv": "a3112a18e0180b2225888848cd5f275be30c4b70a2c7bbecf5b68e60b8827c0a",
+  "dinov2_vitb14__mixed_shortcut_results.csv": "7cd6ecc424a9d47b53a3573ac9843ddf18a3b3c43da4a3ef7db3b358682b9f75",
+  "historical_metadata_audit.csv": "8f7960cf9601b43d0e9725d58e4c7fd3b90ebb92d74aa0c6fac9e0e6b8cc65f3",
+  "status.csv": "c5d5c8dc9612ea28207e96b778c46fdf7539adb98b87dba3b7005ae618aff2d5",
+  "convnextv2_tiny__real_only_shortcut_results.csv": "ce63601596670abd721d68a56279f97d18a3dea2331a25be48fcee6ff359d3a9",
+  "convnextv2_tiny__mixed_shortcut_results.csv": "b4c1f1779a028aa0f2813fe2a4ac40dc536c532c7125b815486a427eb3703f6c"
+}
