@@ -1,6 +1,6 @@
 stage,status,implementation,evidence,missing_or_limitation
 real_preprocessing,AGGREGATE_REPORTS_RECOVERED_COUNTS_VERIFIED,notebooks/01_Real_Preprocessing,results/01_Real_Preprocessing,Four reports supplied as text; original file digests and patient/source provenance unavailable
-lora_training,PARTIAL_3_OF_6_ADAPTER_AND_TRAINING_LOGS_VERIFIED,notebooks/02_LoRA_Training,results/02_LoRA_Training,Acne and Vitiligo and Hyperpigmentation bundles and training records recovered; three class bundles and training logs pending
+lora_training,PARTIAL_4_OF_6_ADAPTER_AND_TRAINING_LOGS_VERIFIED,notebooks/02_LoRA_Training,results/02_LoRA_Training,Acne and Vitiligo and Hyperpigmentation and Normal Skin bundles and training records recovered; two class bundles and training logs pending
 generation,SOURCE_PRESENT_PROCESSED_DATA_VERIFIED,notebooks/03_Synthetic_Generation,results/03_Synthetic_Generation,Six production summaries and configs
 synthetic_preprocessing,FROZEN_COUNTS_VERIFIED,notebooks/04_Synthetic_Preprocessing,results/08_Research_Extensions/P00_Preflight,Original merge and QC reports and run version
 classifier_training,18_CHECKPOINTS_VERIFIED_P00,notebooks/05_Classifier_Training,results/08_Research_Extensions/P00_Preflight,18 original run histories/configurations

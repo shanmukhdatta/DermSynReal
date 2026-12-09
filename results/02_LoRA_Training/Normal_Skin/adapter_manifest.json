@@ -1,0 +1,15 @@
+{
+  "class": "Normal_Skin",
+  "adapter_type": "diffusers_unet_lora",
+  "base_model": "sd2-community/stable-diffusion-2-1-base",
+  "base_model_revision": "4e63672c03103b6c636b8fb4119ba982469b2955",
+  "prediction_type": "epsilon",
+  "rank": 16,
+  "resolution": 512,
+  "steps": 500,
+  "run_mode": "full",
+  "weight_file": "pytorch_lora_weights.safetensors",
+  "sha256": "83370c373c885fd0c4f2de36d1afe59c980288802ad734f3d1c49bbb00c8412e",
+  "diffusers_version": "0.35.1",
+  "research_only": true
+}
