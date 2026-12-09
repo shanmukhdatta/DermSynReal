@@ -8,7 +8,7 @@ Original Kaggle 069: 9,791 raw images passed integrity. Candidate edges: 874 exa
 
 ## Class-specific LoRA training
 
-Six corrected SD2.1 adapter training sources. Actual adapter manifests, logs and hashes await recovery. Train-only input. [Evidence](../results/02_LoRA_Training/).
+Six corrected SD2.1 adapter training sources. Acne FULL bundle recovered: producer manifest records UNet rank 16, 512 resolution, 500 configured steps, Diffusers 0.35.1 and exact base-model revision; actual adapter weight digest matches the manifest. Five remaining bundles and original training logs/configurations await recovery. [Evidence](../results/02_LoRA_Training/).
 
 ## Six-class synthetic generation
 

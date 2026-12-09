@@ -1,5 +1,5 @@
 # Class-specific LoRA training — evidence
 
-Six corrected SD2.1 adapter training sources. Actual adapter manifests, logs and hashes await recovery. Train-only input.
+One of six original inference bundles recovered and checked: [Acne](Acne/). Five remaining class bundles and original training-run reports are pending. Keep weights and image-level records private.
 
-[Implementation](../../notebooks/02_LoRA_Training/). Retain actual aggregate reports and original checksums; do not invent placeholder measurements. Keep image-level records and weights private.
+[Implementation](../../notebooks/02_LoRA_Training/). The manifest records saved settings; training loss histories and run configurations are separate evidence.

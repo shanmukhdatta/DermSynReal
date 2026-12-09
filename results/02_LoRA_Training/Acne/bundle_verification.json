@@ -1,0 +1,16 @@
+{
+  "source_archive": "full_20261031T085233Z_22_INFERENCE_BUNDLE.zip",
+  "archive_sha256": "7c7f8bbbe18ef8cbaf4e543d9f44e161723c38bb7671bdce704c7aecc4b5ede4",
+  "archive_bytes": 12360583,
+  "archive_crc": "PASS",
+  "manifest_sha256": "ccc05a72d63b658c87508549178799b34f021e537cb66becc9390ac3e53d2347",
+  "weight_sha256_actual": "55a45db06a3a7698f77bbafaa055b57771cdc3bdb73164be55750d2d690bb045",
+  "weight_sha256_manifest": "55a45db06a3a7698f77bbafaa055b57771cdc3bdb73164be55750d2d690bb045",
+  "weight_sha256_match": true,
+  "weight_bytes": 13317288,
+  "safetensors_tensor_count": 256,
+  "weight_published": false,
+  "training_logs_present": false,
+  "training_data_counts_present": false,
+  "scope": "Archive integrity and saved adapter metadata; no training replay or proof of generation use."
+}
