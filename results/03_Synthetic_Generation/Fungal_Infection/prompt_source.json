@@ -1,0 +1,10 @@
+{
+  "url": "https://raw.githubusercontent.com/shanmukhdatta/DermSynReal/main/prompts/Fungal_Infection/02_Fungal/json/fungal_all_300.json",
+  "sha256": "39d39c3413c2ecdcd04f3fa61f6f831fb9710fe43b5312473735116c194e0698",
+  "selected": 300,
+  "splits": {
+    "train": 210,
+    "val": 45,
+    "test": 45
+  }
+}

@@ -12,7 +12,7 @@ All six original FULL inference bundles and training run records recovered. All 
 
 ## Six-class synthetic generation
 
-Six corrected generator sources and original disease prompt banks. Original production manifests and generator revisions await recovery. [Evidence](../results/03_Synthetic_Generation/).
+Fungal Infection production reports recovered: 300 prompts and 1,500 reported generated PNG/metadata pairs (1,050/225/225), no failures or token-limit skips. The reported prompt-bank digest and trained adapter linkage match GitHub. Only 466 complete manifest records were supplied (truncated paste), all matching the prompt bank and recording LoRA scale 0.9, 30 steps, guidance 7.5, DPM-Solver multistep scheduler and no textual inversion. The original bank includes angular-cheilitis prompts flagged for diagnostic review; some generated records have unconfirmed fungal etiology. Full manifest, exact execution revision and five other classes' production reports remain pending. The final P00 fungal count is 1,499; Stage 04 must establish the reason for the difference. [Evidence](../results/03_Synthetic_Generation/).
 
 ## Synthetic preprocessing
 

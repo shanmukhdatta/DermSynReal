@@ -1,3 +1,11 @@
-# Fungal_Infection generation evidence
+# Fungal Infection — original generation evidence
 
-Pending original production report/configuration. Keep individual image records private.
+Run `fungal_20261101T083337Z_full_all_splits` (1 November 2026). Three producer reports recovered as pasted JSON: [summary](summary.json), [prompt source](prompt_source.json), [token audit](token_audit_summary.json). Original file bytes are not independently verified.
+
+Reported full all-splits generation: 300 prompts, five images each, 1,050 train / 225 validation / 225 test images, 1,500 verified PNG/metadata pairs, no failures or token-limit skips. All 300 prompts passed the reported 150-content-token limit. The original prompt-bank SHA-256 exactly matches the repository version, with 60 families and no split crossover. The reported base revision and LoRA SHA-256 match the verified [Stage 02 adapter](../../02_LoRA_Training/Fungal_Infection/adapter_manifest.json).
+
+The supplied manifest is truncated: 466 complete train rows and one incomplete row, not all 1,500 records. Every complete row matches the frozen prompt text, split, family, phenotype and seed schedule. The 466 rows consistently record SD2.1 Base, LoRA scale 0.9, 30 denoising steps, guidance 7.5, DPMSolverMultistepScheduler, no textual inversion, and GENERATED status. These settings are directly verified for the supplied subset only. [Verification details](generation_evidence_verification.json). Full manifest remains pending; keep original image-level metadata private.
+
+**Label limitation:** The bank includes 30 angular-cheilitis prompts flagged HOLD_FOR_DIAGNOSTIC_REVIEW. The supplied subset contains 45 generated records explicitly labelled angular_cheilitis_candida_unconfirmed. These are morphology-conditioned outputs, not confirmed fungal infections. Report the label limitation, not a claim of diagnostic validity.
+
+The final frozen P00 counts are 1,049/225/225 (1,499). The one-image difference from generation is not attributed to a particular QC exclusion until Stage 04 reports are recovered. Original generated images were not independently checked and no GPU replay was performed. The saved all-splits run may differ from defaults in the preserved notebook; exact executed source revision remains pending.

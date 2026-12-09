@@ -1,0 +1,112 @@
+{
+  "run_id": "fungal_20261101T083337Z_full_all_splits",
+  "source_reports": "Three complete JSON objects supplied as pasted text; original JSON file bytes not verified.",
+  "reported_generation": {
+    "prompts": 300,
+    "generated_images": 1500,
+    "verified_image_metadata_pairs": 1500,
+    "train": 1050,
+    "val": 225,
+    "test": 225,
+    "failed_attempts": 0,
+    "overlength_skips": 0
+  },
+  "prompt_bank": {
+    "repo_ref": "c96cb19b1b51828d6b730c90ddf8f7c11c4916a7",
+    "path": "prompts/Fungal_Infection/02_Fungal/json/fungal_all_300.json",
+    "git_blob": "abbd16c75b82b5ca6a66904321c5275c445e9ea9",
+    "reported_sha256": "39d39c3413c2ecdcd04f3fa61f6f831fb9710fe43b5312473735116c194e0698",
+    "computed_sha256": "39d39c3413c2ecdcd04f3fa61f6f831fb9710fe43b5312473735116c194e0698",
+    "sha256_match": true,
+    "rows": 300,
+    "splits": {
+      "train": 210,
+      "val": 45,
+      "test": 45
+    },
+    "groups": 60,
+    "groups_by_split": {
+      "train": 42,
+      "val": 9,
+      "test": 9
+    },
+    "cross_split_groups": 0,
+    "phenotype_counts": {
+      "tinea_faciei": 150,
+      "pityriasis_versicolor": 120,
+      "angular_cheilitis_candida_unconfirmed": 30
+    },
+    "inference_use_status": {
+      "PILOT_REVIEW_REQUIRED": 270,
+      "HOLD_FOR_DIAGNOSTIC_REVIEW": 30
+    }
+  },
+  "adapter_linkage": {
+    "base_model_revision": "4e63672c03103b6c636b8fb4119ba982469b2955",
+    "weight_sha256": "7f1513ac399d1f2a0aab9b5ca3bae550368c9aa8f892f4d959d1eaadbf84589c",
+    "matches_stage02_manifest": true
+  },
+  "supplied_manifest": {
+    "source_attachment": "Pasted markdown(20261209-083659).md",
+    "sha256": "14afd4cfad0f27c1321562e625aa16ec6ccb77e46c04ed26a56a314ae2d128f1",
+    "bytes": 980609,
+    "complete_json_records": 466,
+    "expected_records": 1500,
+    "malformed_truncated_line": 468,
+    "full_manifest_verified": false,
+    "split_counts": {
+      "train": 466,
+      "val": 0,
+      "test": 0
+    },
+    "distinct_image_paths": 466,
+    "distinct_seeds": 466,
+    "distinct_prompts": 94,
+    "distinct_groups": 42,
+    "records_matching_prompt_bank": 466,
+    "phenotype_counts": {
+      "tinea_faciei": 240,
+      "pityriasis_versicolor": 181,
+      "angular_cheilitis_candida_unconfirmed": 45
+    },
+    "positive_content_tokens_range": [
+      107,
+      135
+    ],
+    "negative_content_tokens_range": [
+      52,
+      52
+    ],
+    "all_conditioned_positive_prompts_equal_original": true,
+    "observed_generation_settings": {
+      "base_model": "sd2-community/stable-diffusion-2-1-base",
+      "base_sha": "4e63672c03103b6c636b8fb4119ba982469b2955",
+      "lora_sha256": "7f1513ac399d1f2a0aab9b5ca3bae550368c9aa8f892f4d959d1eaadbf84589c",
+      "lora_scale": 0.9,
+      "textual_inversion": "",
+      "ti_sha": null,
+      "ti_token": "",
+      "steps": 30,
+      "guidance": 7.5,
+      "scheduler": "DPMSolverMultistepScheduler",
+      "status": "GENERATED"
+    },
+    "settings_scope": "All 466 complete supplied train records only; other 1034 reported images lack complete manifest verification.",
+    "image_level_records_published": false
+  },
+  "final_qc_reference": {
+    "source": "results/08_Research_Extensions/P00_Preflight/synthetic_split_counts.csv",
+    "train": 1049,
+    "val": 225,
+    "test": 225,
+    "total": 1499,
+    "comparison": "One fewer training image than the reported generation count; cause and per-image lineage require Stage 04 evidence."
+  },
+  "limitations": [
+    "Original generation image files not inspected; reported PNG/metadata-pair verification is producer-reported.",
+    "Actual execution notebook revision not established; stored notebook defaults do not themselves prove the all-splits configuration.",
+    "Manifest attachment truncated; full generation settings, seeds, and coverage remain pending.",
+    "Prompt-bank HOLD_FOR_DIAGNOSTIC_REVIEW status exists for 30 angular-cheilitis prompts; 45 complete supplied records explicitly carry angular_cheilitis_candida_unconfirmed. No confirmed fungal etiology or clinician verification; do not interpret prompt-generation success as clinical correctness.",
+    "No GPU replay performed."
+  ]
+}
