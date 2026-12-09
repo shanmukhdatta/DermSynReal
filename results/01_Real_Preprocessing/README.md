@@ -1,4 +1,6 @@
-# Real-image preprocessing — recovered evidence
+# 01 — Real-image preprocessing: evidence
+
+[Results index](../README.md) · [Notebook source](../../notebooks/01_Real_Preprocessing/README.md) · [Workflow overview](../../notebooks/01_Real_Preprocessing/WORKFLOW_OVERVIEW.md)
 
 Four aggregate reports from the original Kaggle 069 workflow were supplied as complete pasted CSV/JSON text on 9 December 2026. Their reported values have been preserved without alteration (line-ending/byte-level identity with the original downloaded files is not established).
 
