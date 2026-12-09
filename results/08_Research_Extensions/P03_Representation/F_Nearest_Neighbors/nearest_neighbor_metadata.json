@@ -1,0 +1,11 @@
+{
+  "analysis": "P03-F; original nearest(bank) method, separated from full P03",
+  "query": "all frozen synthetic test images, within each class",
+  "reference": "real train and real test, same class, each sampled without replacement to the smaller reference size",
+  "seed": 42,
+  "metric": "cosine distance; exact brute force; similarity=1-distance",
+  "mean_difference": "matched real-train nearest similarity minus matched real-test nearest similarity",
+  "nndr": "distance to nearest / distance to second nearest in full real train class; exploratory, not a membership threshold",
+  "scope": "single seeded matched draw, descriptive; no hypothesis test or proof of memorization, identity, privacy or patient independence",
+  "privacy": "aggregate only; no image paths, individual matches, images or features exported"
+}

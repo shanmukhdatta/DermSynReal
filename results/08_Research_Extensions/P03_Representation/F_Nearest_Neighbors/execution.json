@@ -1,0 +1,13 @@
+{
+  "method": "independent_dino_nearest_neighbors",
+  "status": "EXECUTED",
+  "elapsed_seconds": 2.9,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "threadpoolctl": "3.7.0"
+  }
+}

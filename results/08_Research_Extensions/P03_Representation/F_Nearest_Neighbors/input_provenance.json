@@ -1,0 +1,37 @@
+{
+  "bank_sha256": "f306233925a5df273266f5eaf623b9a6c939d67eddfc38ff75acd4dfded0d26f",
+  "bank_shape": [
+    18765,
+    768
+  ],
+  "cohort_digest": "3d4b4b9fdc8aacccfe32e319101cfb041501c7ddf35bda62b77ef2f2c65c8f5e",
+  "cohort_verification": "MATCH in prior audit; exact bank bytes reverified here",
+  "producer_hash": "Unavailable; using recovered bank audit SHA-256, not producer hash",
+  "encoder": {
+    "model": "vit_base_patch14_dinov2.lvd142m",
+    "weight_tensor_sha256": "f0804cb5cb4e42df2d9cce3b155adb754584aac24175b2972fa301d70f119955",
+    "timm_version": "1.0.30",
+    "torch_version": "2.11.0+cu130",
+    "transform": "224 pad, identical JPEG quality 90, ImageNet normalization",
+    "weights": "timm pretrained weights, exact tensor digest recorded",
+    "bank_kind": "independent_dino",
+    "test_fingerprints": {
+      "real": "88ed3b65795a8e24a9c63e37c06d29a82545419925dae7f618cf8a271eac7d8d",
+      "synthetic": "d7feb38b92e6830d7d44e2c2da17e51f0a267815524057d68d56f8d8c48c8df7"
+    },
+    "cohort_digest": "3d4b4b9fdc8aacccfe32e319101cfb041501c7ddf35bda62b77ef2f2c65c8f5e",
+    "sample_counts": {
+      "real": {
+        "train": 6908,
+        "val": 1420,
+        "test": 1457
+      },
+      "synthetic": {
+        "train": 6282,
+        "val": 1348,
+        "test": 1350
+      }
+    }
+  },
+  "seed": 42
+}

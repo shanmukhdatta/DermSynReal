@@ -9,7 +9,7 @@ overnight_audit,HISTORICAL_EXECUTED_REPORT,notebooks/07_Diagnostic_Audits,report
 P00,COMPLETE,notebooks/08_Research_Extensions/00_Assets_Preflight.ipynb,results/08_Research_Extensions/P00_Preflight,
 P01,SCOPED_TWO_ARCHITECTURES,notebooks/08_Research_Extensions/01_Integrity_Shortcuts.ipynb,results/08_Research_Extensions/P01_Integrity,Original source provenance unavailable
 P02,PIXEL_ANALYSIS_COMPLETE,notebooks/08_Research_Extensions/02_Domain_Discrimination.ipynb,results/08_Research_Extensions/P02_Domain_Discrimination,Independent feature probes unavailable
-P03,CORE_A_E_RECOVERED_B_C_D_EXECUTED,notebooks/08_Research_Extensions/03_Representation_Quality.ipynb,results/08_Research_Extensions/P03_Representation,Four PNGs pending transfer; A/E original standalone bytes and producer bank hash unavailable; F/G pending; H deferred
+P03,CORE_A_F_RECOVERED_B_C_D_F_EXECUTED,notebooks/08_Research_Extensions/03_Representation_Quality.ipynb,results/08_Research_Extensions/P03_Representation,Four PNGs pending transfer; A/E original standalone bytes and producer bank hash unavailable; F aggregate archive checksum-verified; one matched seeded draw; G pending optional independent screen; H deferred
 P04,CORE_COMPLETE,notebooks/08_Research_Extensions/04_Statistical_Analysis.ipynb,results/08_Research_Extensions/P04_Statistics,Temperature scaling two models; four original plots outside Git
 P05,CORE_COMPLETE,notebooks/08_Research_Extensions/05_Applications_Validation.ipynb,results/08_Research_Extensions/P05_Applications,Partial curation and weighting; no external or clinical validation
 exploratory,SEPARATE_PILOTS,exploratory,exploratory,Pilot outputs pending; not part of benchmark
