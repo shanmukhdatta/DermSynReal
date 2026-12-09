@@ -1,4 +1,6 @@
-# Class-specific LoRA training — recovered evidence
+# 02 — Class-specific LoRA training: evidence
+
+[Results index](../README.md) · [Notebook index for this stage](../../notebooks/02_LoRA_Training/README.md)
 
 **Stage 02: all six original FULL adapter bundles and training run records recovered and verified.**
 

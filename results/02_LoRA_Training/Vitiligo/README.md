@@ -1,4 +1,21 @@
-# Vitiligo adapter and training evidence
+# Vitiligo — LoRA training evidence
+
+[Stage index](../README.md) · [Source notebook](../../../notebooks/02_LoRA_Training/Vitiligo/04_SD21_Vitiligo_LoRA_FULL.ipynb) · [Generation evidence](../../03_Synthetic_Generation/Vitiligo/README.md)
+
+## Files in this folder
+
+| File | Contents |
+| --- | --- |
+| [adapter_manifest.json](adapter_manifest.json) | Adapter identity and saved export metadata. |
+| [bundle_verification.json](bundle_verification.json) | Bundle and adapter verification record. |
+| [command.json](command.json) | Supplied run command/configuration. |
+| [run_status.json](run_status.json) | Supplied completion status. |
+| [train_log_supplied.md](train_log_supplied.md) | Supplied console log. |
+| [training_console_microbatch_loss.csv](training_console_microbatch_loss.csv) | Rounded console microbatch loss observations. |
+| [training_console_step_loss.csv](training_console_step_loss.csv) | Console-derived optimizer-step/group loss summaries. |
+| [training_console_summary.json](training_console_summary.json) | Derived training-console summary. |
+
+## Recovered run record
 
 Run `full_20261031T085428Z_22`, 31 October 2026. The original [adapter manifest](adapter_manifest.json) and [bundle verification](bundle_verification.json) verify the saved adapter weight digest. Weights remain outside Git.
 
@@ -9,3 +26,5 @@ Run `full_20261031T085428Z_22`, 31 October 2026. The original [adapter manifest]
 Saved configuration: SD2.1 Base, UNet LoRA rank 16, 512 resolution, 1,608 real-train images (matches P00), batch 1, gradient accumulation 4, constant LR 0.0001, fp16, seed 42, 500 steps. The console reports two scheduled epochs, 500/500 optimizer updates and successful final adapter export. Start-to-finish duration from supplied timestamps: 16 min 20.503 sec; displayed training progress elapsed 15 min 18 sec.
 
 The parser removes 500 repeated optimizer-boundary postfixes and one final repetition, leaving 2,000 rounded console loss observations (four per update). The derived arithmetic means are not original TensorBoard scalars or validation loss. The mean console loss is 0.13758948. These records do not establish convergence, clinical validity or actual production generation use. No rerun required.
+
+For comparisons across the six adapters, see [training summary](../training_summary.csv) and [50-step console-loss blocks](../training_loss_50step_blocks.csv). These files do not establish clinical quality or independent training replay.
