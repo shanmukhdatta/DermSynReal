@@ -1,0 +1,51 @@
+{
+  "bank_shape": [
+    18765,
+    768
+  ],
+  "bank_sha256": "f306233925a5df273266f5eaf623b9a6c939d67eddfc38ff75acd4dfded0d26f",
+  "cohort": "MATCH",
+  "producer_hash": "NO PRODUCER HASH (audit SHA computed only)",
+  "stages": [
+    {
+      "stage": "A | DINOv2 embeddings",
+      "status": "STRUCTURE PASS / PROVENANCE PENDING",
+      "detail": "18,765 x 768; cohort: MATCH; hash: NO PRODUCER HASH (audit SHA computed only)"
+    },
+    {
+      "stage": "B | Independent source classifier",
+      "status": "NOT IN ORIGINAL",
+      "detail": "New staged analysis; original GPU_MODELS=[] disabled checkpoint probe"
+    },
+    {
+      "stage": "C | Original projection",
+      "status": "NOT FOUND",
+      "detail": "No saved artifacts"
+    },
+    {
+      "stage": "D | t-SNE",
+      "status": "NOT IN ORIGINAL",
+      "detail": "New staged analysis"
+    },
+    {
+      "stage": "E | FD / KID / density / coverage",
+      "status": "ARTIFACTS PASS",
+      "detail": "18 repeats; 6 class summaries; matching counts and means"
+    },
+    {
+      "stage": "F | Nearest neighbors",
+      "status": "NOT FOUND",
+      "detail": "No saved artifacts"
+    },
+    {
+      "stage": "G | Near-duplicate screen",
+      "status": "NOT FOUND",
+      "detail": "No saved artifacts"
+    },
+    {
+      "stage": "H | P01 checkpoint analyses",
+      "status": "DISABLED IN ORIGINAL",
+      "detail": "GPU_MODELS=[]; separate experiment with P01 inputs"
+    }
+  ]
+}
