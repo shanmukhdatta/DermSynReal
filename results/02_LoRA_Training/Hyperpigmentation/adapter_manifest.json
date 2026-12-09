@@ -1,0 +1,15 @@
+{
+  "class": "Hyper_Pigmentation",
+  "adapter_type": "diffusers_unet_lora",
+  "base_model": "sd2-community/stable-diffusion-2-1-base",
+  "base_model_revision": "4e63672c03103b6c636b8fb4119ba982469b2955",
+  "prediction_type": "epsilon",
+  "rank": 16,
+  "resolution": 512,
+  "steps": 500,
+  "run_mode": "full",
+  "weight_file": "pytorch_lora_weights.safetensors",
+  "sha256": "c7e373e3dd9004e41e3d7024a070b217e2271151c467ff656115edde1817524f",
+  "diffusers_version": "0.35.1",
+  "research_only": true
+}
