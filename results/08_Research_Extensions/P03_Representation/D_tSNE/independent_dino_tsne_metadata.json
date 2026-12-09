@@ -1,0 +1,20 @@
+{
+  "method": "t-SNE",
+  "n": 2807,
+  "domain_counts": {
+    "real": 1457,
+    "synthetic": 1350
+  },
+  "pca_components": 50,
+  "pca_explained_variance": 0.6882447600364685,
+  "parameters": {
+    "n_components": 2,
+    "perplexity": 30,
+    "init": "pca",
+    "learning_rate": "auto",
+    "random_state": 42,
+    "method": "barnes_hut",
+    "max_iter": 1000
+  },
+  "note": "One joint projection of all frozen test embeddings. Qualitative visualization; not a statistical test."
+}
