@@ -4,7 +4,7 @@ Structural handoff, not the finished scientific report. Original benchmark and c
 
 ## Real-image preprocessing
 
-Original Kaggle 069 source; 9,791 raw images, six conflicting-label exclusions, 9,785 frozen images in 7,428 visual groups. Reuse the frozen split. [Evidence](../results/01_Real_Preprocessing/).
+Original Kaggle 069: 9,791 raw images passed integrity. Candidate edges: 874 exact, 1,610 orientation-aware pHash and 2,988 ResNet similarity. At cosine 0.90 there were 7,430 initial components; two cross-label components (six images) were quarantined. Final: 9,785 eligible images in 7,428 visual groups, seed 42, and train/validation/test counts 6,908/1,420/1,457. Four aggregate reports recovered as pasted text; all 18 class/split counts and final group total match P00. Candidate edges are not unique duplicate counts; patient independence remains unverified. [Evidence](../results/01_Real_Preprocessing/).
 
 ## Class-specific LoRA training
 

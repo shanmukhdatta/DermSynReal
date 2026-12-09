@@ -1,0 +1,13 @@
+stage,count,description
+00_source_inventory,9791,all discovered images
+01_integrity_pass,9791,readable and non-blank images
+02_exact_candidate_edges,874,exact byte/pixel duplicate links
+03_phash_candidate_edges,1610,flip / 180-degree pHash links
+04_resnet_candidate_edges,2988,ImageNet ResNet cosine >= initial threshold
+05_duplicate_components,7430,all connected components
+06_multilabel_components,2,cross-label components requiring review
+07_quarantined_images,6,all images in cross-label components
+08_eligible_images,9785,eligible after quality and conflict quarantine
+09_train,6908,training images
+10_validation,1420,validation images
+11_test,1457,test images

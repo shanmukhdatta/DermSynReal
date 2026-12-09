@@ -1,0 +1,29 @@
+{
+  "source_image_count": 9791,
+  "quality_excluded": 0,
+  "quarantined_conflicting": 6,
+  "eligible": 9785,
+  "group_count_all": 7430,
+  "group_count_final": 7428,
+  "selected_cosine_tau": 0.9,
+  "split_counts": {
+    "train": 6908,
+    "test": 1457,
+    "validation": 1420
+  },
+  "split_percentages": {
+    "train": 70.598,
+    "test": 14.89,
+    "validation": 14.512
+  },
+  "seed": 42,
+  "quality_counts": {
+    "ok": 9791
+  },
+  "limitations": [
+    "No patient IDs: duplicate groups cannot establish patient independence",
+    "Cross-class conflicting groups quarantined; within-class mislabels remain possible",
+    "Visual embedding groups can join different people and require review",
+    "No automated clinical verification or source licensing validation"
+  ]
+}

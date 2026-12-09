@@ -1,0 +1,7 @@
+class,train,validation,test,total,train_pct,validation_pct,test_pct
+Acne,1046,195,216,1457,71.79,13.38,14.82
+Fungal_infection,403,86,87,576,69.97,14.93,15.1
+Hyper_Pigmentation,771,156,148,1075,71.72,14.51,13.77
+Normal_Skin,1940,422,429,2791,69.51,15.12,15.37
+Skin_cancer,1140,225,232,1597,71.38,14.09,14.53
+Vitiligo,1608,336,345,2289,70.25,14.68,15.07
