@@ -1,30 +1,53 @@
-# DermSynReal — facial dermatology research
+# DermSynReal
 
-Notebook-first research repository for real and synthetic six-class facial image classification. **Structural consolidation snapshot, 9 December 2026.** Not a clinical diagnostic system.
+A notebook-first research repository for six-class facial dermatology image classification using frozen real and synthetic datasets. The original benchmark compares six classifier architectures, three training regimes and two test domains. This repository is for research, not clinical diagnosis.
 
-The original study uses frozen real and synthetic datasets, six classifiers, three training regimes and two test domains. The newer base-face and inpainting experiments are exploratory and did not produce the evaluated benchmark.
+## Start here
+
+| Page | Contents |
+| --- | --- |
+| [Experimental notebooks](notebooks/README.md) | Source code, organized by stage, disease, architecture and research extension. |
+| [Research results](results/README.md) | Saved aggregate reports, evaluation tables, audit outputs and evidence availability. |
+| [Data access and provenance](data/README.md) | Raw and frozen Kaggle dataset links, declared sources and manifest documentation. |
+| [Disease prompts](prompts/README.md) | Original six-class prompt banks and prompt-family partitioning. |
+| [Research reporting](reports/README.md) | Evidence ledger, provisional research report, historical material and migration registry. |
+| [Manuscript sources](paper/README.md) | Historical short and extended manuscript drafts and supplementary material. |
 
 ## Research workflow
 
-| Stage | Implementation | Evidence |
-|---|---|---|
-| Real-image preprocessing | [Notebooks](notebooks/01_Real_Preprocessing/) | [Results](results/01_Real_Preprocessing/) |
-| Class-specific LoRA training | [Notebooks](notebooks/02_LoRA_Training/) | [Results](results/02_LoRA_Training/) |
-| Six-class synthetic generation | [Notebooks](notebooks/03_Synthetic_Generation/) | [Results](results/03_Synthetic_Generation/) |
-| Synthetic preprocessing | [Notebooks](notebooks/04_Synthetic_Preprocessing/) | [Results](results/04_Synthetic_Preprocessing/) |
-| Classifier training | [Notebooks](notebooks/05_Classifier_Training/) | [Results](results/05_Classifier_Training/) |
-| Cross-domain evaluation | [Notebooks](notebooks/06_Cross_Domain_Evaluation/) | [Results](results/06_Cross_Domain_Evaluation/) |
-| Historical diagnostic audits | [Notebooks](notebooks/07_Diagnostic_Audits/) | [Results](results/07_Diagnostic_Audits/) |
-| Research extensions P00–P05 | [Notebooks](notebooks/08_Research_Extensions/) | [Results](results/08_Research_Extensions/) |
+| Stage | Notebook source | Results and evidence |
+| --- | --- | --- |
+| 01 — Real-image preprocessing | [Code](notebooks/01_Real_Preprocessing/) | [Reports](results/01_Real_Preprocessing/) |
+| 02 — Class-specific LoRA training | [Code](notebooks/02_LoRA_Training/) | [Reports](results/02_LoRA_Training/) |
+| 03 — Synthetic generation | [Code](notebooks/03_Synthetic_Generation/) | [Reports](results/03_Synthetic_Generation/) |
+| 04 — Synthetic preprocessing | [Code](notebooks/04_Synthetic_Preprocessing/) | [Evidence status](results/04_Synthetic_Preprocessing/) |
+| 05 — Classifier training | [Code](notebooks/05_Classifier_Training/) | [Evidence status](results/05_Classifier_Training/) |
+| 06 — Cross-domain evaluation | [Code](notebooks/06_Cross_Domain_Evaluation/) | [Original benchmark](results/06_Cross_Domain_Evaluation/benchmark/) |
+| 07 — Historical diagnostic audits | [Code](notebooks/07_Diagnostic_Audits/) | [Evidence status](results/07_Diagnostic_Audits/) |
+| 08 — Research extensions P00–P05 | [Code](notebooks/08_Research_Extensions/) | [Results index](results/README.md#08--research-extensions) |
+| 09 — Analysis utilities | [Code](notebooks/09_Analysis_Utilities/) | See corresponding measured evidence in [results](results/README.md). |
 
-- [Original disease prompt banks](prompts/) — 1,800 authored prompts, 360 prompt families.
-- [Data access and provenance](data/) — frozen datasets, declared source registry, private-data policy.
-- [Original benchmark](results/06_Cross_Domain_Evaluation/benchmark/) — all 36 evaluations.
-- [Exploratory generation](exploratory/) — RealVisXL, SDXL and FLUX pilots.
-- [Evidence ledger](reports/EVIDENCE_LEDGER.csv) and [complete migration registry](reports/ARTIFACT_REGISTRY.csv).
-- [Reproducibility](REPRODUCIBILITY.md) and [provisional final research report](reports/FINAL_RESEARCH_REPORT.md).
-- [Manuscript sources](paper/) — existing drafts, not a final submission.
+## Supporting material
 
-The complete original 2,241-file tree is preserved at [archive/pre-cleanup](https://github.com/shanmukhdatta/DermSynReal/tree/archive/pre-cleanup), commit `99bbd1751c73c0777bf30daf3606d25decb1e2e3`. Original measured tables and active experiment notebook implementations are retained by Git blob identity except explicit path-only changes recorded in the registry. Earlier generation validation scripts are preserved with the legacy notebooks they validate, not presented as tests of the corrected notebooks.
+| Page | Contents |
+| --- | --- |
+| [Configurations](configs/README.md) | Benchmark design and frozen counts; not a complete set of run-specific configurations. |
+| [Requirements](requirements/README.md) | Environment notes and dependency boundaries. |
+| [Source package](src/README.md) | Shared research implementation. |
+| [Scripts](scripts/README.md) | Benchmark, aggregate and migration verification utilities. |
+| [Tests](tests/README.md) | Offline test sources. |
+| [Reproducibility](REPRODUCIBILITY.md) | Instructions and evidence boundaries for reproduction. |
+| [Figures](figures/README.md) | Publication-figure documentation; see the results index for availability of original plots. |
+| [Exploratory generation](exploratory/README.md) | Separate base-face, SDXL and FLUX pilots; not the source of the frozen benchmark. |
+| [Historical archive](archive/README.md) | Original pre-cleanup snapshot and superseded implementations. |
+| [Citation metadata](CITATION.cff) | Repository citation information. |
 
-Run `python scripts/validate_cross_domain_results.py` and `python scripts/verify_aggregates.py --allow-missing-original-figures` from the repository root. Existing reusable modules remain in `src/`; notebooks are the primary implementation. No full GPU replay or clinical clearance is claimed. P03 results A–F have been recovered or executed and committed; four original figures and the optional G audit remain pending, with H deferred. Missing historical run reports will be added after verification. No new private images, weights, predictions or embeddings are published.
+## Evidence and use
+
+Start with [the 36-evaluation benchmark](results/06_Cross_Domain_Evaluation/benchmark/metrics_36_evaluations.csv), [the evidence ledger](reports/EVIDENCE_LEDGER.csv) and [the provisional research report](reports/FINAL_RESEARCH_REPORT.md) when preparing research reports. A notebook is implementation evidence, not proof that every cell or optional experiment executed. The [results index](results/README.md) distinguishes committed aggregate outputs, historical reports and missing artifacts.
+
+The original 2,241-file snapshot is preserved on [archive/pre-cleanup](https://github.com/shanmukhdatta/DermSynReal/tree/archive/pre-cleanup); its file mapping is in [ARTIFACT_REGISTRY.csv](reports/ARTIFACT_REGISTRY.csv). Earlier scripts and notebooks should be interpreted in their original context.
+
+For offline verification, see [scripts](scripts/README.md) and [reproducibility](REPRODUCIBILITY.md). The existing aggregate check can allow missing original figures; it is not a full GPU replay or proof that all historical run reports are present.
+
+Keep private facial images, weights, per-image manifests, predictions and embeddings outside public Git. Dataset source rights, patient independence and clinical label validity are not independently established. Manuscript drafts are not final submissions.
