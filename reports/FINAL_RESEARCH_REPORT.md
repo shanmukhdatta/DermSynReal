@@ -1,6 +1,6 @@
 # DermSynReal — final report (provisional index)
 
-Structural handoff, not the finished scientific report. Original benchmark and completed extensions are linked in the [evidence ledger](EVIDENCE_LEDGER.csv). Missing historical run outputs must be recovered, not invented. P03 pending.
+Structural handoff, not the finished scientific report. Original benchmark and completed extensions are linked in the [evidence ledger](EVIDENCE_LEDGER.csv). Missing historical run outputs must be recovered, not invented. P03 core results recovered; remaining audits and figure transfer pending.
 
 ## Real-image preprocessing
 
@@ -32,4 +32,4 @@ The overnight four-stage audit was historically executed; four additional diagno
 
 ## Research extensions P00–P05
 
-P00, scoped P01, pixel P02, core P04 and core P05 aggregates are present. P03 remains pending. [Evidence](../results/08_Research_Extensions/).
+P00, scoped P01, pixel P02, core P04 and core P05 aggregates are present. P03-A/E were recovered from the interrupted run (18,765 frozen DINOv2 embeddings; cohort matched; historical producer bank hash unavailable). B/C/D executed on the same verified bank: independent source probe accuracy 98.62%, AUROC 0.99847 on 2,252 class-matched test images; UMAP and t-SNE cover all 2,807 frozen test embeddings. Vitiligo shows greatest coverage (0.34963) and Skin cancer lowest (0.04889). This supports substantial representation-level domain shift, not clinical validity. A/E tables were reconstructed from reported outputs; B/C/D notebook and text artifact bytes match the supplied archives. Four original PNGs are verified locally but pending Git transfer. F/G remain unexecuted and H is deferred. [Evidence](../results/08_Research_Extensions/).
