@@ -1,0 +1,15 @@
+{
+  "class": "Vitiligo",
+  "adapter_type": "diffusers_unet_lora",
+  "base_model": "sd2-community/stable-diffusion-2-1-base",
+  "base_model_revision": "4e63672c03103b6c636b8fb4119ba982469b2955",
+  "prediction_type": "epsilon",
+  "rank": 16,
+  "resolution": 512,
+  "steps": 500,
+  "run_mode": "full",
+  "weight_file": "pytorch_lora_weights.safetensors",
+  "sha256": "cc0b7695e6dcb2c187f7510b1d2ec846992f057ec3ae8eaed8de46ae834ad2c8",
+  "diffusers_version": "0.35.1",
+  "research_only": true
+}

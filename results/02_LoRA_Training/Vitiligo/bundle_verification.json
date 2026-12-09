@@ -1,0 +1,16 @@
+{
+  "source_archive": "full_20261031T085428Z_22_INFERENCE_BUNDLE.zip",
+  "archive_sha256": "110dfb9f5df824ede8991e3dd0d817b85da14ef1f2a92d13807405b132ac516d",
+  "archive_bytes": 12362635,
+  "archive_crc": "PASS",
+  "manifest_sha256": "e17bf308b0a41e1d1e6e278bf8d3c2569d68624f8d51cf8ba1eab1fbade15ac1",
+  "weight_sha256_actual": "cc0b7695e6dcb2c187f7510b1d2ec846992f057ec3ae8eaed8de46ae834ad2c8",
+  "weight_sha256_manifest": "cc0b7695e6dcb2c187f7510b1d2ec846992f057ec3ae8eaed8de46ae834ad2c8",
+  "weight_sha256_match": true,
+  "weight_bytes": 13317288,
+  "safetensors_tensor_count": 256,
+  "weight_published": false,
+  "training_logs_present_in_bundle": false,
+  "training_data_counts_present_in_bundle": false,
+  "scope": "Archive integrity and saved adapter metadata; training records provided separately; no independent training replay or proof of production generation use."
+}
